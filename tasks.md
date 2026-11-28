@@ -1,3 +1,22 @@
+## REVISION AND PUBLICATION RULE | OWNER DECISION | 28 November 2026
+
+**Effective for Aletheia project work:** GitHub is the canonical source and its commit history is the revision history. Use simple major.minor labels in project-facing documents (0.1, 0.2, 0.3, 1.0). Versions below 1.0 are working/pre-release versions even when committed and referenceable; 1.0 marks owner acceptance as a full release. Do not increment a version for minor edits, corrections or individual changes; retain the version unless substantial changes justify a new one. Preserve required external protocol/schema version identifiers as supplied.
+
+- First publication of a missing canonical file requires owner permission. Check the actual repository before creating it.
+- Before overwriting an existing file, read its current contents and obtain explicit permission for the scoped change. If permission is given, update the same canonical path; no duplicate snapshots, archive directories or version-suffixed copies by default. Use descriptive Git commits for history.
+- If publication or overwrite permission, review, or verification is outstanding, record it here or in the applicable existing app task list, including the canonical/proposed path, status, next action and review required. Do not interpret silence as approval or rejection. Remind the owner periodically until resolved; mark completed/rejected items accordingly. Do not make unapproved changes.
+- Distinguish source committed, awaiting review, accepted release, deployed and tested; do not call an untested draft a full release.
+- [ ] Review and apply these rules in the canonical Dev/bootstrap guidance, including any conflicting older archive guidance; owner approval before modifying those files. Existing archives are not automatically deleted or moved.
+
+## AIXPERT-0.1 | COURSE SOURCE PUBLISHED / REVIEW AND PUBLIC COURSE PENDING | 28 November 2026
+
+- [x] Recovered and published [AIxpert 0.1](aletheia-learn/Aletheia-AIxpert-course.md), all 13 lessons, and [Claude Academy review](aletheia-learn/aletheia-claude-academy-course-review-2026-11-18.md), [course knowledge review](aletheia-learn/Aletheia-course-knowledge-review.md). Read back from main. [Publication receipt](aletheia-learn/AIxpert-publication-receipt-2026-11-28.md). Existing [Course Vibe](aletheia-writing-vibe/aletheia-course-vibe.md) preserved.
+- [ ] OWNER REVIEW: compare original AIxpert against the current [Stanford syllabus](https://cme295.stanford.edu/syllabus/) and [existing Stanford research](https://github.com/KarstenEvans/aletheia-knowledge/blob/main/knowledge/aletheia-stanford-cme295.md); propose original teacher-first technical lessons and hands-on examples, preserving current numbering, existing exercises and free-first/provider-neutral delivery. Obtain permission before overwriting current Markdown. Use 0.2 only for substantial course changes.
+- [ ] COURSE LAUNCHER: prepare dedicated AIxpert HTML, with individual lesson selection, complete portable Markdown handoff, manual copy fallback, burger and footer resources links. Add third course entry in Learn only with permission to modify its existing HTML and specification.
+- [ ] RESOURCES: dedicated AIxpert -rsc.htm and Markdown register using Resource Builder, free university material and utilities first, then books, gifts and relevant music; owner-confirmed Aletheia Bookshop route, Awin once, visual merchant links with image rights and identity evidence; no invented affiliate approvals.
+- [ ] VERIFY: source, real Pages routes, mobile/keyboard, clipboard, tutor exercises and cross-provider transfer; label untested items. Do not confuse GitHub source publication with course launch or owner acceptance as 1.0.
+- [ ] Remind owner of the unresolved review and publication items until approved, rejected or completed.
+
 ## RESEARCH-SOURCES-0.1 | 28 November 2026
 
 **Scope authorised:** commit one shared scholarly research register, link the bootloaders and integrate relevant research workflows. No HTML/JS, archived methods, provider settings or paid services changed.
