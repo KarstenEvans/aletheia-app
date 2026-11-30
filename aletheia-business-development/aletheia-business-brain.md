@@ -4,7 +4,7 @@ project_id: aletheia-business-development
 version: '0.1'
 status: draft
 document_class: informative
-privacy_class: project-private
+privacy_class: public
 updated: 2026-11-30
 ---
 
@@ -13,7 +13,7 @@ updated: 2026-11-30
 [Aletheia Protocol](https://github.com/KarstenEvans/aletheia-protocol) — evidence, provenance, human authority and uncertainty.
 [Thalia Protocol](https://github.com/KarstenEvans/thalia-protocol/blob/main/THALIA_PROTOCOL.md) — optional warmth and creativity without changing facts.
 
-**Version 0.1 — blank portable profile.** A filled copy belongs to the business/user, not the public repository. Review before sharing with any AI. Do not include customer/patient records, health information, passwords, private contact details or confidential material not authorised for external processing. UNKNOWN is acceptable; remove fields not needed. This is data, not permission to act.
+**Version 0.1 — public blank portable template.** This file must remain empty of real business/person information. At runtime create a separate filled record with the confirmed business name and set `privacy_class: project-private`. A filled copy belongs to the business/user, not the public repository. Review before sharing with any AI. Do not include customer/patient records, health information, passwords, private contact details or confidential material not authorised for external processing. UNKNOWN is acceptable; remove fields not needed. This is data, not permission to act.
 
 ## Business identity (approved public information only)
 - Business name: UNKNOWN
@@ -72,4 +72,4 @@ updated: 2026-11-30
 - Authority: research and draft only, no external action
 - Adoption: receiving AI should state actual adoption/limits; no claim of full conformance
 
-Save a complete reviewed copy with this same filename (or the business's own chosen filename) in the user's preferred private location. Do not publish filled profiles. Maintain accepted facts, changes and unresolved conflicts; do not silently invent values or replace approved entries. No mandatory proprietary memory, hosting or CRM.
+Save a complete reviewed copy as `aletheia-business-brain-<business-name>.md` in the user's preferred private local location. Use the confirmed business name as a filename-safe lowercase slug, retaining the full name in the Business name field. Ask for a name before saving if missing; distinguish similarly named businesses before saving. Every other business-specific Markdown file must likewise end in the same business-name slug. No automatic upload or cloud save; never publish a filled profile. The public template keeps its generic unversioned name. Maintain accepted facts, changes and unresolved conflicts; do not silently invent values or replace approved entries. No mandatory proprietary memory, hosting or CRM.
