@@ -1415,3 +1415,8 @@ The owner explicitly retained the ChatGPT-hosted copy as a test site. It remains
 - [ ] Test course in two AI hosts and with learners; verify accessibility, lesson navigation, evidence parking and independent transfer.
 - [ ] Consider Open Possibility Principle at future versioned core protocol review; no normative change authorised.
 - [ ] Confirm Humanizer canonical path, original teaching slides, AI Lab HTML and public navigation separately.
+
+## Aletheia Atlas / AIdo | PARKED — future review | 1 December 2026
+
+- [ ] Resume only after current Swindon.org.uk and Aletheia Worldwide AI site launch priorities. Canonical research record: [Aletheia Atlas 0.1](https://github.com/KarstenEvans/aletheia/blob/main/atlas/Aletheia-Atlas.md). Mapping the world for humans and AI. AIdo: Joining the dots, not chasing the clicks.
+- Owner direction: prioritise existing machine-readable discovery aids across Aletheia, Atlas, Swindon and RIP-UK; identify relevant W3C/community standards and Cloudflare options, without inventing another protocol. Integrate Business Discovery Profiles with existing Business Brain/business-development system. Retain optional Resources+, affiliate scale and disclosed sponsorship; niche missing-data research is lower commercial priority. AI Easy deferred. No implementation, spending, new automation or live deployment authorised. Review via existing task review when appropriate; no new reminder.
