@@ -1,5 +1,11 @@
 # Aletheia Apps — Ideas
 
+## AMPSE — Aletheia Mechanical Pressure Swing Electrolysis | 1 December 2026 | LOW PRIORITY / IDEA ONLY
+
+**Owner decision:** Park MPSE (Mechanical Pressure Swing Electrolysis) as AMPSE, a low-priority research idea. No development, experiments, spending or patent filing authorised. Evaluate existing pressure-swing electrolysis literature before any future work. Technical implementation details remain private pending a novelty review; efficiency and patentability are unverified.
+
+---
+
 ## Shared speaking-avatar and character animation engine | 24 November 2026 | DEFERRED IDEAS E–H
 
 **Owner decision:** Record these four proposals as ideas only, separate from the approved AI knowledge, courses, research and SCOUT development. No implementation, production changes, purchases, paid API use or publication of personal likenesses authorised. Retain launch priorities and KISS, free-first, provider-neutral, browser-first design.
