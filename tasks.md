@@ -8,6 +8,18 @@
 - Distinguish source committed, awaiting review, accepted release, deployed and tested; do not call an untested draft a full release.
 - [ ] Review and apply these rules in the canonical Dev/bootstrap guidance, including any conflicting older archive guidance; owner approval before modifying those files. Existing archives are not automatically deleted or moved.
 
+## P1 — ALAN TURING TRIBUTE | HIGH PRIORITY / TO DO | 1 December 2026
+
+**Owner decision:** Replace the annual reminder with an unscheduled P1 publication task. Recover the existing original tribute, not a silently rewritten substitute. The remembered title is **Sir Ehrenritter der Zukunft: Alan Turing** (symbolic honorary knight, not an actual knighthood). Original discussion dated 10 October 2026; PDF and HTML locations not yet confirmed.
+
+- [ ] Recover and compare the original HTML, illustrated PDF and original LinkedIn/WhatsApp text from prior chats, Library/local files and Aletheia repositories. Preserve the author's wording and AI-authorship disclosure; distinguish original from any reconstruction.
+- [ ] Review historical claims and the symbolic title; verify the Pet Shop Boys' *A Man from the Future* (released 9 October 2026): https://www.petshopboys.co.uk/news/2026-10-09/a-man-from-the-future-4
+- [ ] Prepare the original/reviewed HTML article for the existing Aletheia Articles index, with optional PDF and cleared illustrations. Verify actual public visitor URL before sharing.
+- [ ] Check Townsend Music Awin programme approval and generate/test the authorised publisher-specific link to the appropriate album format; disclose commercial links separately from evidence. Ordinary product link: https://townsendmusic.store/product/a-man-from-the-future-lp-vinyl . No commission or tracking success assumed.
+- [ ] Prepare Facebook, LinkedIn and YouTube adaptations for owner review; use only cleared imagery/music, no unlicensed album audio. Publish/send only after separate approval and verify actual destinations and aggregate results.
+
+**Status:** P1, unscheduled; original files not yet recovered, affiliate tracking not verified, no article/social publication authorised by this task entry. Review through the existing Aletheia Task Review.
+
 ## AIXPERT-0.1 | COURSE SOURCE PUBLISHED / REVIEW AND PUBLIC COURSE PENDING | 28 November 2026
 
 - [x] Recovered and published [AIxpert 0.1](aletheia-learn/Aletheia-AIxpert-course.md), all 13 lessons, and [Claude Academy review](aletheia-learn/aletheia-claude-academy-course-review-2026-11-18.md), [course knowledge review](aletheia-learn/Aletheia-course-knowledge-review.md). Read back from main. [Publication receipt](aletheia-learn/AIxpert-publication-receipt-2026-11-28.md). Existing [Course Vibe](aletheia-writing-vibe/aletheia-course-vibe.md) preserved.
