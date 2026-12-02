@@ -8,6 +8,36 @@
 - Distinguish source committed, awaiting review, accepted release, deployed and tested; do not call an untested draft a full release.
 - [ ] Review and apply these rules in the canonical Dev/bootstrap guidance, including any conflicting older archive guidance; owner approval before modifying those files. Existing archives are not automatically deleted or moved.
 
+## P1 — AIdo & Atlas Plus | 2 December 2026
+
+**Status:** Owner approved filing and priority on 2 December 2026 ("Make it so"). Research and verification only; preserve P0 launch priorities. Extends the previously parked Atlas/AIdo record below; earlier record retained for history. [Proposal 0.1](aletheia-aido-atlas-plus-proposal.md) · [Atlas 0.1 canonical research](https://github.com/KarstenEvans/aletheia/blob/main/atlas/Aletheia-Atlas.md).
+
+- [x] File consolidated research proposal.
+- [ ] Inventory existing discovery infrastructure and extend Atlas Plus cross-project catalogue without duplicating Atlas/A2Z.
+- [ ] Develop portable AIdo Inspector: blind discovery, direct/indexed retrieval, navigation, understanding and citation tests.
+- [ ] P2: Swindon Business AIdo via existing Business Brain and business-development system.
+- [ ] P3: AIdo Observatory; measure real visibility and referrals, not artificial traffic.
+
+## P1 — Distributed Hosting & AI Retrieval | 2 December 2026
+
+- [ ] Baseline GitHub/Swindon ordinary browser versus AI access; verify Search Console ownership, live URL inspection and indexing.
+- [ ] Compare GitHub custom hostname and Cloudflare Pages; first proposed pilot atlas.swindon.org.uk with dated HTML/MD/TXT/XML/JSON markers. Test before indexing; separate DNS/deployment approval required.
+- [ ] Consider further Swindon subdomains only after pilot; retain canonical GitHub sources and existing working routes.
+- [ ] HTML discovery companions, Swindon doorway, cross-site sitemap submission with verified ownership; custom sites.xml is not a standard sitemap.
+
+See [proposal](aletheia-aido-atlas-plus-proposal.md). No hosting migration, spending, DNS or production change authorised.
+
+## P2 — Aletheia Browser & Ego Lite | 2 December 2026
+
+- [x] File [Browser/Ego Lite proposal 0.1](aletheia-browser-egolite.md).
+- [ ] Review existing workflow skills and tool contract; propose portable browser skill with optional Ego/Playwright adapters.
+- [ ] With separate installation approval, clean-profile read-only pilot on Windows; test public links/search/buttons, collect evidence and compare ordinary browser.
+- [ ] Evaluate AIdo Inspector, Awin, Search Console, SCOUT, Go Walkabout, Swindon editorial/shopping/directory, social drafts and maintenance applications.
+- [ ] P2: optional AI Easy / 007 Agent local integration, only after measured benefit and review; no compulsory paid AI or backend.
+- [ ] P3: AI-PI browser execution after authority/security and runtime tests.
+
+No installation, account access changes, external actions or new automation authorised. Review all three tasks via existing Aletheia Task Review. Stop after filing.
+
 ## P1 — ALAN TURING TRIBUTE | HIGH PRIORITY / TO DO | 1 December 2026
 
 **Owner decision:** Replace the annual reminder with an unscheduled P1 publication task. Recover the existing original tribute, not a silently rewritten substitute. The remembered title is **Sir Ehrenritter der Zukunft: Alan Turing** (symbolic honorary knight, not an actual knighthood). Original discussion dated 10 October 2026; PDF and HTML locations not yet confirmed.
