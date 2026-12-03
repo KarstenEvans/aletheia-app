@@ -1,5 +1,33 @@
 # Aletheia Apps — Ideas
 
+## Keeping AI on the beaten track — context, compaction, recall and conversational adaptation | 3 December 2026 | FUTURE ARTICLE / IDEA ONLY
+
+**Owner request:** Record the idea for a future PDF/article, not a new app or protocol amendment. Return to finishing the Translator. Suggested working title: *Keeping AI on the Ball: Loading, Reloading and the Desert of Compaction*. Optional Thalia humour: “computational constipation” and “rubbing off on AI”; distinguish the metaphor from the mechanism.
+
+**Practical observation from engineering/BIM document review:** A practitioner has observed that long document-checking conversations, particularly in Copilot, can produce less reliable use of early-loaded documents. A typical task compares a BIM Execution Plan (BEP) against a dozen or more applicable specifications, standards, procedures and information requirements. The initial BEP is needed to identify which references to obtain; by the time those references have been found, downloaded and reviewed, the AI may no longer use the original BEP reliably. The practitioner proposes reloading or explicitly reopening the original BEP near the point of checking, and positioning the most relevant reference (e.g. as-built requirements when checking the as-built section) late in the active context. These are observations and proposed techniques, not measured Copilot thresholds or proof that compaction occurred. No confidential project documents or identifying details included.
+
+**Proposed loading and reloading workflow (test before recommending as proven):**
+
+1. Load the target document first; ask for an inventory of applicable references, document identifiers, revisions and relevant sections. Record the checking objective and source inventory in a small portable Markdown checkpoint.
+2. Obtain the actual authorised reference documents. Do not rely on filenames, a generated summary or assumed access; verify revisions, applicability and exact clauses.
+3. Divide the review into bounded topics; load/reopen the relevant references for each topic, putting the most directly applicable source near the checking request. Reopen the original target document or exact target section at the end of the loading sequence. If context is already overloaded, use a fresh conversation with the checkpoint and only the relevant source material instead of repeatedly appending full PDFs.
+4. Restate the precise checking task at the point of execution. Ask for a clause-by-clause evidence table: target page/section, reference identifier/revision/clause, requirement, finding, uncertainty/missing source, and proposed human review. Require exact source verification before a compliance conclusion; “not found” is not “compliant.”
+5. Preserve original documents and a traceable checkpoint, not just the AI's digest. Reopening a source is retrieval/re-grounding, not necessarily reversing an internal compressed state. Human review remains essential for consequential engineering decisions.
+
+**Article research questions:** distinguish active context limits, document retrieval/indexing, context position effects (including “lost in the middle”), conversation compaction, prompt caching, persistent memory, attention and model weights. Investigate what is known about loss of detail and rule adherence versus what is merely inferred. Explore reloading, selective recall, checkpoints, fresh context, task anchoring and small source batches. Examine conversational adaptation, banter, preferences and cross-chat memory (“rubbing off”) without claiming that ordinary dialogue retrains model weights or creates human desires. Distinguish remembering a rule, retrieving it, recognising applicability and actually complying. Do not add protocol rules merely because an existing rule was not applied.
+
+**Bounded future experiment:** use synthetic/non-confidential BEPs and reference PDFs with known clause-level answers; compare target-first only, target-first plus target reopened last, topical-reference-last, and fresh-chat small batches. Keep exact document versions, question, model/product, date and scoring criteria fixed where feasible; repeat trials and record omissions, false compliance claims, citation accuracy and correct identification of missing information. Separate the measured outcome from unobservable internal mechanisms. Compare Copilot and ChatGPT only if the same evidence/task can be used and relevant product settings are recorded. No experiments, new features or PDF publication authorised by this entry.
+
+**Verified research leads (3 December 2026):**
+- [OpenAI API — Compaction](https://developers.openai.com/api/docs/guides/compaction): documented token-threshold and standalone mechanisms, opaque encrypted compacted state; does not establish the internal thresholds or algorithms used by a particular ChatGPT or Copilot session.
+- [Lost in the Middle — Liu et al., TACL 2024](https://aclanthology.org/2024.tacl-1.9/): controlled long-context position/length experiments; relevant prior evidence, not proof of the proposed PDF-loading procedure on current products.
+- [OpenAI — Dreaming: Better memory for a more helpful ChatGPT](https://openai.com/index/chatgpt-memory-dreaming/): background memory synthesis, continuity, preferences and freshness; distinguishes personalisation from ordinary in-context adaptation.
+- [OpenAI — Memory in ChatGPT](https://help.openai.com/en/articles/8590148-memory-in-chatgpt): relevant context retrieval is selective, not necessarily a search of every past conversation on every turn.
+
+**Status:** idea captured only. Future PDF/article, research and practical validation require separate approval. Existing Aletheia and Thalia protocols unchanged.
+
+---
+
 ## AMPSE — Aletheia Mechanical Pressure Swing Electrolysis | 1 December 2026 | LOW PRIORITY / IDEA ONLY
 
 **Owner decision:** Park MPSE (Mechanical Pressure Swing Electrolysis) as AMPSE, a low-priority research idea. No development, experiments, spending or patent filing authorised. Evaluate existing pressure-swing electrolysis literature before any future work. Technical implementation details remain private pending a novelty review; efficiency and patentability are unverified.
