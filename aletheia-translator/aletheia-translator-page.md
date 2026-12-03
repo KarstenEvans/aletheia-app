@@ -2,7 +2,7 @@
 
 [Aletheia Protocol](https://github.com/KarstenEvans/aletheia-protocol) · [Thalia Protocol](https://github.com/KarstenEvans/thalia-protocol/blob/main/THALIA_PROTOCOL.md)
 
-Version 0.1.10 — 2026-12-03. Canonical translator: [aletheia-translator.md](aletheia-translator.md). HANDOFF, not connected AI.
+Version 0.1.11 — 2026-12-03. Canonical translator: [aletheia-translator.md](aletheia-translator.md). HANDOFF, not connected AI.
 
 ## Reconstruction
 Mobile-first semantic HTML, single Start button, default English/Thai, editable other language, one mode selector (TRANSLATE default, LEARN optional), one provider selector (exactly six choices: ChatGPT explicitly selected on fresh load, then Google Gemini, DeepSeek, Claude, Qwen, Microsoft Copilot last; disable selector autocomplete and initialize ChatGPT in script). Embed full canonical Markdown at build time (update together); append session language pair, mode, first expected input, politeness, phonetics, review preference and START. Copy synchronously and open one provider from same click; manual textarea, copy and direct link if blocked. No cross-origin auto-paste, no device microphone controls, no backend or storage. Dictation in the receiving AI is the default; live voice optional. Direct Markdown download, resources link, accessible status, keyboard focus, dark mode and reduced motion. Shared constellation CSS/JS and five fallback links; no advertising in this pilot. Resources page free-first. Related learning app unchanged.
@@ -35,3 +35,7 @@ Verify embedded source equals canonical file, JS syntax, provider URLs and relat
 ## Owner-selected restoration and launch size — 2026-12-03
 
 Restore v0.1.6 from known commits, not the alternate v0.1.7 conversation-card implementation. Main selected AI opens in a requested 900 × 740 desktop popup with screen bounds, resizable and scrollable; mobile normal tab, manual direct link if blocked. Manual direct link requests same desktop dimensions. Small independent player retains original approximately 400 × 800 dimensions, explicit speech buttons and no autoplay. Preserve existing expanded resources and .html compatibility redirects. Actual browser placement/size depends on browser policy. Source equality and static checks only; live runtime and voice testing pending.
+
+## Compact draft controls — v0.1.11
+
+Default native dictation uses the editable composer and its actual Send event; no translation before submission and no second confirmation. Where the receiving host genuinely supports an interactive draft card, use an editable multiline field, a compact content-width Translate button that submits the current edited value as an explicit Translate: source confirmation, and an adjacent accessible Read aloud icon only when real independent draft speech is available. No copy or timed auto-submit; no fake controls. Standard ChatGPT Send arrow cannot be renamed by the launcher or Markdown. Optional REVIEW ON retains manual TRANSLATE / Translate: corrected sentence fallback. No new backend or cross-origin access. Regression: edit a name, verify edited value submitted exactly once, speaker does not submit, unsupported controls fall back honestly. Existing browser window sizes, playback and resources unchanged.
