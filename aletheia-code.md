@@ -118,3 +118,27 @@ If a fragment grows into a multi-stage workflow, move it into a dedicated app an
 3. Separate creative leads from verified current data. For Job Search, only individually checked employer application pages may be labelled currently open.
 4. Feed any accepted insight through Improve **once**, not recursively.
 5. Preserve privacy and user confirmation on consequential actions.
+
+## CHAT-COMMAND-BUTTONS
+1. Show compact, content-width buttons for the app's existing explicit commands when the host genuinely exposes interactive chat actions. One deliberate click submits exactly the corresponding command as a new user turn. Adapt language-specific labels to the selected language.
+2. Keep typed commands as the portable fallback. Do not render fake buttons, auto-submit on render, or confuse a chat action with direct audio playback.
+3. Native dictation already supports stop-recording, edit, and Send on supported hosts; do not duplicate it with an unnecessary editor.
+4. Verify actual clicks in the receiving AI, not just the Markdown instructions. Translator field evidence: a previous editable-card submit action worked; current HELP button behaviour remains to be tested.
+
+**Example source:** [Aletheia Translator](aletheia-translator/aletheia-translator.md).
+
+## ISOLATED-READ-ALOUD
+1. Keep the native target sentence, pronunciation guide and source sentence as separate values. Pass only the selected native sentence to actual speech synthesis; choose a matching language voice, feature-detect availability, and never speak the pronunciation guide automatically.
+2. For ordinary AI whole-response Read Aloud, emit the target sentence alone if independent sentence playback is unavailable. A separate NOTES user turn may return the saved guide and source without changing translation mode. This target-only + manual NOTES pattern was field-tested by the owner in Norwegian on 4 December 2026.
+3. Genuine independent audio components may display notes separately; do not assume Markdown, timing, or visual boxes can change host speech. Automatic second assistant messages require actual host support. A one-click NOTES command remains a user action, not automatic output.
+4. For Aletheia-controlled browser speech only, the existing optional visible exclusion convention removes marked text before speech, including multiline blocks and unclosed opening markers:
+
+```javascript
+function speechText(text) {
+    return String(text).replace(/<\|[\s\S]*?(?:\|>|$)/g, '').trim();
+}
+```
+
+Apply this only to the string passed to speech synthesis, not the original displayed data. The five filter cases were checked in Translator v0.1.12 (multiline, multiple blocks, unclosed, unmarked and notes-only). This is not a native ChatGPT/Copilot markup feature or a verified LibriVox encoding. Actual speech and matching voices remain device-dependent.
+
+**Implementation:** [Translator HTML](aletheia-translator/aletheia-translator.htm) (`speechText`, `sayField`, `matchingVoices`); reuse existing ACCESSIBILITY-LAYER-GATE for ordinary page read-aloud. Do not duplicate the browser player or change shared accessibility code without approval.
