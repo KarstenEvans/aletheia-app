@@ -23,6 +23,16 @@
       "profile_status": "researched draft; review before publication",
       "catalogue_scope": "14 selected works; non-exhaustive; edition ISBNs unverified",
       "checked": "2026-09-28"
+    },
+    {
+      "name": "Sith Daddy",
+      "slug": "sith-daddy",
+      "profile": "aletheia-sith-daddy.md",
+      "resources": "aletheia-sith-daddy-rsc.md",
+      "catalogue": "sith-daddy.csv",
+      "profile_status": "incomplete research draft; one song craft case study",
+      "catalogue_scope": "8 selected recording releases; six public lyricist/composer credits; no books verified",
+      "checked": "2026-12-06"
     }
   ]
 }

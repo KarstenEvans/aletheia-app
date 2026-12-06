@@ -17,6 +17,9 @@ The folder contains **public, reviewable, evidence-led writer profiles**, compan
 - [Terry Pratchett visitor resources](aletheia-terry-pratchett-rsc.htm) · [canonical Markdown](aletheia-terry-pratchett-rsc.md)
 - [Terry Pratchett catalogue](terry-pratchett.csv) (41 Discworld novels plus 23 selected additional titles, five individually identified Audible links and 59 blank/pending audio destinations; title-specific Bookshop searches are untracked, not a complete bibliography of every edition).
 
+## Additional research draft
+- [Sith Daddy WriterVibe](aletheia-sith-daddy.md) · [Resources](aletheia-sith-daddy-rsc.md) · [Selected music releases CSV](sith-daddy.csv). Incomplete lyric-writing case study; not a completed author profile.
+
 ## Publication/permissions
 The static Writing Vibe page can download three generated files, but cannot directly save to GitHub without a separately authorised write-capable agent/connector. An explicit public catalogue edit must be reviewed; never embed a token in client code. In a connected Aletheia session with GitHub write permissions, verify the present tree/sha, check namesakes and source receipts, then save to this folder and update the manifest. Avoid copyrighted full-text copies.
 

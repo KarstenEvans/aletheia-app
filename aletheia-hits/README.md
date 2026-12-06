@@ -7,7 +7,7 @@
 ## Start here
 
 - [Canonical Aletheia Hits workflow](aletheia-hits.md)
-- [HitsVibe profiles](hits/README.md): [Faithless](hits/faithless-hits-vibe.md) · [Kraftwerk](hits/kraftwerk-hits-vibe.md) · [Daft Punk](hits/daft-punk-hits-vibe.md) · [Soft Cell](hits/soft-cell-hits-vibe.md)
+- [HitsVibe profiles](hits/README.md): [Faithless](hits/faithless-hits-vibe.md) · [Kraftwerk](hits/kraftwerk-hits-vibe.md) · [Daft Punk](hits/daft-punk-hits-vibe.md) · [Soft Cell](hits/soft-cell-hits-vibe.md) · [Sith Daddy](hits/sith-daddy-hits-vibe.md) (draft)
 - [I'm Leaving: copyable multi-AI prompt](projects/im-leaving/Im-Leaving-Universal-Prompt.md) and [original lyrics](projects/im-leaving/Im-Leaving-Lyrics.md)
 - [Structure audit](STRUCTURE-AUDIT.md)
 - [Voice Studio: Maxi Jazz-researched original voice profile](../aletheia-voice-studio/voice-vibes/Maxi%20Jazz%20VoiceVibe/Maxi%20Jazz%20VoiceVibe.md)

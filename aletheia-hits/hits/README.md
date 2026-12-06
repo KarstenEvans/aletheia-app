@@ -9,6 +9,8 @@ A **HitsVibe** is a source-led study of *musical and lyrical mechanisms*, not a 
 - [Daft Punk HitsVibe](daft-punk-hits-vibe.md): interlocking groove, selective loops, processed voices as instruments, additive/subtractive arrangement.
 - [Soft Cell HitsVibe](soft-cell-hits-vibe.md): intimate/minimal electronics, theatrical urgency, dark satire, vocal imperfections.
 
+- [Sith Daddy HitsVibe](sith-daddy-hits-vibe.md): GP-YOU, technical wordplay and repeatable hooks; draft, audio not independently auditioned.
+
 ## Recommended schema for future files
 
 `title, id, sources, observed techniques, transfer rules, experiment, things not to copy, evidence confidence, test rubric`. Any reference artist can inspire a genuinely new composition; avoid copying lyrics, melody, vocal identity or master recordings.

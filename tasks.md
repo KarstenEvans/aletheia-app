@@ -1461,3 +1461,10 @@ The owner explicitly retained the ChatGPT-hosted copy as a test site. It remains
 
 - [ ] Resume only after current Swindon.org.uk and Aletheia Worldwide AI site launch priorities. Canonical research record: [Aletheia Atlas 0.1](https://github.com/KarstenEvans/aletheia/blob/main/atlas/Aletheia-Atlas.md). Mapping the world for humans and AI. AIdo: Joining the dots, not chasing the clicks.
 - Owner direction: prioritise existing machine-readable discovery aids across Aletheia, Atlas, Swindon and RIP-UK; identify relevant W3C/community standards and Cloudflare options, without inventing another protocol. Integrate Business Discovery Profiles with existing Business Brain/business-development system. Retain optional Resources+, affiliate scale and disclosed sponsorship; niche missing-data research is lower commercial priority. AI Easy deferred. No implementation, spending, new automation or live deployment authorised. Review via existing task review when appropriate; no new reminder.
+
+
+## EARWORM | 6 December 2026 | Owner-approved publication
+- [x] Add Sith Daddy HitsVibe 0.1 and incomplete WriterVibe 0.1, selected recording catalogue and explicit manifests to existing libraries; source commit verification follows.
+- [ ] Thalia HumourVibe: verify separate repository commit and browser index.
+- [ ] The Earworm Pandemic PDF: binary transfer to `KarstenEvans/aletheia/articles/the-earworm-pandemic.pdf` pending; update article index and sitemap only once file is present. Verify public links and report back.
+- [ ] Independent listening, lyric and credits review; check radio edit and affiliate eligibility. No social posting authorised.

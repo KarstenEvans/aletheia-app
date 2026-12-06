@@ -1,6 +1,6 @@
 {
   "schema": "aletheia-hits/hits-vibes/0.1.0",
-  "updated": "2026-10-31",
+  "updated": "2026-12-06",
   "free_first": true,
   "description": "Explicit source-led HitsVibe manifest. Descriptive research; does not reproduce artists or supply an audio generator.",
   "hits": [
@@ -24,6 +24,11 @@
       "id": "soft-cell",
       "name": "Soft Cell HitsVibe",
       "path": "hits/soft-cell-hits-vibe.md"
+    },
+    {
+      "id": "sith-daddy",
+      "name": "Sith Daddy HitsVibe",
+      "path": "hits/sith-daddy-hits-vibe.md"
     }
   ],
   "projects": [
