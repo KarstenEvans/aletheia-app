@@ -15,7 +15,8 @@
 - [x] Publish [ToomorrowMan and the Starship with Too Many Captains](stories/ToomorrowMan-and-the-Starship-With-Too-Many-Captains.md); update stories/stories.json and stories/index.html; read back all three.
 - [ ] Upload approved PDF and separate original cover to Aletheia articles; add links to article and index after actual files exist. Local binary-to-connector handoff unavailable in current session.
 - [ ] Create dedicated Aletheia Accord GitHub Discussion (connector lacks discussion creation); link to it from article and final YouTube comment.
-- [ ] Owner review story 0.1. Create original starship bridge and moon observatory illustrations, add actual image files and measured hotspots; restore opening/closing Round Table camera cues. Keep original story narrative unless approved changes.
+- [x] Owner reviewed story 0.1; three approved WebP files uploaded and their Git blob hashes match the local assets. Restored all four image cues and validated named hotspots; read back exact canonical story with prose and voice commands unchanged (commit eaa22511f105f79091e5445573a63d5b89abfeb9). A dedicated moon observatory image was not created; the current approved artwork uses the starship bridge and two round-table scenes.
+- [ ] Confirm illustrated browser playback after GitHub Pages deployment.
 - [ ] Verify real Pages deployment, browser narration and camera playback on desktop and mobile; finalise YouTube comment with public article, PDF and dedicated discussion links. No YouTube posting authorised by this entry.
 
 ## P1 — AIdo & Atlas Plus | 2 December 2026
