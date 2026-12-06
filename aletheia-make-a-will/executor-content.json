@@ -1,0 +1,345 @@
+{
+  "version": "0.1",
+  "checked": "2026-12-06",
+  "sections": [
+    {
+      "id": "start",
+      "title": "First: look after people and find the papers",
+      "intro": "You do not have to finish everything today. Start with what keeps people, pets and the home safe.",
+      "items": [
+        "Make sure anyone needing immediate care has help. Arrange pet care and protect the home, keys and important papers.",
+        "Follow the medical examiner or coroner process. In England and Wales, registration is normally due within five days of medical-examiner confirmation that you can register.",
+        "Find the signed original will and any updates. Identify the executors and tell them. Keep older wills until the probate position is clear.",
+        "Ask the registrar how many death-certificate copies you are likely to need. Different organisations accept different documents.",
+        "Find funeral wishes before booking. Ask the bank or insurer about paying an invoice directly. Agree who is arranging the funeral and what it will cost."
+      ]
+    },
+    {
+      "id": "role",
+      "title": "Am I the executor, and do I have to do it?",
+      "intro": "An executor is named in the will to deal with the estate. They may also inherit. A relative does not become executor simply by being next of kin.",
+      "items": [
+        "Read the will to see who is appointed and any replacements. Agree how co-executors will share the work and who will apply for a grant if needed.",
+        "You can often apply for probate yourself and pay a professional for selected help. A solicitor is not automatically required to act as paid executor.",
+        "If you cannot or do not want to act, read the official options for giving up the right to apply or reserving power. Get advice before administering assets if you may step aside.",
+        "If there is no will or nobody suitable can act, the administrator route applies. Check who is entitled to apply rather than assuming the nearest relative has authority.",
+        "The deceased person’s lasting power of attorney ends at death. An attorney appointment does not continue as permission to administer that person’s estate."
+      ]
+    },
+    {
+      "id": "money",
+      "title": "Bank accounts and keeping bills paid",
+      "intro": "Tell each bank through its bereavement team. Ask what it needs and what can be paid now. Do not use the deceased person’s card, PIN or online login.",
+      "items": [
+        "For a sole account, the bank normally restricts access after notification. Ask about its small-estate release process, when a grant is needed and whether it can pay a funeral invoice, court fee or Inheritance Tax directly. Policies differ; ordinary household bills may not qualify.",
+        "For a joint account, tell the bank and ask whether the survivor can continue with their own card and access, and what happens to direct debits. Do not assume every type of joint product follows the same rules.",
+        "Planning ahead: a trusted adult child or partner could be a joint holder if the bank allows. Discuss withdrawals, overdraft liability, ownership and the intended inheritance before changing an account. Tax, benefits and family circumstances may also matter.",
+        "A third-party mandate or authorised contact is different from joint ownership. Ask the bank to confirm the arrangement in writing. A modest joint bills account or accessible funds held by the intended survivor may be alternatives to sharing all savings.",
+        "List essential bills, dates and payment sources. Contact the mortgage lender, insurer and suppliers promptly if payments may stop; ask for an agreed arrangement. Do not cancel every direct debit at once.",
+        "Check whether pension or benefit payments received after death must be repaid. Keep a record of money used for the estate. Estate debts are not automatically a relative’s personal debts; joint borrowing or guarantees can be different."
+      ]
+    },
+    {
+      "id": "notify",
+      "title": "Tell the organisations that need to know",
+      "intro": "Tell Us Once helps with government notifications. It does not replace contacting banks, insurers, utilities and most private pension providers.",
+      "items": [
+        "Use the Tell Us Once reference within 28 days of issue, before it expires. Some listed public-sector pension schemes are covered; check the service’s current list.",
+        "Work through banks, building societies, NS&I, investments, pensions, insurance, employer, mortgage, utilities, landlord and subscriptions. Record the date, next step and any reply.",
+        "Use the free Death Notification Service for participating financial organisations if it suits you. Confirm which providers it covers and follow their requests for documents.",
+        "Ask each organisation which evidence it needs and how to send it securely. Do not attach identity or account documents to an unverified email address.",
+        "Record personal identifiers by where their documents are held. Keep NI/NHS numbers, full bank details and login secrets out of ordinary worksheets and messages."
+      ]
+    },
+    {
+      "id": "home",
+      "title": "The home, mortgage and belongings",
+      "intro": "Protect the property while the estate is being dealt with. Ownership and insurance affect the next steps.",
+      "items": [
+        "Tell the home insurer about the death and any change in occupancy. Ask about empty-home conditions, inspections, heating and security. Keep essential cover in place.",
+        "Find the title/ownership papers, mortgage statement and insurance policy. Ask the lender about payments, interest and any life cover. A mortgage does not disappear just because the borrower died.",
+        "Establish sole ownership, joint tenancy or tenancy in common. For a joint owner’s death, the Land Registry route differs from transferring a sole owner’s title to a beneficiary or selling it. Follow the official guide or use a conveyancer.",
+        "List valuable items and vehicles, with dated valuations where needed. Avoid giving things away before authority, debts, tax and beneficiary entitlements are clear.",
+        "For rented property, speak to the landlord about the tenancy and anyone still living there before agreeing to end it."
+      ]
+    },
+    {
+      "id": "probate",
+      "title": "Find what exists and check whether probate is needed",
+      "intro": "Probate is the legal authority to deal with an estate when a grant is required. Some estates do not need a grant.",
+      "items": [
+        "Make a provider and document list. Look for bank and investment statements, NS&I holdings, pensions, insurance, property, debts, unpaid bills and records of gifts. Use official pension tracing to find providers, not as a search for pension balances.",
+        "Ask providers for their date-of-death figures and release requirements. Keep ownership and joint assets clear. Pension and insurance benefits may follow nominations or scheme rules rather than the will.",
+        "Estimate the estate and check tax reporting. If Inheritance Tax is payable, its normal payment deadline is the end of the sixth month after the month of death. A required IHT400 normally has a 12-month filing deadline; payment and filing are different tasks.",
+        "Use the current GOV.UK probate route and fee page. The original signed will is normally required and becomes public after probate; keep private provider records separate.",
+        "Seek help with disputes, unclear wills, foreign assets, trusts, vulnerable beneficiaries, significant tax questions or an estate that may not cover its debts. Do not pay creditors in a guessed order if the estate may be insolvent."
+      ]
+    },
+    {
+      "id": "settle",
+      "title": "Settle carefully and keep a simple account",
+      "intro": "There is no promise that an estate will finish in six months. Property, tax and disputes may take longer.",
+      "items": [
+        "Collect assets using the correct authority. Keep estate funds and receipts clearly accounted for and ask about an executor account if useful.",
+        "Record money received, bills and expenses paid, and amounts still due. Do not distribute the remainder before debts, taxes and potential claims have been considered.",
+        "Read official guidance on creditor notices and the period before distributing. The usual notice period is not a universal guarantee against every claim.",
+        "Prepare a final account, agree any necessary tax matters, distribute to the right people and obtain receipts. Keep copies of the administration records securely.",
+        "If you need help, take a factual one-page brief and questions to an independent adviser. Ask for the scope and costs in writing."
+      ]
+    },
+    {
+      "id": "digital",
+      "title": "Digital accounts, memories and the next review",
+      "intro": "Check what should be preserved before asking a provider to close an account.",
+      "items": [
+        "List important photos, messages, files, websites and subscriptions and the person who should discuss them with the provider. Keep passwords and recovery secrets separately.",
+        "Google’s official deceased-user process says closing an account prevents a later request for its contents. Wait for any contents request to finish before asking for closure.",
+        "Planning ahead: check provider legacy tools. Google Inactive Account Manager is triggered by inactivity; Apple Legacy Contact needs the designated access key and death certificate and excludes some data.",
+        "Review pension nominations, contact details and the folder after changes in family, home, accounts or health arrangements, and at least at a chosen regular review.",
+        "Try the handover: can the trusted person find the original will’s location, first contact and next action from the Start Here sheet? Record what needs making clearer."
+      ]
+    }
+  ],
+  "letters": [
+    {
+      "title": "Bank or building society",
+      "text": "Subject: Bereavement enquiry - [name of person who died]\n\nDear bereavement team,\n\nI am writing about [name], who died on [date]. My role is [executor named in the will / joint account holder / person notifying you / other - state accurately]. A grant has [not yet been obtained / been obtained, details to be supplied securely].\n\nPlease tell me your bereavement process, the documents needed, whether a grant is required and how to obtain date-of-death balances. Please explain any joint-account and direct-debit arrangements and whether urgent permitted expenses can be paid directly.\n\nPlease tell me the official secure route for any identity, account or supporting documents.\n\nYours faithfully,\n[Your name]\n[Safe contact details]"
+    },
+    {
+      "title": "Pension provider",
+      "text": "Subject: Bereavement enquiry - [name of person who died]\n\nDear bereavement team,\n\nI am writing about [name], who died on [date]. My role is [executor named in the will / joint account holder / person notifying you / other - state accurately]. A grant has [not yet been obtained / been obtained, details to be supplied securely].\n\nPlease explain the scheme’s death-benefit process, any relevant nomination and documents required. Please confirm whether any payments need returning and how to obtain the information required for the estate’s tax review.\n\nPlease tell me the official secure route for any identity, account or supporting documents.\n\nYours faithfully,\n[Your name]\n[Safe contact details]"
+    },
+    {
+      "title": "Life insurer or funeral-plan provider",
+      "text": "Subject: Bereavement enquiry - [name of person who died]\n\nDear bereavement team,\n\nI am writing about [name], who died on [date]. My role is [executor named in the will / joint account holder / person notifying you / other - state accurately]. A grant has [not yet been obtained / been obtained, details to be supplied securely].\n\nPlease explain how the appropriate claimant can check the policy or plan and make a claim. Please confirm who should apply, what documents are required and whether any payment or service can be arranged for the funeral.\n\nPlease tell me the official secure route for any identity, account or supporting documents.\n\nYours faithfully,\n[Your name]\n[Safe contact details]"
+    },
+    {
+      "title": "Employer or payroll team",
+      "text": "Subject: Bereavement enquiry - [name of person who died]\n\nDear bereavement team,\n\nI am writing about [name], who died on [date]. My role is [executor named in the will / joint account holder / person notifying you / other - state accurately]. A grant has [not yet been obtained / been obtained, details to be supplied securely].\n\nPlease tell me the process for final pay, expenses, death-in-service cover and any pension contact. Please identify documents needed by the appropriate representative and any property that should be returned.\n\nPlease tell me the official secure route for any identity, account or supporting documents.\n\nYours faithfully,\n[Your name]\n[Safe contact details]"
+    },
+    {
+      "title": "Mortgage lender",
+      "text": "Subject: Bereavement enquiry - [name of person who died]\n\nDear bereavement team,\n\nI am writing about [name], who died on [date]. My role is [executor named in the will / joint account holder / person notifying you / other - state accurately]. A grant has [not yet been obtained / been obtained, details to be supplied securely].\n\nPlease refer this to your bereavement team. Please explain payment arrangements, interest, insurance and the documents you require. Essential household payments may need a temporary arrangement; please confirm the available options in writing.\n\nPlease tell me the official secure route for any identity, account or supporting documents.\n\nYours faithfully,\n[Your name]\n[Safe contact details]"
+    },
+    {
+      "title": "Home insurer",
+      "text": "Subject: Bereavement enquiry - [name of person who died]\n\nDear bereavement team,\n\nI am writing about [name], who died on [date]. My role is [executor named in the will / joint account holder / person notifying you / other - state accurately]. A grant has [not yet been obtained / been obtained, details to be supplied securely].\n\nPlease explain the cover and any changes required after the policyholder’s death. Please confirm conditions if the home is empty, how premiums can continue and whom to contact before making changes.\n\nPlease tell me the official secure route for any identity, account or supporting documents.\n\nYours faithfully,\n[Your name]\n[Safe contact details]"
+    },
+    {
+      "title": "Energy, water or other household supplier",
+      "text": "Subject: Bereavement enquiry - [name of person who died]\n\nDear bereavement team,\n\nI am writing about [name], who died on [date]. My role is [executor named in the will / joint account holder / person notifying you / other - state accurately]. A grant has [not yet been obtained / been obtained, details to be supplied securely].\n\nPlease explain how to update this account and keep necessary services running. Please confirm any meter readings, balance, payment arrangements and documents required. Please do not treat this message as an instruction to disconnect the property.\n\nPlease tell me the official secure route for any identity, account or supporting documents.\n\nYours faithfully,\n[Your name]\n[Safe contact details]"
+    },
+    {
+      "title": "Council tax or local council service",
+      "text": "Subject: Bereavement enquiry - [name of person who died]\n\nDear bereavement team,\n\nI am writing about [name], who died on [date]. My role is [executor named in the will / joint account holder / person notifying you / other - state accurately]. A grant has [not yet been obtained / been obtained, details to be supplied securely].\n\nPlease confirm what needs to be updated following the death, any relevant occupancy change and the documents required. Please explain how the appropriate person can check the bill and any applicable reduction or exemption.\n\nPlease tell me the official secure route for any identity, account or supporting documents.\n\nYours faithfully,\n[Your name]\n[Safe contact details]"
+    },
+    {
+      "title": "Landlord or managing agent",
+      "text": "Subject: Bereavement enquiry - [name of person who died]\n\nDear bereavement team,\n\nI am writing about [name], who died on [date]. My role is [executor named in the will / joint account holder / person notifying you / other - state accurately]. A grant has [not yet been obtained / been obtained, details to be supplied securely].\n\nPlease explain the tenancy and payment steps following the death, including the position of anyone still living at the property. Please confirm the appropriate contact and documents before any tenancy-ending or clearance arrangements are made.\n\nPlease tell me the official secure route for any identity, account or supporting documents.\n\nYours faithfully,\n[Your name]\n[Safe contact details]"
+    },
+    {
+      "title": "Subscription or membership provider",
+      "text": "Subject: Bereavement enquiry - [name of person who died]\n\nDear bereavement team,\n\nI am writing about [name], who died on [date]. My role is [executor named in the will / joint account holder / person notifying you / other - state accurately]. A grant has [not yet been obtained / been obtained, details to be supplied securely].\n\nPlease explain how the appropriate representative can review, transfer or end this membership. Please confirm any balance, renewal, refund or equipment-return steps before closure.\n\nPlease tell me the official secure route for any identity, account or supporting documents.\n\nYours faithfully,\n[Your name]\n[Safe contact details]"
+    },
+    {
+      "title": "Digital account or website provider",
+      "text": "Subject: Bereavement enquiry - [name of person who died]\n\nDear bereavement team,\n\nI am writing about [name], who died on [date]. My role is [executor named in the will / joint account holder / person notifying you / other - state accurately]. A grant has [not yet been obtained / been obtained, details to be supplied securely].\n\nPlease explain your deceased-user or legacy process. There may be material to preserve. Please do not treat this enquiry as a request to delete the account or its contents. Please identify documents and authorised options.\n\nPlease tell me the official secure route for any identity, account or supporting documents.\n\nYours faithfully,\n[Your name]\n[Safe contact details]"
+    },
+    {
+      "title": "Solicitor, accountant or other adviser",
+      "text": "Subject: Bereavement enquiry - [name of person who died]\n\nDear bereavement team,\n\nI am writing about [name], who died on [date]. My role is [executor named in the will / joint account holder / person notifying you / other - state accurately]. A grant has [not yet been obtained / been obtained, details to be supplied securely].\n\nI would like a written scope and fee quote for help with the estate. The family can supply a provider/document inventory and a list of questions. Please explain what you need before we send private papers, and whether you are proposing to act as executor or provide limited assistance.\n\nPlease tell me the official secure route for any identity, account or supporting documents.\n\nYours faithfully,\n[Your name]\n[Safe contact details]"
+    }
+  ],
+  "sources": [
+    [
+      "Register a death",
+      "https://www.gov.uk/after-a-death/register-the-death"
+    ],
+    [
+      "Tell Us Once",
+      "https://www.gov.uk/after-a-death/organisations-you-need-to-contact-and-tell-us-once"
+    ],
+    [
+      "Executor choices",
+      "https://www.gov.uk/applying-for-probate/if-theres-a-will"
+    ],
+    [
+      "No will / administrator",
+      "https://www.gov.uk/applying-for-probate/if-theres-not-a-will"
+    ],
+    [
+      "Apply for probate",
+      "https://www.gov.uk/applying-for-probate"
+    ],
+    [
+      "Current probate fees",
+      "https://www.gov.uk/applying-for-probate/fees"
+    ],
+    [
+      "Inheritance Tax payment",
+      "https://www.gov.uk/paying-inheritance-tax"
+    ],
+    [
+      "Property after a death",
+      "https://www.gov.uk/update-property-records-someone-dies"
+    ],
+    [
+      "Debts and taxes",
+      "https://www.gov.uk/probate-estate/settling-debts-and-taxes"
+    ],
+    [
+      "Nationwide bereavement example",
+      "https://www.nationwide.co.uk/help/challenging-times/bereavement"
+    ],
+    [
+      "Nationwide joint-account example",
+      "https://www.nationwide.co.uk/current-accounts/help/get-joint-current-account"
+    ],
+    [
+      "Pension tracing",
+      "https://www.gov.uk/find-pension-contact-details"
+    ],
+    [
+      "Death Notification Service",
+      "https://www.deathnotificationservice.co.uk/"
+    ],
+    [
+      "Google deceased-user process",
+      "https://support.google.com/accounts/troubleshooter/6357590?hl=en-GB"
+    ],
+    [
+      "Google Inactive Account Manager",
+      "https://support.google.com/accounts/answer/3036546?hl=en-GB"
+    ],
+    [
+      "Apple Legacy Contact",
+      "https://support.apple.com/en-gb/102631"
+    ],
+    [
+      "Lasting power of attorney ends",
+      "https://www.gov.uk/power-of-attorney/end"
+    ]
+  ],
+  "sheets": [
+    [
+      "Start Here",
+      "Leave this with the person you choose. Keep the detailed folder separately.",
+      [
+        "Your name or private alias",
+        "Original signed will location",
+        "Executor / first contact and how to reach them",
+        "Backup contact",
+        "Private folder location",
+        "Urgent care / pets / first action"
+      ]
+    ],
+    [
+      "Will and important papers",
+      "Record where to find documents. Do not write identity numbers here.",
+      [
+        "Will and any codicils / storage contact",
+        "Birth, marriage or other certificate locations",
+        "LPA / lifetime helper document location",
+        "Identity paperwork and secure references location",
+        "People who know where to find the papers",
+        "Next step / papers still to find"
+      ]
+    ],
+    [
+      "Banks and savings",
+      "One copy per provider/account type. No passwords, sort codes or full account numbers.",
+      [
+        "Bank / building society / NS&I / investment provider",
+        "Product / sole or joint ownership",
+        "Reference - last four only",
+        "Where is the statement?",
+        "What does this account pay for?",
+        "Date-of-death value / valuation date / next step"
+      ]
+    ],
+    [
+      "Pensions and insurance",
+      "One copy per scheme or policy, even when the provider is the same.",
+      [
+        "Provider and scheme / policy name",
+        "Type of pension / policy, if known",
+        "Statement and policy location",
+        "Nomination / expression-of-wish review date",
+        "Official contact / life cover / death-in-service contact",
+        "Other schemes / next step"
+      ]
+    ],
+    [
+      "Home, keys and mortgage",
+      "Tell the insurer about occupancy changes. Check the official property route.",
+      [
+        "Ownership / title papers location",
+        "Mortgage lender / payment source / review date",
+        "Home insurer / policy location",
+        "Keys and safe access contact - no security codes",
+        "Empty-home inspections / heating / urgent arrangements",
+        "Date-of-death value / valuation date / next step"
+      ]
+    ],
+    [
+      "Household bills continuity",
+      "Ask the bank how payments can continue. Do not cancel everything at once.",
+      [
+        "Bill and provider",
+        "Due date / frequency / approximate amount",
+        "Payment source record / who can lawfully use it",
+        "Supplier contact / date contacted",
+        "Alternative arrangement agreed",
+        "Next payment / next action"
+      ]
+    ],
+    [
+      "Digital files and memories",
+      "Preserve through official processes before closing accounts. No credentials.",
+      [
+        "Provider / website / domain",
+        "Content to preserve and intended recipient",
+        "Legacy contact / inactive-account arrangement",
+        "Where are separately protected instructions?",
+        "Preserve / transfer / close / undecided",
+        "Dependencies / official process / next action"
+      ]
+    ],
+    [
+      "Funeral wishes, pets and people",
+      "These are separate notes, not a replacement for your will.",
+      [
+        "Funeral wishes / plan or policy location",
+        "Person to contact before booking",
+        "Pet carer / vet / practical needs",
+        "Anyone relying on daily help",
+        "Personal messages / objects / wishes location",
+        "Who has agreed to help?"
+      ]
+    ],
+    [
+      "Gifts and professional questions",
+      "Keep supporting papers. No automatic tax calculation is made.",
+      [
+        "Gift date and recipient / alias",
+        "Gift description / approximate value",
+        "Source of funds / any continuing benefit",
+        "Where is the supporting record?",
+        "Questions for solicitor / tax adviser",
+        "Next step / review date"
+      ]
+    ],
+    [
+      "Executor action and contact log",
+      "Use extra copies for contacts, expenses and the final handover.",
+      [
+        "Task / organisation / expense or receipt description",
+        "Responsible person / official contact",
+        "Date / amount paid or received, if relevant",
+        "Document or receipt location",
+        "Reply / deadline / action outstanding",
+        "Last reviewed / next review / backup copy location"
+      ]
+    ]
+  ]
+}
