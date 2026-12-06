@@ -8,6 +8,16 @@
 - Distinguish source committed, awaiting review, accepted release, deployed and tested; do not call an untested draft a full release.
 - [ ] Review and apply these rules in the canonical Dev/bootstrap guidance, including any conflicting older archive guidance; owner approval before modifying those files. Existing archives are not automatically deleted or moved.
 
+## ACCORD-001 | Round Table article and Starship Storyteller | 6 December 2026
+
+**Status:** Owner approved publication of Accord PDF/cover and new Storyteller story. Article v0.2 HTML/Markdown already committed to [Aletheia Articles](https://github.com/KarstenEvans/aletheia/tree/main/articles); preserve v0.1. Story v0.1 committed as text/browser-narration edition.
+
+- [x] Publish [ToomorrowMan and the Starship with Too Many Captains](stories/ToomorrowMan-and-the-Starship-With-Too-Many-Captains.md); update stories/stories.json and stories/index.html; read back all three.
+- [ ] Upload approved PDF and separate original cover to Aletheia articles; add links to article and index after actual files exist. Local binary-to-connector handoff unavailable in current session.
+- [ ] Create dedicated Aletheia Accord GitHub Discussion (connector lacks discussion creation); link to it from article and final YouTube comment.
+- [ ] Owner review story 0.1. Create original starship bridge and moon observatory illustrations, add actual image files and measured hotspots; restore opening/closing Round Table camera cues. Keep original story narrative unless approved changes.
+- [ ] Verify real Pages deployment, browser narration and camera playback on desktop and mobile; finalise YouTube comment with public article, PDF and dedicated discussion links. No YouTube posting authorised by this entry.
+
 ## P1 — AIdo & Atlas Plus | 2 December 2026
 
 **Status:** Owner approved filing and priority on 2 December 2026 ("Make it so"). Research and verification only; preserve P0 launch priorities. Extends the previously parked Atlas/AIdo record below; earlier record retained for history. [Proposal 0.1](aletheia-aido-atlas-plus-proposal.md) · [Atlas 0.1 canonical research](https://github.com/KarstenEvans/aletheia/blob/main/atlas/Aletheia-Atlas.md).
