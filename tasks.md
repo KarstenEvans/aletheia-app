@@ -1465,6 +1465,6 @@ The owner explicitly retained the ChatGPT-hosted copy as a test site. It remains
 
 ## EARWORM | 6 December 2026 | Owner-approved publication
 - [x] Add Sith Daddy HitsVibe 0.1 and incomplete WriterVibe 0.1, selected recording catalogue and explicit manifests to existing libraries; source commit verification follows.
-- [ ] Thalia HumourVibe: verify separate repository commit and browser index.
+- [x] Thalia HumourVibe: committed to `KarstenEvans/thalia-protocol` (`9e0b849389743359aad6ae53ef77f07ba18db335`); source, JSON and sixth browser fallback card read back successfully. Hits and Writers commit `0504f48750f3328b19ffa94b5354004b9db1ecf3`; source and JSON read back. Live Pages/browser/device checks remain outstanding.
 - [ ] The Earworm Pandemic PDF: binary transfer to `KarstenEvans/aletheia/articles/the-earworm-pandemic.pdf` pending; update article index and sitemap only once file is present. Verify public links and report back.
 - [ ] Independent listening, lyric and credits review; check radio edit and affiliate eligibility. No social posting authorised.
