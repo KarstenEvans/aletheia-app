@@ -53,3 +53,5 @@ Added the owner's short, friendly professional-advice note to the end of both PD
 ## PDF publication — 7 December 2026
 
 Owner explicitly requested publication of both rebuilt PDFs. Main already contained PR #8's original PDFs; this update applies the closing-note changes and matching sources onto the current main branch, preserving later Bookshop/merchandise tasks. Root instructions, bootstrap, README, GUI, Dev, Code and ideas match the sources read for the implementation; current tasks and app/source changes were inspected. Strict parsing confirms ten packet pages/60 fields and 21 executor pages, with the note on each final page. Live-download verification follows the publication commit.
+
+Publication verified: commit `9fecc4e2312d98f004241e06817ef59ded3571cf`; GitHub Pages run `47796807303` build/deploy/report all succeeded. Both ordinary public PDF URLs returned HTTP 200 and application/pdf, and their bytes match the committed Git blob hashes. Strict parsing of the live responses confirms the final note, ten packet pages with 60 fields, and 21 executor pages.

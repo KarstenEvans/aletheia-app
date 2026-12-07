@@ -12,7 +12,8 @@
 - [x] Add the owner-requested short professional-advice note at the end of both PDFs, with matching generator/content source (7 December 2026).
 - [ ] RIP-UK: add a death-administration / family-handover resource section using the existing Aletheia executor guide, packet and polite guidance note; review current RIP-UK sources before implementation. Keep one canonical guide and link to it; publication is a later step.
 - [x] Publish the rebuilt PDFs with the short guidance note and matching generator/web/Markdown sources, under the owner's 7 December 2026 instruction. Direct PDF links are in Resources and the executor guide.
-- [ ] Complete post-publication checks of the updated PDF downloads; broader owner review, independent legal/tax wording review as needed, and actual device/Safari checks remain separate. No sign-ready will, actual provider chat, email, banking action or new scheduled reminder claimed.
+- [x] Verify both live PDF downloads after successful GitHub Pages deployment: HTTP 200, application/pdf, exact committed bytes, closing note, ten packet pages/60 fields and 21 executor pages (7 December 2026).
+- [ ] Broader owner review, independent legal/tax wording review as needed, and actual device/Safari checks remain separate. No sign-ready will, actual provider chat, email, banking action or new scheduled reminder claimed.
 
 ## REVISION AND PUBLICATION RULE | OWNER DECISION | 28 November 2026
 
