@@ -8,6 +8,17 @@
 - Distinguish source committed, awaiting review, accepted release, deployed and tested; do not call an untested draft a full release.
 - [ ] Review and apply these rules in the canonical Dev/bootstrap guidance, including any conflicting older archive guidance; owner approval before modifying those files. Existing archives are not automatically deleted or moved.
 
+## BOOKSHOP-001 | Aletheia Bookshop — original curation and discovery | 7 December 2026
+
+**Status:** Parked for future work at owner's request. Aim: improve discovery and qualifying sales through useful original curated collections, not bulk copying. Existing [SwindonOrgUK / Aletheia Bookshop](https://uk.bookshop.org/shop/aletheia); direct affiliate ID 18254. Owner observed third-party curated lists ("Literary Laughs" by thepageisprinted and "Funny Ha Ha" by Appleseed) in Bookshop's non-fiction humour category. This demonstrates featured third-party curation exists, not that increasing list count guarantees featuring or sales.
+
+- [ ] Investigate Bookshop UK editorial selection criteria and how to submit or nominate original lists; review current attribution documentation, 48-hour non-bookshop affiliate window, last referral, returning visitors and dashboard evidence. Missing aid in subsequent URLs does not by itself prove attribution lost.
+- [ ] Use existing category/list pages as discovery seeds, including [Humour](https://uk.bookshop.org/categories/m/non-fiction/humour), [thepageisprinted](https://uk.bookshop.org/shop/thepageisprinted) and [Gift Guide](https://uk.bookshop.org/categories/m/gift-guide?aid=18254); credit inspirations and independently select, expand and write our own descriptions. Do not clone another curator's lists, descriptions or artwork.
+- [ ] Audit existing Aletheia lists and fill gaps: Stephen Fry (books and narration), British humour, witty science fiction/fantasy, Terry Pratchett, AI/AI-PI-related learning, original Storyteller tie-ins, privacy/security, and seasonal gifts; include audiobook editions where appropriate. Confirm any unclear author names with owner when work resumes.
+- [ ] Produce per-list CSVs (ISBN-13, description; verified edition/availability and provenance in working records). Use existing Gift Guide list index and partial Gift Table extraction as research leads; do not mistake carousel previews or first pages for full lists.
+- [ ] Consider a simple independent Aletheia Bookshop navigation page using direct affiliate category links (?aid=18254 or &aid=18254), direct book links (/a/18254/ISBN), own lists and optional widgets; protect direct Bookshop links from Awin conversion, disclose commission and verify attribution. No new storefront or page authorised yet.
+- [ ] Prioritise a small number of distinctive, genuinely useful collections; measure list visits, referrals and qualifying sales if available, and seek editorial inclusion without promising it. Review via existing weekly Aletheia Task Review. No list creation, publication, account changes or spending authorised by this task.
+
 ## MERCH-001 | Aletheia merchandise — future print-on-demand pilot | 7 December 2026
 
 **Status:** Future planning only. [Action plan 0.1](aletheia-merchandise.md) extends existing AI-PI mascot gifts research. No shop or spending authorised.
