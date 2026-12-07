@@ -1,6 +1,6 @@
 ## MAKE-A-WILL-0.1 | FAMILY HANDOVER AND EXECUTOR PACK | 6 December 2026
 
-**Status:** Source review candidate on `improve/make-a-will-handover`; publication pending. Owner explicitly requested app, resources and Markdown improvements while preserving the existing four-part project.
+**Status:** Original app changes merged in PR #8. Owner explicitly authorised publication of the rebuilt family-handover and executor PDFs on 7 December 2026, including the short guidance note and matching rebuild sources. Existing four-part project preserved.
 
 - [x] Read current instructions and app/source/resource files; recovered existing executor, handover and illustrated PDF work. [Coverage and decisions](aletheia-make-a-will/Aletheia-01-Handover-review.md).
 - [x] Preserve all four questionnaire modules and full-source five-provider AI launcher/manual fallback.
@@ -9,7 +9,10 @@
 - [x] Generate/render ten-sheet PDF with 60 fillable fields and a 21-page executor/letters PDF; retain original illustrated article link.
 - [x] Update resources, canonical Markdown and page specification. [Implementation and validation](aletheia-make-a-will/Aletheia-02-Handover-implementation.md).
 - [x] Fourteen Node data/date tests; local Chromium Save/Open/edit/import/injection/privacy/print/keyboard/narrow-layout/AI-fallback/calendar/letter checks; static syntax/paths; PDF field/widget/fill/render checks.
-- [ ] Owner review, independent legal/tax wording review as needed, production publication and actual live/device/Safari checks. No sign-ready will, actual provider chat, email, banking action or new scheduled reminder claimed.
+- [x] Add the owner-requested short professional-advice note at the end of both PDFs, with matching generator/content source (7 December 2026).
+- [ ] RIP-UK: add a death-administration / family-handover resource section using the existing Aletheia executor guide, packet and polite guidance note; review current RIP-UK sources before implementation. Keep one canonical guide and link to it; publication is a later step.
+- [x] Publish the rebuilt PDFs with the short guidance note and matching generator/web/Markdown sources, under the owner's 7 December 2026 instruction. Direct PDF links are in Resources and the executor guide.
+- [ ] Complete post-publication checks of the updated PDF downloads; broader owner review, independent legal/tax wording review as needed, and actual device/Safari checks remain separate. No sign-ready will, actual provider chat, email, banking action or new scheduled reminder claimed.
 
 ## REVISION AND PUBLICATION RULE | OWNER DECISION | 28 November 2026
 

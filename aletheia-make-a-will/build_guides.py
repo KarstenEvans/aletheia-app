@@ -67,7 +67,12 @@ def executor_pdf():
         _, height = p.wrap(W-96,H)
         if y-height<65:
             c.showPage(); number+=1; y=page(c,'Useful links - continued',number)
-        p.drawOn(c,48,y-height); y-=height+8
+        p.drawOn(c,48,y-height); y-=height+5
+    note_style = ParagraphStyle('guidance', parent=STYLE, fontSize=10.5, leading=14, textColor=MUTED)
+    _, note_height = Paragraph(escape(DATA['guidance_note']), note_style).wrap(W-96, H)
+    if y-10-note_height < 60:
+        c.showPage(); number += 1; y = page(c, 'A final note', number)
+    paragraph(c, DATA['guidance_note'], 48, y-10, style=note_style)
     c.showPage(); c.save()
 
 
@@ -89,6 +94,9 @@ def packet_pdf():
                 maxlen=600, value='')
             y -= 26
         if y < 55: raise ValueError('Packet layout overflow')
+        if page_no == len(DATA['sheets']):
+            note_style = ParagraphStyle('packet-guidance', parent=STYLE, fontSize=10.5, leading=14, textColor=MUTED)
+            paragraph(c, DATA['guidance_note'], 48, y-10, style=note_style)
         c.showPage()
     c.save()
 
@@ -108,11 +116,13 @@ def html_page():
         body += '<details class="reading"><summary>'+str(i)+'. '+escape(l['title'])+'</summary><pre id="letter_'+str(i)+'">'+escape(l['text'])+'</pre><button type="button" data-copy-letter="letter_'+str(i)+'">Copy this letter</button></details>'
     body += '<p id="letterStatus" role="status"></p></section><details class="reading"><summary>Official help and useful links</summary><ul>'
     body += ''.join('<li><a target="_blank" rel="noopener noreferrer" href="'+escape(url)+'">'+escape(label)+'</a></li>' for label,url in DATA['sources'])+'</ul></details>'
+    body += '<p class="muted">'+escape(DATA['guidance_note'])+'</p>'
     body += '''<footer><nav><a href="aletheia-make-a-will.htm">Make a Will</a><a href="aletheia-make-a-will-handover.htm">My family folder</a><a href="aletheia-make-a-will-rsc.htm">Resources &amp; downloads</a></nav><p>Practical guidance for England and Wales, reviewed 6 December 2026. Individual circumstances and provider rules vary. For Scotland or Northern Ireland, start with the jurisdiction-specific links in Resources.</p></footer></main><script src="family-folder.js"></script><script src="executor-guide.js"></script></body></html>'''
     (ROOT/'aletheia-make-a-will-executor.htm').write_text(header+body)
     md = '# Executor guide\n\nEngland and Wales. Reviewed 6 December 2026.\n\n'
     for s in DATA['sections']: md+='## '+s['title']+'\n\n'+s['intro']+'\n\n'+'\n'.join(str(i)+'. '+v for i,v in enumerate(s['items'],1))+'\n\n'
     md+='## Official help\n\n'+'\n'.join('- ['+label+']('+url+')' for label,url in DATA['sources'])+'\n'
+    md += '\n## A final note\n\n'+DATA['guidance_note']+'\n'
     (ROOT/'aletheia-executor-guide.md').write_text(md)
     letters = '# Executor notification letters\n\nTwelve original starting points. Replace brackets, state your role accurately, and use each organisation\'s official secure route. Nothing is sent automatically.\n\n'
     letters += '\n\n'.join('## '+str(i)+'. '+letter['title']+'\n\n'+letter['text'] for i,letter in enumerate(DATA['letters'],1))+'\n'

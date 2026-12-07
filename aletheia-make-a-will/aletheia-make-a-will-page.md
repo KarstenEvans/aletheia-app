@@ -62,3 +62,8 @@ Resources: practical tools, downloads and original illustrated article first; fr
 ### Required validation
 
 Node tests cover private old-file round trips, optional field preservation, stable record IDs, isolated editing/cancellation, invalid import rollback, marker escaping, prototype rejection and month/year/leap calendar edges. Browser checks cover actual Save/Open, malicious text treated as text, four original questionnaires and clipboard/manual fallback, same-origin navigation, 320px/200% zoom, labels/keyboard/focus, no private-editor external requests, printed output and PDF download routes. Reopen PDFs to validate 60 unique fillable fields and page widgets; render pages for visual inspection. Actual physical Windows/Android/Safari devices and independent legal review must not be claimed from headless tests.
+
+
+### Small closing guidance note — 7 December 2026
+
+The owner requests a short, reassuring note at the end of both PDFs: general guidance plus an invitation to obtain individual advice when needed. `executor-content.json` owns `guidance_note`; the PDF builder adds it after the last content on the final page of each PDF, and the executor HTML/Markdown uses the same text. Preserve the ten-sheet packet and all fillable fields. This is not a claim that a disclaimer certifies legal compliance. RIP-UK reuse is tracked in `tasks.md`; no RIP-UK implementation or publication occurs here.
