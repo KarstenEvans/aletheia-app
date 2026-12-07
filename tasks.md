@@ -8,6 +8,15 @@
 - Distinguish source committed, awaiting review, accepted release, deployed and tested; do not call an untested draft a full release.
 - [ ] Review and apply these rules in the canonical Dev/bootstrap guidance, including any conflicting older archive guidance; owner approval before modifying those files. Existing archives are not automatically deleted or moved.
 
+## MERCH-001 | Aletheia merchandise — future print-on-demand pilot | 7 December 2026
+
+**Status:** Future planning only. [Action plan 0.1](aletheia-merchandise.md) extends existing AI-PI mascot gifts research. No shop or spending authorised.
+
+- [x] Record merchandise action plan and source leads.
+- [ ] Recover approved green Tree of Knowledge logo and original AI-PI/Schrödinger artwork; review print rights and three mug designs.
+- [ ] Compare UK print-on-demand quotes, Etsy/hosted storefront fees, unit economics, safety and returns; obtain owner review before any sample or launch.
+- [ ] After approval, sample and test at most three listings; measure results, review via existing Aletheia Task Review.
+
 ## ACCORD-001 | Round Table article and Starship Storyteller | 6 December 2026
 
 **Status:** Owner approved publication of Accord PDF/cover and new Storyteller story. Article v0.2 HTML/Markdown already committed to [Aletheia Articles](https://github.com/KarstenEvans/aletheia/tree/main/articles); preserve v0.1. Story v0.1 committed as text/browser-narration edition.
