@@ -102,3 +102,7 @@ Check what should be preserved before asking a provider to close an account.
 - [Google Inactive Account Manager](https://support.google.com/accounts/answer/3036546?hl=en-GB)
 - [Apple Legacy Contact](https://support.apple.com/en-gb/102631)
 - [Lasting power of attorney ends](https://www.gov.uk/power-of-attorney/end)
+
+## A final note
+
+These pages provide general guidance to help you plan and organise things. If you need advice about your own circumstances, a solicitor or other suitably qualified legal, tax or financial adviser can help.

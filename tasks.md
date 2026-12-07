@@ -9,6 +9,8 @@
 - [x] Generate/render ten-sheet PDF with 60 fillable fields and a 21-page executor/letters PDF; retain original illustrated article link.
 - [x] Update resources, canonical Markdown and page specification. [Implementation and validation](aletheia-make-a-will/Aletheia-02-Handover-implementation.md).
 - [x] Fourteen Node data/date tests; local Chromium Save/Open/edit/import/injection/privacy/print/keyboard/narrow-layout/AI-fallback/calendar/letter checks; static syntax/paths; PDF field/widget/fill/render checks.
+- [x] Add the owner-requested short professional-advice note at the end of both PDFs, with matching generator/content source (7 December 2026).
+- [ ] RIP-UK: add a death-administration / family-handover resource section using the existing Aletheia executor guide, packet and polite guidance note; review current RIP-UK sources before implementation. Keep one canonical guide and link to it; publication is a later step.
 - [ ] Owner review, independent legal/tax wording review as needed, production publication and actual live/device/Safari checks. No sign-ready will, actual provider chat, email, banking action or new scheduled reminder claimed.
 
 ## REVISION AND PUBLICATION RULE | OWNER DECISION | 28 November 2026

@@ -45,3 +45,7 @@ The earlier attachment-only comparison was not an inventory of the deployed proj
 Owning folder: `KarstenEvans/aletheia-app/aletheia-make-a-will/`. Branch: `improve/make-a-will-handover`. Run `node tests/family-folder.test.js` from this folder. The browser test starts its own local HTTP server and uses Python Playwright; optionally set `ALETHEIA_TEST_CHROMIUM` to a local Chromium executable. `build_guides.py` uses Python ReportLab and Linux Liberation Sans TTF files; it makes no network requests. PDFs remain ready to use without rebuilding.
 
 Next smallest step: human review of the app pages/PDFs and bank wording, then explicitly authorised publication and a live-page check. Do not repeat the source inventory or re-create the original documents. Preserve all existing user project fields when extending the editor.
+
+## Closing guidance note — 7 December 2026
+
+Added the owner's short, friendly professional-advice note to the end of both PDFs and the executor web/Markdown guide. Wording lives in `executor-content.json`; the generator keeps each format aligned. The executor source-list spacing was adjusted to retain 21 pages. The packet retains ten pages and all 60 fields. Final pages were rendered and inspected; strict PDF parsing, page counts, field/widget appearance checks and saved-copy readback passed. RIP-UK reuse is recorded in `tasks.md`, with one canonical guide and a source review before implementation. No legal certification or publication is claimed.
