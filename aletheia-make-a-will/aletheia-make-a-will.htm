@@ -1,6 +1,6 @@
-<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Aletheia Make a Will v0.1</title><meta name="description" content="Four simple family estate planning paths: make a will review, family handover, DIY probate and family legacy. England and Wales."><link rel="canonical" href="https://karstenevans.github.io/aletheia-app/aletheia-make-a-will/aletheia-make-a-will.htm"><style>
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Make a Will &amp; Family Handover | Aletheia</title><meta name="description" content="Four simple family estate planning paths: make a will review, family handover, DIY probate and family legacy. England and Wales."><link rel="canonical" href="https://karstenevans.github.io/aletheia-app/aletheia-make-a-will/aletheia-make-a-will.htm"><style>
 :root{color-scheme:light;--ink:#183830;--bg:#f4f7f4;--line:#bed0c5;--primary:#1b6551;--muted:#51665f}
-*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.5 system-ui,Arial,sans-serif}a{color:#17644f}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #c99a39;outline-offset:3px}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg);font:18px/1.6 system-ui,Arial,sans-serif}a{color:#17644f}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #c99a39;outline-offset:3px}
 main{max-width:850px;margin:auto;padding:18px 16px 52px}header{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:.88rem;margin:0 0 15px}h1{font-size:clamp(1.7rem,5vw,2.6rem);line-height:1.12;margin:0 0 9px}h2{font-size:1.4rem;margin:6px 0 9px}
 .hero,.panel{background:white;border:1px solid var(--line);border-radius:13px;padding:clamp(15px,3vw,23px)}.hero p{margin:5px 0 14px;color:var(--muted)}.hero img{width:100%;max-height:245px;object-fit:cover;border-radius:9px;display:block}.note{margin:12px 0;padding:11px 13px;border-left:4px solid #b58937;background:#fcf5e7;font-size:.88rem}
 .tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:16px 0}.tab{font:inherit;font-weight:700;border:1px solid #799d8d;background:white;min-height:50px;padding:9px 8px;border-radius:8px;color:var(--ink);cursor:pointer}.tab[aria-selected=true]{background:var(--primary);color:white}.progress{color:var(--muted);font-size:.89rem}
@@ -28,12 +28,12 @@ footer{margin-top:23px;padding-top:15px;border-top:1px solid var(--line);color:v
 .offline .tabs{margin-top:10px}
 @media print{.ai-launch,.offline>summary{display:none!important}}
 </style></head><body><main><header><a href="../index.html">← Aletheia Apps</a><a href="aletheia-make-a-will-rsc.htm" target="_blank" rel="noopener">Free resources, books and listening</a></header>
-<section class="hero"><h1>Make a Will</h1><p>One question at a time. Your family, your choices, your legacy.</p><img src="aletheia-make-a-will-cover.jpg" alt="A blue will-writing book and a family tree above a brick home"><p>Version 0.1 · England and Wales</p></section>
-<div class="note"><b>Review tool, not a legally valid will.</b> This Aletheia page does not upload your estate entries or automatically store them. When you paste answers into an AI, that provider processes them under its own policies. Downloaded worksheets are unencrypted. Never enter passwords, PINs or full account numbers. Complex arrangements need independent advice.</div>
+<section class="hero"><h1>Make a Will &amp; Family Handover</h1><p>Plan your wishes. Put the papers in order. Help the people who will deal with them.</p><img src="aletheia-make-a-will-cover.jpg" alt="A blue will-writing book and a family tree above a brick home"><p>Version 0.1 · England and Wales</p></section>
+<section class="panel" style="margin-top:18px" aria-labelledby="startTitle"><h2 id="startTitle">What would help you today?</h2><div class="bar"><a class="btn primary" href="aletheia-make-a-will-handover.htm">Prepare my family folder</a><a class="btn" href="aletheia-make-a-will-executor.htm">Help me as an executor</a><a class="btn" href="#ai-launcher">Plan my will or family legacy</a></div><p>Already have a will? Start with the family folder. No AI or account is needed.</p><p><a href="aletheia-family-handover-packet.pdf" download>Ten blank fillable sheets (PDF)</a> · <a href="aletheia-executor-guide.pdf" download>Executor guide and letters (PDF)</a></p></section><div class="note"><b>Planning and practical help.</b> A will review is not a legally signed will. This Aletheia page does not upload your estate entries or automatically store them. When you paste answers into an AI, that provider processes them under its own policies. Downloaded worksheets are unencrypted. Never enter passwords, PINs or full account numbers. Complex arrangements need independent advice.</div>
 
 <section id="ai-launcher" class="ai-launch" aria-label="Launch Aletheia Make a Will in an AI">
 <h2>Make a Will with AI</h2>
-<p>Choose your AI. One click copies the <b>full Aletheia Make a Will v0.1 system</b> and opens the AI in a separate window. <b>Paste and press Enter.</b> The AI shows brief Help and begins asking questions.</p>
+<p>Choose your AI. This optional route copies the <b>Aletheia planning guide</b> and opens your chosen AI. <b>Paste and press Enter.</b> The AI shows brief Help and begins asking questions.</p>
 <div class="launch-row"><div>
 <label for="aiProvider">Which AI?</label>
 <select id="aiProvider">
@@ -44,10 +44,10 @@ footer{margin-top:23px;padding-top:15px;border-top:1px solid var(--line);color:v
 <option value="qwen">Qwen</option>
 </select></div>
 <button id="aiLaunch" class="btn primary" type="button" disabled>Loading system…</button></div>
-<p class="status" id="aiStatus" role="status" aria-live="polite">Checking the current Markdown instructions…</p>
+<p class="status" id="aiStatus" role="status" aria-live="polite">Preparing the guide…</p>
 <p class="muted">The clipboard contains the <em>public system</em>, not your private estate records. Once you paste personal information into a chosen AI, that provider's own data settings apply. Use <b>IMPORT</b> in the AI to continue a privately saved project.</p>
 <div id="aiManual" class="manual" hidden><p><b>Manual fallback.</b> Select and copy this text, then paste it into the AI:</p><label for="aiManualText">Complete Aletheia launch instructions</label><textarea id="aiManualText" readonly></textarea><p><a id="aiManualOpen" href="https://gemini.google.com/app" target="_blank" rel="noopener">Open chosen AI if the first window was blocked</a></p></div>
-<p><a href="aletheia-make-a-will.md" target="_blank" rel="noopener">Read or download the complete Markdown</a> · <a href="aletheia-make-a-will-rsc.htm" target="_blank" rel="noopener">Free guides and resources</a></p>
+<p><a href="aletheia-make-a-will.md" target="_blank" rel="noopener">Portable guide (Markdown)</a> · <a href="aletheia-make-a-will-rsc.htm" target="_blank" rel="noopener">Free guides and resources</a></p>
 </section>
 <details id="offlineQuestions" class="offline"><summary>Use the basic question form without an AI</summary>
 <nav role="tablist" class="tabs" aria-label="Four planning sections"><button class="tab" data-section="will" role="tab" aria-selected="true">1. Make a Will</button><button class="tab" data-section="handover" role="tab" aria-selected="false">2. Family Handover</button><button class="tab" data-section="probate" role="tab" aria-selected="false">3. DIY Probate</button><button class="tab" data-section="legacy" role="tab" aria-selected="false">4. Build the Family Legacy</button></nav>
@@ -102,7 +102,15 @@ function show(){var curr=qs[section],c=get("choices"),q=get("question"),info=get
 if(index>=curr.length){get("progress").textContent="Review ready";q.textContent=names[section]+" — your answers";c.append(make("pre",renderExport()));var b=make("button","Download private Markdown","btn primary");b.type="button";b.onclick=download;c.append(b);info.textContent="This is a review worksheet only, not a legal instrument.";return}
 var item=curr[index];get("progress").textContent="Question "+(index+1)+" of "+curr.length;q.textContent=item[0];item[1].forEach(function(option,i){var b=make("button",String.fromCharCode(65+i)+". "+option,"choice");b.type="button";b.onclick=function(){if(/type my own|name them|Other \/ type/i.test(option)){get("custom").hidden=false;get("customText").focus()}else record(option)};c.append(b)});if(item[2]&&item[3]){info.append("Want to know more? ");var a=make("a",item[2]);a.href=item[3];a.target="_blank";a.rel="noopener";info.append(a)}}
 document.querySelectorAll(".tab").forEach(function(t){t.addEventListener("click",function(){choose(t.dataset.section)})});get("back").onclick=function(){index=Math.max(0,index-1);show()};get("skip").onclick=function(){record("[skipped]")};get("restart").onclick=function(){answers[section]=[];index=0;show()};get("saveCustom").onclick=function(){record(get("customText").value.trim()||"[not supplied]")};
-document.addEventListener("click",function(e){var a=e.target.closest("a[href]");if(!a||!a.href||e.defaultPrevented||e.button!==0||e.ctrlKey||e.shiftKey||e.altKey||e.metaKey||a.hasAttribute("download")||a.href.charAt(0)==="#")return;if(matchMedia("(max-width:767px),(pointer:coarse)").matches)return;var w=Math.min(900,screen.availWidth-40),h=Math.min(760,screen.availHeight-60);var x=Math.max(0,Math.round((screen.availWidth-w)/2)),y=Math.max(0,Math.round((screen.availHeight-h)/2));var pop=window.open(a.href,"_blank","width="+w+",height="+h+",left="+x+",top="+y+",resizable=yes,scrollbars=yes");if(pop){e.preventDefault();try{pop.opener=null}catch(_){}}});
+document.addEventListener("click",function(e){
+var a=e.target.closest("a[href]");if(!a||e.defaultPrevented||e.button!==0||e.ctrlKey||e.shiftKey||e.altKey||e.metaKey||a.hasAttribute("download"))return;
+var raw=a.getAttribute("href"),url;if(!raw||/^(#|mailto:|tel:)/i.test(raw))return;
+try{url=new URL(raw,location.href)}catch(_){return}if(url.origin===location.origin)return;
+if(matchMedia("(max-width:767px),(pointer:coarse)").matches)return;
+e.preventDefault();var w=Math.min(900,screen.availWidth-40),h=Math.min(760,screen.availHeight-60);
+var pop=window.open(a.href,"_blank","width="+w+",height="+h+",resizable=yes,scrollbars=yes");
+if(pop){try{pop.opener=null}catch(_){}}else{get("status").textContent="The reading window was blocked. Allow popups or open this link with your browser's Open in new tab command.";}
+});
 show();
 })();
 </script>
@@ -141,8 +149,8 @@ fetch("aletheia-make-a-will.md",{cache:"no-store"}).then(function(r){
 if(!r.ok)throw new Error("HTTP "+r.status);return r.text();
 }).then(function(md){
 if(!md.startsWith("---\ntitle: Aletheia Make a Will\nversion: 0.1")||!md.includes("## 4. Build the Family Legacy")||md.length<20000)throw new Error("Incomplete or unexpected Markdown");
-mdSource=md;launchPayload=makePayload(md);btn.disabled=false;btn.textContent="Open AI + copy Make a Will";
-status.textContent="Ready: the complete current v0.1 system is loaded ("+md.length.toLocaleString("en-GB")+" characters).";
+mdSource=md;launchPayload=makePayload(md);btn.disabled=false;btn.textContent="Start with my AI";
+status.textContent="Ready. Start, then paste into your AI and send.";
 }).catch(function(err){
 status.textContent="The full Markdown could not be loaded ("+err.message+"). Download the .md above and upload it directly into your AI; this button is unavailable until the source loads.";
 btn.disabled=true;btn.textContent="System unavailable";

@@ -30,3 +30,35 @@ Simple mortgage-free families first. No backend, external dependencies, cookies,
 ## Acceptance and resume
 
 A new visitor can select each of four sections, tap choices through a series, review and locally download Markdown. A visitor can open GOV.UK explanatory reading in another window/tab without losing progress. If a phone or browser disallows popups, a plain new tab link remains. Review text is not a legal will; explicit legal validity warning remains visible. If live Pages cannot be tested, mark **COMMITTED, LIVE NOT VERIFIED** and revisit rather than claiming success.
+
+## 6 December 2026 implementation contract
+
+The owner's explicit request extends the existing app with a family folder, executor guide and practical downloads. This section supersedes earlier implementation deferrals while keeping release 0.1 and all four original sections. See canonical §9 and `Aletheia-01-Handover-review.md`. Source branch preparation is distinct from production publication.
+
+### Main entry and preserved behaviour
+
+Title: Make a Will & Family Handover. After the compact cover/title, show three direct routes: Prepare my family folder; Help me as an executor; Plan my will or family legacy. Put the ten-sheet packet and executor PDF beside these routes. The AI launcher remains complete-source, same-click copy/open, Gemini default and the existing five choices. The collapsed original four questionnaires remain. Same-origin navigation and fragment/download/mail/tel links are native; secondary external reading opens once without losing question state. Private estate data never enters the public launch payload.
+
+### Family folder page
+
+`aletheia-make-a-will-handover.htm`, `family-pages.css`, `family-folder.js` (pure UMD data operations), `family-folder-ui.js` (DOM adapter). No third-party scripts, fonts, analytics, fetches, cookies or estate browser storage. This specific private-form policy overrides generic publisher/seasonal-script conventions. Shared destinations may be plain links; only the resource page has publisher tracking.
+
+Page order: back/menu; title and one concise privacy/save explanation; Save private file / Open saved file / Print folder; save status and live message; five keyboard tabs (Start Here, Records, Bills, Executor tasks, Wishes & review); footer. No page-level evidence badges or maintenance statuses.
+
+Start Here inputs: name/alias, original will location, executor contact, backup, folder location and urgent care/pets. Records have stable IDs, category/provider/product, optional last four, document location, purpose, official contact, notes and next action. Each row has Edit; the in-page editor has Keep, Cancel and confirmed Remove. This in-page editor supersedes the earlier planned desktop popup as a deliberate simpler, accessible implementation. Bills/tasks/contact/gift rows can be added, edited and individually removed. Wishes include funeral, digital preservation, professional questions and review.
+
+Save/Open uses the existing version 0.1 schema and uniquely marked JSON block. Pure validation rejects bad shape/version, duplicate markers/IDs, excessive lengths and prototype keys before replacing any state. Existing optional sections and unknown safe keys survive. Imported data renders with textContent. Explicit import dialog shows name/date/count and offers Open or Keep current folder. No automatic merge. Download filename is `estate-planning-private.md`. Download request is not proof of a completed backup. The file is unencrypted. Before-unload warnings are best effort. No new document is claimed legally signed.
+
+Print/export: complete folder, low-detail Start Here (no provider list), factual professional brief. The original will/legacy project sections remain in a full save even though this thin folder does not edit those interviews. An executor work-plan file can be opened as the same schema.
+
+### Executor guide and packet
+
+`executor-content.json` is the app-local human-content register. `build_guides.py` deterministically renders `aletheia-make-a-will-executor.htm`, `aletheia-executor-guide.md`, `aletheia-executor-guide.pdf` and `aletheia-family-handover-packet.pdf`. Twelve original notification texts also have a downloadable Markdown rendition. Keep content aligned; do not edit generated guide/PDF prose independently of the register.
+
+Guide: eight readable sections, bank/cashflow advice, distinct trigger-date inputs, eight work-plan ticks, Save work plan and twelve copyable letters. `executor-guide.js` uses the pure core for calendar dates and a locally downloaded project; no sends or submissions. IHT calendar is end of sixth month after death month; no 180-day substitution. Medical-examiner confirmation and Tell Us Once reference issue date are distinct. PDF contains current practical guidance plus all letters and official links; the packet has ten blank AcroForm sheets, one topic per page. Print does not sign a will.
+
+Resources: practical tools, downloads and original illustrated article first; free official sources and bank examples next; retained relevant books/kits/listening lower down. Remove unsupported marketing/commission promises from visible text while preserving historical research in the source register. Add Scotland/NI official routes without extending will generation.
+
+### Required validation
+
+Node tests cover private old-file round trips, optional field preservation, stable record IDs, isolated editing/cancellation, invalid import rollback, marker escaping, prototype rejection and month/year/leap calendar edges. Browser checks cover actual Save/Open, malicious text treated as text, four original questionnaires and clipboard/manual fallback, same-origin navigation, 320px/200% zoom, labels/keyboard/focus, no private-editor external requests, printed output and PDF download routes. Reopen PDFs to validate 60 unique fillable fields and page widgets; render pages for visual inspection. Actual physical Windows/Android/Safari devices and independent legal review must not be claimed from headless tests.

@@ -1,5 +1,29 @@
 # Aletheia Make a Will — Free Resources and Reading
 
+[Aletheia Protocol](https://github.com/KarstenEvans/aletheia-protocol) records sources and updates. [Thalia Protocol](https://github.com/KarstenEvans/thalia-protocol/blob/main/THALIA_PROTOCOL.md) supports considerate tone.
+
+## Practical downloads added 6 December 2026
+
+- [My family folder](aletheia-make-a-will-handover.htm): local record editor with Save/Open, bills, tasks, contact log and separate Start Here output.
+- [Executor guide](aletheia-make-a-will-executor.htm): role, banks, bills, property, probate, dated work plan and original notification letters.
+- [Ten blank fillable sheets](aletheia-family-handover-packet.pdf): print or complete locally; unencrypted when saved.
+- [Executor guide and notification letters PDF](aletheia-executor-guide.pdf).
+- [Editable original letters](aletheia-executor-notification-letters.md).
+- [Existing illustrated project article](https://karstenevans.github.io/aletheia/articles/make-a-will-family-handover-legacy.pdf): preserve this earlier publication.
+
+Human-facing tools are generated/maintained under the page specification. `executor-content.json` and `build_guides.py` own the new guide/PDF prose. The pre-existing research below is retained; it is not relabelled as wholly rechecked on 6 December. Unsupported future-product or retailer-availability claims are omitted from the public page, not erased from this history. No unverified commission percentages are advertised. One Awin publisher tag is confined to the resources page; a deliberate Bookshop storefront exclusion preserves its separate relationship. Private form pages contain no third-party scripts.
+
+### New useful official routes
+
+- [Nationwide joint-account example](https://www.nationwide.co.uk/current-accounts/help/get-joint-current-account): survivor access, withdrawal rights and overdraft liability. Ask the user's bank about its own terms; a joint holder is not a mere authorised helper.
+- [Nationwide permitted urgent expenses](https://www.nationwide.co.uk/help/challenging-times/bereavement/paying-funeral-expenses): funeral, court and IHT procedures; ordinary household bills may not qualify.
+- [Google deceased-user process](https://support.google.com/accounts/troubleshooter/6357590?hl=en-GB): do not close before resolving any contents request.
+- [Google Inactive Account Manager](https://support.google.com/accounts/answer/3036546?hl=en-GB): inactivity-based preferences.
+- [Apple Legacy Contact](https://support.apple.com/en-gb/102631): designated access key/death certificate and exclusions.
+- [Scotland](https://www.mygov.scot/when-someone-dies) and [Northern Ireland](https://www.nidirect.gov.uk/information-and-services/births-deaths-baby-loss-marriages-and-civil-partnerships/death-and): jurisdiction-specific help, not E&W drafting.
+
+Checked 6 December 2026 for the new bank/digital procedures. The original source register continues below.
+
 **Version:** 0.1 · **Jurisdiction:** England and Wales unless marked otherwise · **Research checked:** 18 November 2026  
 **Purpose:** One uncluttered companion list for **Make a Will**, **Family Handover**, **DIY Probate**, and **Build the Family Legacy**. Free official resources first; books last. This is not tax or legal advice.
 

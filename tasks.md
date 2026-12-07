@@ -1,3 +1,16 @@
+## MAKE-A-WILL-0.1 | FAMILY HANDOVER AND EXECUTOR PACK | 6 December 2026
+
+**Status:** Source review candidate on `improve/make-a-will-handover`; publication pending. Owner explicitly requested app, resources and Markdown improvements while preserving the existing four-part project.
+
+- [x] Read current instructions and app/source/resource files; recovered existing executor, handover and illustrated PDF work. [Coverage and decisions](aletheia-make-a-will/Aletheia-01-Handover-review.md).
+- [x] Preserve all four questionnaire modules and full-source five-provider AI launcher/manual fallback.
+- [x] Implement private local folder Add/Edit/Cancel/Remove, stable IDs, old v0.1 Save/Open, distinct pensions, bills, task/contact/gift lists and separate Start Here/professional printouts.
+- [x] Add executor guide, bank/joint-holder continuity advice with bank-specific checks, three-trigger date planner, twelve original notification letters and digital preservation steps.
+- [x] Generate/render ten-sheet PDF with 60 fillable fields and a 21-page executor/letters PDF; retain original illustrated article link.
+- [x] Update resources, canonical Markdown and page specification. [Implementation and validation](aletheia-make-a-will/Aletheia-02-Handover-implementation.md).
+- [x] Fourteen Node data/date tests; local Chromium Save/Open/edit/import/injection/privacy/print/keyboard/narrow-layout/AI-fallback/calendar/letter checks; static syntax/paths; PDF field/widget/fill/render checks.
+- [ ] Owner review, independent legal/tax wording review as needed, production publication and actual live/device/Safari checks. No sign-ready will, actual provider chat, email, banking action or new scheduled reminder claimed.
+
 ## REVISION AND PUBLICATION RULE | OWNER DECISION | 28 November 2026
 
 **Effective for Aletheia project work:** GitHub is the canonical source and its commit history is the revision history. Use simple major.minor labels in project-facing documents (0.1, 0.2, 0.3, 1.0). Versions below 1.0 are working/pre-release versions even when committed and referenceable; 1.0 marks owner acceptance as a full release. Do not increment a version for minor edits, corrections or individual changes; retain the version unless substantial changes justify a new one. Preserve required external protocol/schema version identifiers as supplied.
