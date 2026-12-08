@@ -22,3 +22,26 @@ Try related titles and transferable skills, employers who recruit for similar wo
 
 ## Portability and privacy
 Provider-neutral commands: `WALKABOUT`, `GO WALKABOUT`, `WALKABOUT JOBS`, `WALKABOUT [topic]`. An AI can incorporate this file as user-approved instructions, never as authority to publish, apply, spend money or expose private data. Reuse existing Aletheia evidence, security, judgement and user-stop contracts.
+
+
+## Original exploration and dreaming engine — restored routing (2026-12-08)
+
+This shared bounded procedure is a lightweight callable profile, not a replacement for the fuller historical engine. The original September exploration/dreaming capability is preserved in the October portable START edition, v0.3.0: [original GoWalkabout engine](https://github.com/KarstenEvans/aletheia/blob/main/aletheia-go/aletheia-gowalkabout.md) ([raw Markdown](https://raw.githubusercontent.com/KarstenEvans/aletheia/main/aletheia-go/aletheia-gowalkabout.md)). [Existing browser launcher](https://karstenevans.github.io/aletheia/aletheia-go/go-walkabout.htm).
+
+When the user explicitly runs GO WALKABOUT, read the actual current shared procedure; retrieve the original engine as an authorised canonical dependency when the task involves dreaming, creative exploration, persistent ideas, multi-AI handoff or a richer walk. Do not rely on recall alone. If the dependency cannot be retrieved, report that and use this bounded procedure with the portable principles below; never claim it was loaded. A user may explicitly select the full engine for any walk. Reading a file without an activation request remains read-only.
+
+### Walk, dream, wake, return
+
+Within the agreed bound, do not merely polish the obvious answer. Consider near and distant associations, random loose threads, prior art, negative results and failure archaeology, mechanism transfer, inversion, simplification, combination/separation, human friction and useful future capabilities. Use whichever moves help; imagination generates candidates, not evidence. Dreaming here means explicit exploratory working material, not hidden model reasoning, unattended activity or a claim of subjective experience.
+
+Where useful, record the seed, bound, discoveries, strange connections, objections, possibilities, dead ends, unresolved threads and next-walk cues. Mark supplied, researched, inferred, generated and conflicted material separately. **Wake Filter:** test each promising idea for usefulness, novelty/duplication, counterevidence, feasibility, privacy, human consequences, KISS and the smallest safe test. Keep the ordinary final shortlist and STOP rule above. If the user explicitly requests a larger finite search/hop budget, state it first and stop at that bound; a request for ten searches is a selectable budget, not a historically verified universal default. No silent extra passes.
+
+For persistent dreaming, read user-supplied `aletheia-dreams.md` and `aletheia-ideas.md` if available; propose an append-only Dream Entry and promote only useful tested/proposed ideas with evidence and objections into the Ideas register. If absent, start fresh. Do not claim storage or write without authority. Keep private journals private. A next AI should take a genuinely different branch, not paraphrase or manufacture consensus.
+
+### Command routing
+
+- `GO WALKABOUT [topic]`: this ordinary bounded profile, using richer exploration moves and Wake Filter as appropriate.
+- `GO WALKABOUT METAPHOR [topic]` / `GO WANDER [topic]`: [Metaphor Trail](https://github.com/KarstenEvans/aletheia-app/blob/main/shared/aletheia-go-walkabout-metaphor.md); [named Wander entry point](https://github.com/KarstenEvans/aletheia-app/blob/main/shared/aletheia-go-wander.md). These remain equivalent commands in the published experimental method. Perform one combined pass, not a duplicate full Walkabout. If the current conversation already completed the baseline, reuse its actual findings and run the metaphor branch once.
+- `STOP`: return current useful material and unresolved threads. No recursion by default.
+
+Preservation receipt: owner requested the three shared entry points on 2026-12-08; prior shared source blob def80e3a4917a013d8e51ae31f404cf15d6145b2 retained in Git history and its complete text preserved above. Original engine and Metaphor method remain independent sources. This is a working/pre-release routing clarification, not a new protocol release. No private journal or browser code changed. Provider execution and browser tests remain separate.
