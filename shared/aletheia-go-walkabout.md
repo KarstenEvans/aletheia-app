@@ -41,7 +41,10 @@ For persistent dreaming, read user-supplied `aletheia-dreams.md` and `aletheia-i
 ### Command routing
 
 - `GO WALKABOUT [topic]`: this ordinary bounded profile, using richer exploration moves and Wake Filter as appropriate.
-- `GO WALKABOUT METAPHOR [topic]` / `GO WANDER [topic]`: [Metaphor Trail](https://github.com/KarstenEvans/aletheia-app/blob/main/shared/aletheia-go-walkabout-metaphor.md); [named Wander entry point](https://github.com/KarstenEvans/aletheia-app/blob/main/shared/aletheia-go-wander.md). These remain equivalent commands in the published experimental method. Perform one combined pass, not a duplicate full Walkabout. If the current conversation already completed the baseline, reuse its actual findings and run the metaphor branch once.
+- `GO WALKABOUT METAPHOR [topic]`: [Metaphor Trail](https://github.com/KarstenEvans/aletheia-app/blob/main/shared/aletheia-go-walkabout-metaphor.md). Perform one combined focused pass, not a duplicate full Walkabout. Reuse a completed baseline if available.
+- `GO WANDER [topic]`: [Dream Walk](https://github.com/KarstenEvans/aletheia-app/blob/main/shared/aletheia-go-wander.md), the richer combined exploration, simile/metaphor and research mode. It supersedes the former Wander alias; use its own explicitly bounded budget and reuse completed baseline findings.
 - `STOP`: return current useful material and unresolved threads. No recursion by default.
 
 Preservation receipt: owner requested the three shared entry points on 2026-12-08; prior shared source blob def80e3a4917a013d8e51ae31f404cf15d6145b2 retained in Git history and its complete text preserved above. Original engine and Metaphor method remain independent sources. This is a working/pre-release routing clarification, not a new protocol release. No private journal or browser code changed. Provider execution and browser tests remain separate.
+
+**Routing revision, 2026-12-08:** Owner clarified that GO WANDER must combine dreaming, research, similes and metaphors as the richest Dream Walk. This supersedes the earlier equivalence of commands; the ordinary Walkabout method remains unchanged. Previous blob bda8463760ac64190aa4abfecad52860287e727a retained in Git history.
