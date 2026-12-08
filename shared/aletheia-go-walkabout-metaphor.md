@@ -27,12 +27,13 @@ A metaphor is a discovery instrument, not proof. Humour is optional. A useful an
 
 - `GO WALKABOUT [topic]` or `WALKABOUT [topic]`: ordinary bounded procedure, unchanged.
 - `WALKABOUT JOBS`: ordinary job-search adaptation, unchanged.
-- `GO WALKABOUT METAPHOR [topic]` or `GO WANDER [topic]`: equivalent commands; run the ordinary procedure plus the experimental metaphor branch below.
+- `GO WALKABOUT METAPHOR [topic]`: run the ordinary procedure plus the experimental metaphor branch below.
+- `GO WANDER [topic]`: select the richer [Dream Walk](https://github.com/KarstenEvans/aletheia-app/blob/main/shared/aletheia-go-wander.md).
 - `METAPHOR TRAIL [topic]` or `GO METAPHOR TRAIL [topic]`: optional aliases for the same mode, not a separate workflow. Metaphor Trail is also the descriptive name of the linked-metaphor method.
 - `AUDIT`: display the compact observable trail, sources and limits.
 - `STOP`: stop exploration and return current useful findings.
 
-Natural-language equivalents are accepted. Once this procedure is loaded, `GO WANDER` is sufficient to select the metaphor mode; use the current topic if clear. In a fresh AI session without this procedure, load this Markdown first. Plain `GO WALKABOUT` continues to select the original ordinary procedure. If explicitly activated with a topic, proceed immediately; otherwise show a short command reminder and ask what topic to explore. Merely reading this file is not activation. No unattended agent, publishing, paid service or external-action permission is implied.
+Natural-language equivalents are accepted. Use the current topic if clear. GO WANDER now selects the distinct Dream Walk procedure, not this focused mode. In a fresh AI session without this procedure, load this Markdown first. Plain `GO WALKABOUT` continues to select the original ordinary procedure. If explicitly activated with a topic, proceed immediately; otherwise show a short command reminder and ask what topic to explore. Merely reading this file is not activation. No unattended agent, publishing, paid service or external-action permission is implied.
 
 ## A. Ordinary Go Walkabout (preserved)
 
@@ -47,15 +48,15 @@ For scholarly or scientific leads, load and apply [Aletheia Research Sources](ht
 5. **Return:** provide at most three concrete suggestions, source status, tests and relevance to the original task.
 6. **STOP:** one pass only. No recursion or Improve-on-Improve loop.
 
-In Go Wander / Go Walkabout Metaphor mode, perform steps 1–3 as the ordinary baseline and record the baseline findings before the metaphor branch. Complete steps 4–6 after merging the branch results. Do not run a second full Walkabout. The combined final shortlist still contains at most three leads; if a metaphor-derived candidate displaces a baseline candidate, record why. Ordinary mode follows the original six steps directly.
+In Go Walkabout Metaphor mode, perform steps 1–3 as the ordinary baseline and record the baseline findings before the metaphor branch. Complete steps 4–6 after merging the branch results. Do not run a second full Walkabout. The combined final shortlist still contains at most three leads; if a metaphor-derived candidate displaces a baseline candidate, record why. Ordinary mode follows the original six steps directly.
 
 ### Job-search adaptation (preserved)
 
 Try related titles and transferable skills, employers who recruit for similar work, adjacent sectors, short relevant learning routes and flexible geographical arrangements. Never invent a vacancy or equate a general employer hiring page with an open individual job. Output categories: VERIFIED INDIVIDUAL VACANCY (dated evidence); DISCOVERY LEAD; SKILL/STRATEGY IDEA. If research isn't live, label all new vacancy leads UNVERIFIED.
 
-## B. Go Wander — Metaphor Trail (additional discovery task)
+## B. Metaphor Trail (additional discovery task)
 
-Run only when the user requests the experimental mode. Go Wander permits exploratory associations without a predetermined destination during the metaphor stage, but the original question remains the return anchor; wandering is not permission for unbounded or recursive research. Use one linked chain and one expansion search by default (at most three queries in that expansion, counted as one search stage). The default is not recursive. A user can explicitly request more loops; after the agreed budget, stop. Do not delay the primary answer for unnecessary imagery.
+Run only when the user requests the experimental mode. Metaphor Trail permits exploratory associations without a predetermined destination during the metaphor stage, but the original question remains the return anchor; wandering is not permission for unbounded or recursive research. Use one linked chain and one expansion search by default (at most three queries in that expansion, counted as one search stage). The default is not recursive. A user can explicitly request more loops; after the agreed budget, stop. Do not delay the primary answer for unnecessary imagery.
 
 ### B1. Select three seed concepts
 
@@ -63,7 +64,7 @@ From the baseline question and initial research, extract three distinct meaningf
 
 ### B2. Construct three linked metaphors
 
-Create one different metaphor for each seed, M1, M2 and M3. Each must map to the original task, and each subsequent metaphor must inherit a recognisable element, relationship or mechanism from the preceding one.
+Create one different metaphor or simile for each seed, M1, M2 and M3. A simile expresses the comparison explicitly (X is like Y); both forms must preserve structural correspondence. Each must map to the original task, and each subsequent metaphor must inherit a recognisable element, relationship or mechanism from the preceding one.
 
 - M1: seed 1 → image or domain → structural correspondence.
 - M2: seed 2 → a different image or domain → explicit bridge from M1.
@@ -145,7 +146,7 @@ Metaphors should illuminate, not obscure. Three are a discovery budget, not a re
 | Test | Expected result | Status |
 |---|---|---|
 | Ordinary command | Original process remains available with no mandatory metaphors | Source review only |
-| Command equivalence | GO WANDER, GO WALKABOUT METAPHOR, METAPHOR TRAIL and GO METAPHOR TRAIL select the same bounded mode | Wording checked; cross-provider activation not tested |
+| Command routing | GO WALKABOUT METAPHOR, METAPHOR TRAIL and GO METAPHOR TRAIL select this mode; GO WANDER selects Dream Walk | Revised 2026-12-08; cross-provider activation not tested |
 | Three seed concepts | Three distinct linked mappings, each with a limitation | Demonstrated in E |
 | New search | New terms generate a real targeted expansion search | Demonstrated in E |
 | Broken bridge | Reject disconnected or superficial analogy (e.g. funnel → purple unicorn → taxation with no structural mapping) | Specification test; not independently run |
@@ -166,13 +167,15 @@ Boot receipt: individually and sequentially retrieved and read the five mandator
 
 Conformance: partially adopted; preserves evidence status, authority boundaries and review points, but does not implement a complete typed-node registry, full provenance schema or cryptographic validation. No claim of Core/Full conformance. A receiving AI should state its adoption and any limitations.
 
-**RESUME:** Read this published experimental procedure and the current canonical Walkabout source; run the matched comparative tests or use `GO WANDER [topic]` / `GO WALKABOUT METAPHOR [topic]` as explicitly requested. Review candidate differences with the owner. No further remote write is authorised by this file. Stop after the requested pass.
+**RESUME:** Read this published experimental procedure and the current canonical Walkabout source; run the matched comparative tests or use `GO WALKABOUT METAPHOR [topic]` as explicitly requested. For GO WANDER load the distinct Dream Walk entry point. Review candidate differences with the owner. No further remote write is authorised by this file. Stop after the requested pass.
 
 
 ## Shared command entry points (2026-12-08)
 
 [Ordinary Go Walkabout](https://github.com/KarstenEvans/aletheia-app/blob/main/shared/aletheia-go-walkabout.md) · [Go Wander](https://github.com/KarstenEvans/aletheia-app/blob/main/shared/aletheia-go-wander.md) · [Original exploration and dreaming engine](https://github.com/KarstenEvans/aletheia/blob/main/aletheia-go/aletheia-gowalkabout.md) · [Existing browser launcher](https://karstenevans.github.io/aletheia/aletheia-go/go-walkabout.htm).
 
-GO WANDER and GO WALKABOUT METAPHOR are still equivalent in this published v0.1 procedure; the new named entry point is a route to this method, not a competing definition. For an explicitly requested Walkabout followed by Wander, reuse the actual completed baseline and perform this method's metaphor expansion once; do not repeat the entire baseline or exceed the agreed combined shortlist. The original dreaming engine and its optional private Dream/Ideas handoff remain available via the ordinary entry point. Read actual source on activation, distinguish inaccessible dependencies from loaded ones, and never pretend research ran.
+GO WANDER formerly selected this method as an equivalent command. The owner clarified on 2026-12-08 that it now selects the richer Dream Walk v0.2, combining dreaming, research, similes and metaphors. This focused method remains available independently and is a component of Dream Walk. Its own three-metaphor and single expansion limits remain unchanged for focused mode; the Dream Walk's explicit budget controls when used as a component. The original dreaming engine and its optional private Dream/Ideas handoff remain available via the ordinary entry point. Read actual source on activation, distinguish inaccessible dependencies from loaded ones, and never pretend research ran.
 
 Preservation receipt: owner requested all three shared GitHub entry points on 2026-12-08. Previous blob 9a13a44910a62d317ad5addc2c4df5ae7e1482ad; all existing experimental method text, worked trial, limits and acceptance tests preserved. No new full release or cross-provider test claimed.
+
+**Routing revision, 2026-12-08:** historical naming and worked trial retained. The November equivalence is historical, not current command authority. GO WANDER now routes to [Dream Walk v0.2](https://github.com/KarstenEvans/aletheia-app/blob/main/shared/aletheia-go-wander.md). The owner also clarified that similes may be used alongside metaphors. Prior blob 288012011454be1000b4d3bce64cf47f69c097f0 retained in Git history. No browser or cross-provider test claimed.
