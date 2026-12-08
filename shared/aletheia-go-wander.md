@@ -1,7 +1,7 @@
 ---
 document_id: aletheia-go-wander
 project_id: aletheia-app
-version: '0.2'
+version: '0.3'
 status: working
 document_class: informative
 privacy_class: public
@@ -16,7 +16,7 @@ updated: 2026-12-08
 
 ## Purpose
 
-Go Wander is the richest of the three Aletheia exploration modes. It combines the original dreaming engine, bounded research and the Metaphor Trail. Its distinctive move is to wander through images, similes, metaphors, relationships and mechanisms, rather than merely substituting synonyms or repeating the original search words. Discoveries can become the seeds of the next association. The route is not predetermined, but the human's intention remains the return anchor.
+Go Wander is the deeper imagination-led Dream Walk. At each discovery hop, **generate a simile, metaphor or limerick instead of searching the seed words**. Harvest unexpected new words, images, relationships or mechanisms from that generated text. Use them to generate another simile, metaphor or limerick. In this way the model may join dots across different conceptual domains rather than following only the associations returned by retrieval. This is a hypothesis-generating method, not proof of superior discovery. GO WALKABOUT METAPHOR is an equivalent entry point; the earlier three-metaphor method is a focused technique within Dream Walk.
 
 Aletheia uses “Dream Walk” as its own metaphor for associative exploration, inspired by the owner's image of a journey away from familiar paths and a return with knowledge. It does not reproduce or claim authority over Aboriginal Australian cultural or spiritual practices. The Dreaming is a complex, living and diverse Indigenous concept, not simply sleeping, imagining or wandering. See [Australian Museum](https://australian.museum/about/history/exhibitions/indigenous-australians/) and [UNSW Indigenous terminology](https://www.teaching.unsw.edu.au/indigenous-terminology). No claim about a universal duration or rite is made.
 
@@ -31,21 +31,31 @@ On activation, read the actual current sources, not remembered names:
 - [Go Walkabout Metaphor / Metaphor Trail](https://github.com/KarstenEvans/aletheia-app/blob/main/shared/aletheia-go-walkabout-metaphor.md) ([raw](https://raw.githubusercontent.com/KarstenEvans/aletheia-app/main/shared/aletheia-go-walkabout-metaphor.md)).
 - [Original exploration and dreaming engine](https://github.com/KarstenEvans/aletheia/blob/main/aletheia-go/aletheia-gowalkabout.md) ([raw](https://raw.githubusercontent.com/KarstenEvans/aletheia/main/aletheia-go/aletheia-gowalkabout.md)).
 
-These are scoped method dependencies, not permission to activate their outbound routers recursively. The selected top-level mode controls the exploration budget. Reuse a completed Walkabout baseline if available; do not repeat it unnecessarily. Report missing dependencies. If they cannot be obtained, label the run partial, and use the self-contained stages below where appropriate. For scholarly leads consult the [Aletheia Research Sources](https://raw.githubusercontent.com/KarstenEvans/aletheia-knowledge/main/knowledge/aletheia-research-sources.md); preserve contrary evidence and missing coverage.
+These are scoped reference dependencies, not commands to recursively run other modes. Read the selected method and relevant references when available. Reuse prior Walkabout results as seeds if useful, but no initial search or Walkabout is required. Report missing sources; this file is self-contained for conceptual use. For separate waking scientific verification, consult [Aletheia Research Sources](https://raw.githubusercontent.com/KarstenEvans/aletheia-knowledge/main/knowledge/aletheia-research-sources.md).
 
 ## Budget and boundaries
 
-Default: one bounded Dream Walk, up to ten external research queries in total for that run (a ceiling, not a quota), up to ten association hops, and up to three prioritised useful returns. This is a working implementation choice, not a claim that the historical default was ten. The user may specify a different finite budget. Count actual queries and hops; reuse previously completed evidence without pretending to search again. Creative tasks need no external search when it adds no value. Do not force every hop, search or metaphor. Stop sooner if novelty collapses, evidence is insufficient, safety or permission limits apply, or the user says STOP. No unattended or recursive execution; another walk requires explicit user instruction.
+Begin with two or three creative transformations. Stop when a materially interesting connection emerges; otherwise continue within a hard default maximum of **ten transformations** per Dream Walk. Count each generated simile, metaphor or limerick as one transformation, not each word or external query. The user may specify a different finite budget. Stop earlier if novelty collapses, repetition occurs, safety or permission boundaries apply, or the user says STOP. No unattended or recursive execution. Return at most three strongest useful insights by default.
 
-## Dream Walk procedure
+## Dream Walk — generation replaces retrieval
 
-1. **Anchor / prepare.** State the question, intended outcome, constraints and bound. Preserve known facts and uncertainties. Read user-supplied Dreams, Ideas and Directions if available; select an unfinished thread where relevant.
-2. **Walkabout baseline.** Establish what is already known. Explore adjacent and contrasting perspectives, neglected routes, prior art, inversion, simplification, failure archaeology or mechanism transfer. Reuse an actual baseline when the user says GO WALKABOUT then GO WANDER.
-3. **Dream in images.** Select meaningful concepts from the baseline or dream. Express them as similes (“X is like Y”) or metaphors (“X is Y”), prioritising structural correspondences over superficial similarity. Imagine a scene, object, process, system or relationship in another domain. This is conceptual imagery; rendering images is not required. Let an element of one image lead to the next, including a surprising or distant domain. The Metaphor Trail supplies the three-linked-metaphor technique; Wander may use more linked steps within its own finite budget. Permit a useful unplanned branch. Do not force unrelated imagery.
-4. **Turn the dream into research.** Extract an unfamiliar mechanism, relationship, question or vocabulary from the imagery; translate it into neutral, searchable language. The metaphor guides discovery; literal technical terms may be necessary for effective source searches. Search where factual research adds value. Prefer primary sources. Record the query, actual source and what it supports. Do not search the same terms repeatedly or search every imagined branch.
-5. **Follow what emerges.** New evidence, contradiction or unexpected discovery can seed the next simile or metaphor and another targeted search. Alternate imaginative association with evidence checks as useful. A loose or broken analogy is a reason to revise or abandon the branch, not evidence. Keep the original question in view but do not demand that every intermediate step immediately solve it.
-6. **Wake Filter.** Separate researched facts, supplied facts, inference, imagination, hypotheses and conflicts. For promising results test novelty, applicability, counterevidence, feasibility, privacy, costs, human consequences, KISS and smallest safe test. An analogy is not proof of transfer. Do not manufacture an improvement or claim a test occurred.
-7. **Return.** Answer the original question with up to three strongest useful insights or proposals, sources/status and next tests. Preserve unusual or unresolved possibilities separately as short optional dream cues without making them obligatory tasks. Report actual search/hop counts, limitations and STOP.
+1. **Seed / anchor:** take the original question, text, previous research or dream. Select around three meaningful words or concepts (flexible). Preserve the human intention and constraints.
+2. **Dream:** generate an original simile, metaphor or limerick from those seeds, using the language model's generative associations instead of conducting a search or nearest-neighbour lookup. Choose a different conceptual setting, image, relationship or mechanism. No rendered image is required. A limerick is an optional creative vehicle; rhyme alone does not establish a connection.
+3. **Harvest:** extract interesting new words, images, concepts or mechanisms from the generated material. Select a small set as the next seeds, preferably bringing something not present in the original input. Retain a recognisable bridge to the preceding material; intermediate steps need not immediately solve the original problem.
+4. **Dream again:** generate another simile, metaphor or limerick from those new seeds, rather than searching them. Repeat the harvest and creative transformation. Assess after about two or three hops; continue only until a useful or intriguing connection emerges or the bound is reached. Allow distant domains and apparently unrelated ideas. Avoid repeating the same analogy in different words.
+5. **Wake Filter:** return to the original question with the new conceptual picture. Join promising dots, identify where the analogy breaks, consider usefulness, novelty, feasibility, KISS, harm and smallest safe test. Separate imagination, hypotheses, supplied facts, researched evidence, inference and unknowns. No analogy proves transferability.
+6. **Optional waking research:** check factual candidates separately after the imaginative loop, when appropriate and available. Translate useful concepts into neutral research queries and seek direct evidence and contrary evidence. Do not substitute searches for dream transformations. If no browsing occurs, label factual proposals unverified. Report actual searches separately from creative hops.
+7. **Return and STOP:** report useful new connections, relevance or future potential, evidence status and possible tests. Preserve unresolved dream seeds optionally. Report actual transformation count and separate verification status. No new insight is a valid result.
+
+## Illustrative mini-walk (generated, not verified research)
+
+Seed: congestion | routing | redundancy.
+
+- Simile: A congested network is like a river delta whose side channels have silted up. Harvest: delta | sediment | side channels.
+- Metaphor: A delta is a branching memory, writing its past into the shape of the land. Harvest: memory | branching | deposited history.
+- Simile: A branching memory is like a garden of footpaths, where worn tracks remember the choices of earlier visitors. Harvest: desire paths | collective behaviour | adaptive layout.
+
+Possible return: investigate whether observed usage could inform adaptive routing or interface design. This is a generated candidate, not evidence that the idea works or is novel.
 
 ## Portable dreaming memory
 
@@ -53,18 +63,18 @@ When user-approved files are available, read `aletheia-dreams.md`, `aletheia-ide
 
 ## Compact audit and return receipt
 
-Optional observable record: ANCHOR; BASELINE; SIMILE/METAPHOR → MECHANISM → QUERY → SOURCE → NEW SEED; limitations and counterevidence; DREAM CUES; WAKE FILTER; RETURN; actual counts; STOP. This is not private chain-of-thought. No browsing: mark research NOT RUN and distinguish proposed searches from verified results.
+Optional observable record: ANCHOR; BASELINE; SEED → GENERATED SIMILE/METAPHOR/LIMERICK → HARVEST → NEW SEED (repeat within bound); interesting connection; limitations; DREAM CUES; WAKE FILTER; optional separate waking verification; RETURN; transformation count; STOP. This is not private chain-of-thought. Browsing is not required for dreaming. Mark unperformed factual verification NOT RUN.
 
 ## Related modes
 
 - [Go Walkabout](https://github.com/KarstenEvans/aletheia-app/blob/main/shared/aletheia-go-walkabout.md): ordinary bounded exploration.
-- [Go Walkabout Metaphor](https://github.com/KarstenEvans/aletheia-app/blob/main/shared/aletheia-go-walkabout-metaphor.md): the focused three-metaphor discovery technique and its ordinary baseline.
-- Go Wander: this combined, richer Dream Walk. It includes those methods but is no longer their alias.
+- [Go Walkabout Metaphor](https://github.com/KarstenEvans/aletheia-app/blob/main/shared/aletheia-go-walkabout-metaphor.md): equivalent Dream Walk entry point; retains the historical focused Metaphor Trail.
+- Go Wander: the imagination-led Dream Walk; discovery uses generated similes, metaphors or limericks rather than retrieval.
 - [Original full engine](https://github.com/KarstenEvans/aletheia/blob/main/aletheia-go/aletheia-gowalkabout.md).
 - [Existing browser launcher](https://karstenevans.github.io/aletheia/aletheia-go/go-walkabout.htm): older interface; its embedded commands are not yet updated for this distinction.
 
 ## Revision and authority
 
-v0.1 (8 December 2026) was a named alias entry point for Metaphor Trail, based on the 30 November v0.1 metaphor specification. v0.2 implements the owner's 8 December clarification that Wander is the most complex Dream Walk combining dreaming, research, metaphors and similes. Previous blob aaeb2c659629238e113c230935e5eb95ac2a0404 remains in Git history. Exact earlier simile wording not recovered; current owner direction is the source of this requirement. The ten-query/hop ceiling is a working default chosen from the discussion of ten searches; reviewable and not compulsory.
+v0.1 was a named Metaphor Trail alias; v0.2 incorrectly made alternating search and imagination central. v0.3 implements the owner's explicit clarification of 8 December 2026: replace each discovery search with a generated simile, metaphor or limerick, harvest new words, and repeat. Default two or three transformations, up to ten. Go Walkabout Metaphor and Go Wander are equivalent imaginative entry points. Research is separate waking verification. Previous blob f8ee6c63ff9c2607aa5ffbf835a97040e338bb0f and earlier revisions remain in Git history. No claim of recovering the exact historical wording.
 
 No publication beyond this approved source change, spending, private-data sharing or other external action is authorised by the procedure. Partial Aletheia adoption; no claim of full conformance, cross-provider execution or live browser testing. Generated Markdown includes both canonical protocol links near its beginning.
