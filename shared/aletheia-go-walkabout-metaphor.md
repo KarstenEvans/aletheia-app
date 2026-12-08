@@ -17,6 +17,12 @@ retrieval_mode: dual
 
 **Version 0.1 — owner-approved for publication as a separate experimental Markdown procedure. Not a replacement for the original Go Walkabout or a 1.0 release.**
 
+## Current owner clarification — 8 December 2026 (supersedes conflicting discovery instructions below)
+
+**GO WALKABOUT** is retrieval-led: choose words/concepts from the starting text; explore related or deliberately diverse terms using learned associations or actual searches; harvest new terms from the findings; repeat within the agreed bound and join useful dots. Distinguish model recall from verified external research. The existing one-pass/three-return limits remain.
+
+**GO WALKABOUT METAPHOR / GO WANDER / DREAM WALK** use a different discovery mechanism: generate a simile, metaphor or limerick from the seed words **instead of searching them**. Extract new words, images or mechanisms from the generated material, and use those as the seed of another creative transformation. Typically two or three transformations; continue until a genuinely interesting connection emerges, with a default maximum of ten transformations. The full [Go Wander Dream Walk](https://github.com/KarstenEvans/aletheia-app/blob/main/shared/aletheia-go-wander.md) governs both imaginative commands; the historical three-metaphor trail remains a focused technique available within it. No mandatory search between dream hops. Research factual candidates separately after waking, when appropriate. Preserve the original question, evidence boundaries and STOP. A model's creative association is not proof, nor a guarantee of novelty.
+
 ## Purpose
 
 A reusable AI prompt procedure for research and creative exploration. Perform the ordinary Go Walkabout, then use three linked metaphors to discover vocabulary, mechanisms and questions that the ordinary search might miss. Return to the original problem with evidence, not simply a collection of clever sayings.
