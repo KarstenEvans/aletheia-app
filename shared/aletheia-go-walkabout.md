@@ -4,6 +4,12 @@
 
 **Generated Markdown must include both canonical protocol links near its beginning.** Aletheia provides evidence/uncertainty; Thalia provides optional warmth or humour without distorting factual claims.
 
+## Current owner clarification — 8 December 2026 (supersedes conflicting discovery instructions below)
+
+**GO WALKABOUT** is retrieval-led: choose words/concepts from the starting text; explore related or deliberately diverse terms using learned associations or actual searches; harvest new terms from the findings; repeat within the agreed bound and join useful dots. Distinguish model recall from verified external research. The existing one-pass/three-return limits remain.
+
+**GO WALKABOUT METAPHOR / GO WANDER / DREAM WALK** use a different discovery mechanism: generate a simile, metaphor or limerick from the seed words **instead of searching them**. Extract new words, images or mechanisms from the generated material, and use those as the seed of another creative transformation. Typically two or three transformations; continue until a genuinely interesting connection emerges, with a default maximum of ten transformations. The full [Go Wander Dream Walk](https://github.com/KarstenEvans/aletheia-app/blob/main/shared/aletheia-go-wander.md) governs both imaginative commands; the historical three-metaphor trail remains a focused technique available within it. No mandatory search between dream hops. Research factual candidates separately after waking, when appropriate. Preserve the original question, evidence boundaries and STOP. A model's creative association is not proof, nor a guarantee of novelty.
+
 ## Purpose
 A reusable prompt procedure, not an unattended agent. When a host AI receives `GO WALKABOUT [topic]`, finish the user's primary task first unless the walkabout *is* the primary request. Then deliberately leave the narrow framing, explore unusual **plausible** adjacent ideas and return to verifiable work. Can be used from Aletheia Job Search, Learn, Improve, Discover and other apps. Works with ordinary AI chat; no plugin, scraping or agent required.
 
@@ -42,7 +48,7 @@ For persistent dreaming, read user-supplied `aletheia-dreams.md` and `aletheia-i
 
 - `GO WALKABOUT [topic]`: this ordinary bounded profile, using richer exploration moves and Wake Filter as appropriate.
 - `GO WALKABOUT METAPHOR [topic]`: [Metaphor Trail](https://github.com/KarstenEvans/aletheia-app/blob/main/shared/aletheia-go-walkabout-metaphor.md). Perform one combined focused pass, not a duplicate full Walkabout. Reuse a completed baseline if available.
-- `GO WANDER [topic]`: [Dream Walk](https://github.com/KarstenEvans/aletheia-app/blob/main/shared/aletheia-go-wander.md), the richer combined exploration, simile/metaphor and research mode. It supersedes the former Wander alias; use its own explicitly bounded budget and reuse completed baseline findings.
+- `GO WANDER [topic]`: [Dream Walk](https://github.com/KarstenEvans/aletheia-app/blob/main/shared/aletheia-go-wander.md), the imagination-led Dream Walk, where creative transformations replace discovery searches. It supersedes the former Wander alias; use its own explicitly bounded budget and reuse completed baseline findings.
 - `STOP`: return current useful material and unresolved threads. No recursion by default.
 
 Preservation receipt: owner requested the three shared entry points on 2026-12-08; prior shared source blob def80e3a4917a013d8e51ae31f404cf15d6145b2 retained in Git history and its complete text preserved above. Original engine and Metaphor method remain independent sources. This is a working/pre-release routing clarification, not a new protocol release. No private journal or browser code changed. Provider execution and browser tests remain separate.
