@@ -167,3 +167,12 @@ Boot receipt: individually and sequentially retrieved and read the five mandator
 Conformance: partially adopted; preserves evidence status, authority boundaries and review points, but does not implement a complete typed-node registry, full provenance schema or cryptographic validation. No claim of Core/Full conformance. A receiving AI should state its adoption and any limitations.
 
 **RESUME:** Read this published experimental procedure and the current canonical Walkabout source; run the matched comparative tests or use `GO WANDER [topic]` / `GO WALKABOUT METAPHOR [topic]` as explicitly requested. Review candidate differences with the owner. No further remote write is authorised by this file. Stop after the requested pass.
+
+
+## Shared command entry points (2026-12-08)
+
+[Ordinary Go Walkabout](https://github.com/KarstenEvans/aletheia-app/blob/main/shared/aletheia-go-walkabout.md) · [Go Wander](https://github.com/KarstenEvans/aletheia-app/blob/main/shared/aletheia-go-wander.md) · [Original exploration and dreaming engine](https://github.com/KarstenEvans/aletheia/blob/main/aletheia-go/aletheia-gowalkabout.md) · [Existing browser launcher](https://karstenevans.github.io/aletheia/aletheia-go/go-walkabout.htm).
+
+GO WANDER and GO WALKABOUT METAPHOR are still equivalent in this published v0.1 procedure; the new named entry point is a route to this method, not a competing definition. For an explicitly requested Walkabout followed by Wander, reuse the actual completed baseline and perform this method's metaphor expansion once; do not repeat the entire baseline or exceed the agreed combined shortlist. The original dreaming engine and its optional private Dream/Ideas handoff remain available via the ordinary entry point. Read actual source on activation, distinguish inaccessible dependencies from loaded ones, and never pretend research ran.
+
+Preservation receipt: owner requested all three shared GitHub entry points on 2026-12-08. Previous blob 9a13a44910a62d317ad5addc2c4df5ae7e1482ad; all existing experimental method text, worked trial, limits and acceptance tests preserved. No new full release or cross-provider test claimed.
