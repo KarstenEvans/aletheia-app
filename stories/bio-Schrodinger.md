@@ -297,6 +297,52 @@ The cat had authority long before anyone invented the test.
 
 [wide;dur=1.7]
 
+## The art of being elsewhere
+
+[zoom;schrodinger;dur=2.1]
+
+AI-PI attempted to establish whether Schrödinger was present, absent or accounted for.
+
+The cat objected to the third option most of all.
+
+His location was not unknown in the ordinary sense. There was no evidence that he had accepted the premise that he needed one.
+
+ToomorrowMan suggested looking in the box.
+
+Schrödinger was neither in the box nor outside it.
+
+The box, meanwhile, had started to wonder whether it was inside the cat.
+
+[wide;dur=1.7]
+
+## The Dragonfold's guide to language
+
+Schrödinger prefers questions with room for more than one answer.
+
+He is particularly fond of words that appear to settle something, but do not.
+
+A computer once asked him to accept cookies.
+
+He asked whether they contained fish.
+
+It asked him to remember his password.
+
+He asked why the computer had forgotten it.
+
+It asked whether he wished to remain signed in.
+
+He had not, to the best of his knowledge, signed anything.
+
+AI-PI suggested that the cat was deliberately misunderstanding the instructions.
+
+Schrödinger suggested that the instructions were deliberately misunderstanding the cat.
+
+[zoom;schrodinger;dur=2.0]
+
+The matter remains unresolved, which is exactly how Schrödinger likes it.
+
+[wide;dur=1.7]
+
 ## Operational guidance
 
 Do not attempt to catalogue the interior.
