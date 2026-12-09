@@ -1,3 +1,11 @@
+## ALETHEIA-SANDBOX-0.1 | DEVELOPMENT PROTOTYPE / DEVICE TESTS PENDING | 9 December 2026
+
+Owner confirmed name Aletheia Sandbox and authorised first prototype, KISS ClipPipe improvement and GitHub source publication. [Canonical research](aletheia-sandbox/aletheia-sandbox.md) · [App tasks](aletheia-sandbox/tasks.md) · [Browser build / validation](aletheia-sandbox/aletheia-sandbox-page.md) · [Simple ClipPipe](aletheia-clippipe/clippipe.htm).
+
+- [x] Shared ALETHEIA/1 core and two development browser pages committed; original Operator preserved. 28 core + 9 mock UI checks passed.
+- [ ] Verify actual Pages URLs, Windows folder access and copy/paste round trip, browser fallbacks/security, recovery and existing Operator interoperability. Do not claim 100% or 1.0 release.
+- [ ] Resolve ClipPipe extension/backend and ClipBridge inventory; network/assisted adapters later only where useful and permitted. No desktop control, paid dependency or automatic extraction. Preserve launch/visibility priorities.
+
 ## MAKE-A-WILL-0.1 | FAMILY HANDOVER AND EXECUTOR PACK | 6 December 2026
 
 **Status:** Original app changes merged in PR #8. Owner explicitly authorised publication of the rebuilt family-handover and executor PDFs on 7 December 2026, including the short guidance note and matching rebuild sources. Existing four-part project preserved.
