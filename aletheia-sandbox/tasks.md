@@ -1,7 +1,7 @@
 ---
 document_id: aletheia-sandbox-tasks
 version: '0.1'
-status: draft-awaiting-owner-review
+status: development-prototype
 updated: 2026-12-09
 ---
 # Aletheia Sandbox — tasks
@@ -14,14 +14,16 @@ Canonical draft: [Aletheia Sandbox v0.1](aletheia-sandbox.md). Free-first, KISS,
 - [x] Read existing ClipPipe README, browser source, Lite design and shared governance; identify reuse and unverified ClipBridge.
 - [x] Research prior art, community examples, browser permissions and OpenAI terms; record gaps.
 - [x] Draft security, packet, persistence, availability and staged development design.
-- [ ] Owner review and approve name and next research/build gate. Draft publication does not equal implementation authorisation.
+- [x] Owner confirmed Aletheia Sandbox and approved first prototype and ClipPipe development/source publication. No 1.0 release.
 - [ ] P1: inventory canonical ClipPipe extension/runtime, backend source, ClipBridge, supported packet types and actual provider terms. Verify no overlap.
-- [ ] P2: separate synthetic-folder browser proof, manual read/write proposal, no auto-send, path and permission tests; export/resume. No live user data.
+- [x] P2 source prototype: browser-native folder picker, root text read/create, verified receipt, manual transfer, export/restore and STOP. [Build and test receipt](aletheia-sandbox-page.md).
+- [x] 28 core logic tests, 9 simulated UI checks, static ID checks and GitHub source readback.
+- [ ] P2 real Windows Chromium/Edge folder and clipboard test, mobile/Firefox/Safari fallback, security and error testing; Pages deployment verification. No live user data.
 - [ ] P3: integrate with existing ALETHEIA/1 manual operator after regression/security tests, one chat then two.
 - [ ] P4: two-device manual test; optional authenticated LAN/WebRTC after review; disconnect, late reply and coordinator restart.
 - [ ] P5: optional permitted provider/local-model adapters; no consumer UI scraping or quota bypass; skip if no clear benefit.
-- [ ] Root tracker linkage pending explicit scoped existing-file update approval; preserve existing task list.
+- [x] Root tracker linkage added under owner’s implementation/publication instruction; existing tasks preserved.
 - [ ] Resolve project licence before describing as open source; no new licence chosen.
-- [ ] Verify source publication by readback; no deployed application or device verification implied.
+- [x] Core/UI/HTML source publication read back from GitHub; no deployed application or device verification implied.
 
-**RESUME:** owner review, then P1. STOP. No scheduled or autonomous work.
+**RESUME:** open prototype, execute manual acceptance checklist; P1 extension/backend/ClipBridge inventory remains incomplete. STOP. No scheduled or autonomous work.
