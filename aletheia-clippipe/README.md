@@ -1,5 +1,13 @@
 # Aletheia Clipboard Walkie-Talkie (ClipPipe)
 
+## Simple ClipPipe v0.1 — development prototype (9 December 2026)
+
+- [Open simple ClipPipe](clippipe.htm) (Pages candidate: https://karstenevans.github.io/aletheia-app/aletheia-clippipe/clippipe.htm; live deployment not yet verified).
+- [Aletheia Sandbox](../aletheia-sandbox/aletheia-sandbox.htm) adds browser-authorised root text file operations and verified save receipts.
+- [Build specification](clippipe-simple-page.md) · [Shared packet core](clippipe-core.js). One-task copy/paste, strict reply matching, acknowledgement, export/restore, STOP and advanced menu. 28 core and 9 mock UI tests passed; real device and provider tests pending.
+- Existing advanced Operator demonstration below is preserved; extension/backend and ClipPipe Lite remain separate. No new auto-send or extraction, provider subscription check, native installation or desktop access.
+
+
 **Operator v0.1 | Public browser demonstration**
 
 Open the [ClipPipe browser demonstration](https://karstenevans.github.io/aletheia-app/aletheia-clippipe/).
