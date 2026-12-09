@@ -33,6 +33,16 @@
       "profile_status": "incomplete research draft; one song craft case study",
       "catalogue_scope": "8 selected recording releases; six public lyricist/composer credits; no books verified",
       "checked": "2026-12-06"
+    },
+    {
+      "name": "Schrödinger the Dragonfold",
+      "slug": "schrodinger",
+      "profile": "aletheia-schrodinger.md",
+      "resources": "aletheia-schrodinger-rsc.md",
+      "catalogue": "schrodinger.csv",
+      "profile_status": "original fictional character design profile; owner-approved",
+      "catalogue_scope": "Two original project works; no real-author bibliography or commercial editions",
+      "checked": "2026-12-09"
     }
   ]
 }
