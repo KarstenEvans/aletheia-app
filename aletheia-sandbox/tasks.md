@@ -36,3 +36,6 @@ Canonical draft: [Aletheia Sandbox v0.1](aletheia-sandbox.md). Free-first, KISS,
 - [x] 27 workflow checks; 24 simulated UI + 3 static checks; 37 repeatable regression assertions (overlapping tests).
 - [ ] Owner's lowercase folder acceptance test, actual Pages, two-device WebRTC, browser permissions and extension deterministic test. No live provider or security certification.
 - [ ] Recover native Operator ZIP; assess extension issues before further automation.
+
+- [x] Owner live Pages v0.2 and folder picker confirmed; two reported GUI/filename bugs fixed and source committed. 62 regression checks and local Chromium layout harness passed.
+- [ ] Owner retest after reload: floating menu, all five .txt files, actual read/save/AI round trip. See [build correction](aletheia-sandbox-page.md).
