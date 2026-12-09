@@ -27,3 +27,12 @@ Canonical draft: [Aletheia Sandbox v0.1](aletheia-sandbox.md). Free-first, KISS,
 - [x] Core/UI/HTML source publication read back from GitHub; no deployed application or device verification implied.
 
 **RESUME:** open prototype, execute manual acceptance checklist; P1 extension/backend/ClipBridge inventory remains incomplete. STOP. No scheduled or autonomous work.
+
+
+## ClipPipe v0.2 — 9 December 2026
+
+- [x] Recovered GitHub v0.3.1 extension + test terminal and Library ClipBridge HTML; older native ZIP not recovered.
+- [x] Implemented shared Connect/manual legacy adapter, T, Recovery, Relay prototype and ClipBridge; [capability guide](../aletheia-clippipe/clippipe-capabilities.md).
+- [x] 27 workflow checks; 24 simulated UI + 3 static checks; 37 repeatable regression assertions (overlapping tests).
+- [ ] Owner's lowercase folder acceptance test, actual Pages, two-device WebRTC, browser permissions and extension deterministic test. No live provider or security certification.
+- [ ] Recover native Operator ZIP; assess extension issues before further automation.
