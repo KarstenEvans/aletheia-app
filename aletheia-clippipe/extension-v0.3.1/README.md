@@ -1,12 +1,14 @@
 # Aletheia Clipboard Walkie-Talkie (ClipPipe) Browser Bridge v0.3.1
 
-This is an **experimental, opt-in Chrome Manifest V3 extension**, paired to the public [ClipPipe v0.3.1 switchboard](https://karstenevans.github.io/aletheia-app/aletheia-clippipe/v0.3.1.html). It uses existing logged-in AI chat browser tabs, **not model API keys**. No GitHub writing or background publication is implemented.
+This is an **experimental, opt-in Chrome Manifest V3 extension**, paired to the public [ClipPipe v0.3.1 switchboard](https://karstenevans.github.io/aletheia-app/aletheia-clippipe/v0.3.html). It uses existing logged-in AI chat browser tabs, **not model API keys**. No GitHub writing or background publication is implemented.
+
+**Controller link corrected 9 December 2026:** the existing extension explicitly authorises v0.3.html, not the missing v0.3.1.html. The extension source and ZIP remain unchanged. Security review and deterministic test-terminal verification are pending; see [capability guide](../clippipe-capabilities.md). Do not install/use on sensitive or enterprise data without appropriate review and permission.
 
 ## Install on Windows / Chrome
 
 1. Download `Aletheia-ClipPipe-Bridge-v0.3.1.zip` from the switchboard and **extract** it to a new local directory.
 2. Open `chrome://extensions`; enable **Developer mode**; click **Load unpacked**; select the folder containing `manifest.json`.
-3. Refresh your [ClipPipe switchboard](https://karstenevans.github.io/aletheia-app/aletheia-clippipe/v0.3.1.html) and any already-open AI chat tabs.
+3. Refresh your [ClipPipe switchboard](https://karstenevans.github.io/aletheia-app/aletheia-clippipe/v0.3.html) and any already-open AI chat tabs.
 4. In **Browser bridge**, click **Check extension** then **Find AI tabs**. Choose the destination tab and pair it with Agent A, Agent B or Manager.
 5. For a deterministic end-to-end check, open [the test terminal](https://karstenevans.github.io/aletheia-app/aletheia-clippipe/testing/test-terminal.html), pair it with Agent A, select a QUEUED packet addressed to Agent A on Switchboard, then, while the ClipPipe switchboard is active, click the extension's Chrome toolbar icon to authorize ONE send. Next click **Submit selected packet** and confirm. The authorization expires after two minutes and cannot be reused.
 6. Test a real AI conversation with a simple task, **not private documents or secrets**. The provider chat must be open and logged in. If the provider has changed its chat interface, use manual copy and paste until the adapter is updated.
