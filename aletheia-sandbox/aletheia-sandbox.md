@@ -2,7 +2,7 @@
 document_id: aletheia-sandbox
 project_id: aletheia-app
 version: '0.1'
-status: draft-awaiting-owner-review
+status: development-prototype
 document_class: informative
 privacy_class: public
 updated: 2026-12-09
@@ -12,7 +12,7 @@ updated: 2026-12-09
 
 [Aletheia Protocol](https://github.com/KarstenEvans/aletheia-protocol/blob/main/ALETHEIA_PROTOCOL_SPECIFICATION_v0.5.md) — evidence, provenance, authority and human review. [Thalia Protocol](https://github.com/KarstenEvans/thalia-protocol/blob/main/THALIA_PROTOCOL.md) — communication and bounded creative exploration.
 
-**DRAFT 0.1.** Owner requested research, naming exploration, plan and GitHub publication for subsequent review on 9 December 2026. This publication is not approval to implement, install, operate or release. No working sandbox, network, extension or device test is claimed. Partial protocol adoption only.
+**Development v0.1.** Initial research authorised 9 December 2026; subsequent owner instruction confirmed name Aletheia Sandbox and approved first prototype and scoped ClipPipe development/publication. No 1.0 release. See the current [browser build specification and verification receipt](aletheia-sandbox-page.md) for what is implemented and outstanding. The research sections below preserve the original proposed architecture; actual v0.1 is deliberately smaller (flat text-file root, one task, manual transport). Partial protocol adoption only.
 
 ## 1. Purpose and decision
 
@@ -24,7 +24,7 @@ Non-goals: desktop/keyboard/mouse control, shell, arbitrary code execution, brow
 
 Anchor: a bounded local file workspace with pipes, tees, processes and a conductor. One retrieval-led pass: (a) Perl/Unix IPC and tee; (b) engineering containment/pipeyard; (c) orchestration competitors and local community discussions. Contrast nontechnical users (need a clear name), inversion (the AI does not own the files), alternative transport (manual clipboard first). Research links in section 10. Larry Wall's three virtues are laziness, impatience and hubris; hubristic is the standard adjective. Unix tee branches a stream into a file and onward output; useful analogy for explicitly authorised checkpoints, not blanket copying of private data.
 
-Go Wander, three generated transformations, not searches: orchestra = instruments sharing sheet music (score/agreement); railway marshalling yard = instruments departing independently while timetable persists (yard/routing); pipeyard = components assembled, connected and inspected (assembly/inspection). Wake filter: Aletheia Sandbox is clear but can imply executable isolation; Aletheia Pipeyard is memorable but opaque; Aletheia Orchestra describes whole collaboration, not containment. Select Aletheia Sandbox provisionally; optionally Pipeyard as routing metaphor and Orchestra as collaboration label. No trademark/availability guarantee; limited public search, Reddit samples rather than exhaustive social media census. STOP; no recursive walks.
+Go Wander, three generated transformations, not searches: orchestra = instruments sharing sheet music (score/agreement); railway marshalling yard = instruments departing independently while timetable persists (yard/routing); pipeyard = components assembled, connected and inspected (assembly/inspection). Wake filter: Aletheia Sandbox is clear but can imply executable isolation; Aletheia Pipeyard is memorable but opaque; Aletheia Orchestra describes whole collaboration, not containment. Owner confirmed Aletheia Sandbox; optionally Pipeyard as routing metaphor and Orchestra as collaboration label. No trademark/availability guarantee; limited public search, Reddit samples rather than exhaustive social media census. STOP; no recursive walks.
 
 ## 3. Existing project evidence / reuse
 
@@ -102,4 +102,9 @@ Owner decisions pending: final name, approve P1/P2, dedicated offline packaging 
 
 Read 2026-12-09 via GitHub default main: aletheia/aletheia-GUI.md (98e26626), aletheia-app/aletheia-GUI.md (35b5292a), SwindonOrgUK/docs/swindonorguk-gui.md (cce9e4e2), aletheia-protocol/ALETHEIA_PROTOCOL_SPECIFICATION_v0.5.md (SHA not recorded here), thalia-protocol/THALIA_PROTOCOL.md (fedb964d); app AGENTS.md (93538cc3), README.md (d70ee8f0), ALETHEIA-SAFE-BOOTSTRAP.md (1d305eda), aletheia-dev.md (9e5edaec), aletheia-code.md (062d5cc0), ideas.md (2e0b09a8), tasks.md (51b72414); shared Go Walkabout (e8c29fcd), Go Wander (df424a30), Metaphor (3119244b), original GoWalkabout (14e47a50); ClipPipe sources above. Initial shorthand dev.md/code.md absent; corrected canonical paths retrieved. No existing target spec or nested AGENTS found at proposed path (404). Connector confirmed main and push permission, public repo. Some lengthy files returned selected excerpts after full retrieval, not exhaustive line-by-line review. Source read does not grant execution authority. No app code, production navigation, protocol or repository settings changes. Publication authorised for new research draft; rollback by owner-approved Git revert. No personal data.
 
-RESUME: read this spec and companion tasks.md, refresh current AGENTS/bootstrap and ClipPipe sources; review name and approve P1/P2 before any implementation. No unattended continuation implied. STOP.
+RESUME: review [current prototype and test plan](aletheia-sandbox-page.md) and tasks.md. First real browser/AI/folder verification, then resolve ClipPipe extension/backend and ClipBridge inventory before integration. No unattended continuation implied. STOP.
+
+
+## 12. Implementation update — 9 December 2026
+
+Open capability principle: programming is glue connecting ideas, programs, utilities and intelligence. Free-first, not free-only; provider- and subscription-agnostic. Capability detection, explicit authority, no circumvention; user/provider terms distinct from browser directory permissions. Intelligence-directed information transfer (IDIT) describes a possible delegated push, not a legal exemption. Manual first implementation, not permanent manual-only design. [Prototype HTML](aletheia-sandbox.htm) · [Simple ClipPipe](../aletheia-clippipe/clippipe.htm) · [build/test receipt](aletheia-sandbox-page.md). Existing advanced Operator preserved. 28 core tests and 9 mock UI checks passed; live Pages and real-device tests not established. No desktop control, arbitrary code or paid dependencies. Owner confirmed name and first build; broader release/automation remains gated.
