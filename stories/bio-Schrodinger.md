@@ -267,6 +267,166 @@ He already knew the answer.
 
 [wide;dur=1.7]
 
+## A question of dimensions
+
+[zoom;schrodinger;dur=2.1]
+
+Schrödinger is a quantum-dimensional Dragonfold.
+
+A higher-dimensional creature might inhabit more dimensions than we do. A Dragonfold has a rather different problem. Its dimensions are folded, and Schrödinger's folds do not necessarily agree about where, or even whether, they are.
+
+He is not merely bigger on the inside. How much bigger is undetermined.
+
+AI-PI tried to establish his position.
+
+Here? Not necessarily.
+
+There? Equally unlikely.
+
+Inside? Outside? Neither.
+
+Anywhere? Nowhere? Both are rather presumptuous.
+
+On? Off? In between? The last one would imply that he had agreed to a position between the first two.
+
+Existing? Non-existing? Schrödinger regarded the question as unnecessarily personal.
+
+Whether he is a star, a non-star or something folded between the stars remains an open question. It is not necessarily a question with an answer.
+
+ToomorrowMan asked where he stood in relation to all this.
+
+Schrödinger sat.
+
+Then he lay down.
+
+Then he sprawled.
+
+AI-PI recorded all three positions and was no closer to establishing where he stood.
+
+These are the peculiar rules of Dragonfold fiction, not the rules of ordinary quantum physics. Even an actual quantum physicist has enough problems without having to account for a cat who refuses to occupy the available categories.
+
+[wide;dur=1.7]
+
+## Schrödinger's Human
+
+Humans have long assumed that they are the ones observing cats.
+
+Schrödinger has some reservations about this interpretation.
+
+Before observation by a cat, a human may have any number of plans.
+
+Upon feline observation, the human tends to collapse into one of several service states.
+
+Food provider.
+
+Door-opening operative.
+
+Temperature-controlled sleeping furniture.
+
+Occasionally all three are required within the same afternoon.
+
+The human may believe that they possess free will. No conclusive feline evidence has yet substantiated this hypothesis.
+
+ToomorrowMan remembered the mice in Douglas Adams' The Hitchhiker's Guide to the Galaxy. In that story, the supposed experimental subjects turn out to be the experimenters.
+
+AI-PI wondered whether humans had made the same mistake with cats.
+
+[zoom;schrodinger;dur=2.0]
+
+Schrödinger looked at an empty food bowl.
+
+The experiment was immediately repeated.
+
+[wide;dur=1.7]
+
+## Schrödinger versus the CAPTCHA
+
+A CAPTCHA is a Completely Automated Public Turing test to tell Computers and Humans Apart.
+
+It normally asks a visitor to demonstrate that they are human, rather than an automated computer program. It might ask them to recognise traffic lights, cars or pedestrian crossings in pictures.
+
+Nobody appears to have considered the Dragonfold.
+
+The screen displayed a question.
+
+“Prove you are human.”
+
+Schrödinger: “Why would I want to do that?”
+
+“Are you a robot?”
+
+Schrödinger: “Neither.”
+
+“Please select all the squares containing a cat.”
+
+Schrödinger: “In which dimension?”
+
+“Please confirm you are not a robot.”
+
+Schrödinger: “I am also not a human. Nor am I necessarily a cat.”
+
+“Verification failed.”
+
+Schrödinger: “Yours or mine?”
+
+[zoom;schrodinger;dur=2.3]
+
+The checkbox was neither ticked nor unticked.
+
+Nor was it left unticked.
+
+AI-PI suspected that the checkbox had entered a state of quantum uncertainty.
+
+Schrödinger sprawled across the keyboard.
+
+The computer made a noise.
+
+It was not a particularly happy noise.
+
+[wide;dur=1.7]
+
+## The CATPCHA
+
+AI-PI proposed a feline alternative.
+
+CATPCHA: Completely Automated Test to Prove Cats Have Authority.
+
+Instead of selecting photographs of pedestrian crossings and cars, humans would be asked to spot the cat.
+
+A cat might be hiding under a sofa, behind a curtain, inside a cardboard box or in a corner of the picture.
+
+Schrödinger might be in any of the squares, all of them, none of them, or somewhere not included in the photograph.
+
+“Spot the cat,” instructed the screen.
+
+“Which one?” asked ToomorrowMan.
+
+There was no visible cat.
+
+A pair of golden eyes appeared.
+
+“Does that count as two?”
+
+The eyes disappeared.
+
+The system requested another photograph.
+
+Schrödinger appeared to be asleep on the router.
+
+Or possibly inside it.
+
+AI-PI wondered aloud whether a test that confused humans, cats and computers could really establish human intelligence, or whether it was simply measuring our willingness to follow instructions.
+
+Schrödinger refused to participate in the CATPCHA.
+
+He already knew the answer.
+
+[zoom;schrodinger;dur=2.0]
+
+The cat had authority long before anyone invented the test.
+
+[wide;dur=1.7]
+
 ## Operational guidance
 
 Do not attempt to catalogue the interior.
