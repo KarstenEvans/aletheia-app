@@ -1,5 +1,8 @@
 ## ALETHEIA-SANDBOX / CLIPPIPE-0.2 | DEVELOPMENT PROTOTYPE / DEVICE TESTS PENDING | 9 December 2026
 
+- [x] Owner live test confirmed Pages v0.2 loads and lowercase local folder selection/enumeration works; reported menu pushing content down and filenames with spaces missing. Fixed both across shared interfaces, 62 regression assertions and local Chromium layout harness passed. [Correction and test record](aletheia-sandbox/aletheia-sandbox-page.md).
+- [ ] Retest patched live menu and five .txt filenames; actual file save, AI round-trip and other pending acceptance tests remain.
+
 - [x] Recover existing GitHub v0.3.1 Browser Bridge source/ZIP and Library ClipBridge; add shared Connect, Relay, T, Recovery and ClipBridge capabilities. [Capability and verification guide](aletheia-clippipe/clippipe-capabilities.md) · [Regression tests](aletheia-clippipe/clippipe-tests.cjs). Existing extension executable and advanced Operator preserved; corrected missing controller link.
 - [ ] Actual Windows folder acceptance, Pages and real two-device Relay tests, old extension deterministic test/security review, recover older local Operator ZIP. Prototype only; no live AI automation claim. Existing priorities preserved.
 
