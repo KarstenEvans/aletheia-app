@@ -1,6 +1,6 @@
 ---
 document_id: aletheia-sandbox-page
-version: '0.1'
+version: '0.2'
 status: development-prototype
 updated: 2026-12-09
 ---
@@ -53,3 +53,8 @@ Source governance retrieved 9 December: main Aletheia GUI 98e26626; Apps GUI 35b
 8. Two AI chats/device transport and optional provider-supported handoffs are later phases.
 
 RESUME: verify Pages + real device round trip, then fix observed defects before broader integration. No 100% reliability or security claim. STOP.
+
+
+## v0.2 shared ClipPipe supplement — 9 December 2026
+
+See [capability guide](../aletheia-clippipe/clippipe-capabilities.md) for implemented optional T, Recovery, Connect, Relay and ClipBridge, new limits and verified source/mock tests. Sandbox folder name is arbitrary, lowercase valid; use dedicated synthetic folder. Advanced capabilities collapsed, no auto-send. Actual filesystem, network and provider tests remain pending. Existing v0.1 plan below/above is historical where superseded.
