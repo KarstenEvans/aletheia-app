@@ -44,7 +44,12 @@ function filename(outgoing){return "result-"+checkTask(outgoing).task.slice(5)+"
 function checkpoint(outgoing,incoming){checkTask(outgoing);if(incoming)checkReply(outgoing,incoming);return JSON.stringify({schema:"clippipe-checkpoint/1",outgoing,incoming:incoming||""},null,2)}
 function restore(raw){if(typeof raw!=="string"||raw.length>200000)fail("Checkpoint too large.");let x;try{x=JSON.parse(raw)}catch{fail("Invalid checkpoint JSON.");}if(!x||x.schema!=="clippipe-checkpoint/1"||typeof x.outgoing!=="string"||typeof x.incoming!=="string")fail("Unknown checkpoint format.");checkTask(x.outgoing);if(x.incoming)checkReply(x.outgoing,x.incoming);return {outgoing:x.outgoing,incoming:x.incoming};}
 function receipt(outgoing,incoming,status){const r=checkReply(outgoing,incoming);if(!["RECEIVED_NOT_SAVED","FILE_VERIFIED","FILE_ALREADY_VERIFIED"].includes(status))fail("Invalid receipt status.");return encode({id:"ack-"+r.task.slice(5)+"-"+status.toLowerCase().replaceAll("_","-"),from:MANAGER,to:r.from,task:r.task,type:"ACK",seq:1,reply:r.id,body:status+(status==="RECEIVED_NOT_SAVED"?"":"\nFILE "+filename(outgoing))});}
-function safeTextName(n){return typeof n==="string"&&/^[a-zA-Z0-9][a-zA-Z0-9_-]{0,95}\.(?:md|txt)$/i.test(n)&&!/^(?:CON|PRN|AUX|NUL|COM[0-9]|LPT[0-9])\./i.test(n);}
+function safeTextName(n){
+ if(typeof n!=="string"||n.length>255||!/\.(?:md|txt)$/i.test(n)||n.lastIndexOf(".")===0)return false;
+ if(/[<>:"/\\|?*\x00-\x1f\x7f-\x9f]/.test(n))return false;
+ const base=n.split(".")[0].replace(/ +$/,"");
+ return !/^(?:CON|PRN|AUX|NUL|COM[0-9¹²³]|LPT[0-9¹²³]|CONIN\$|CONOUT\$)$/i.test(base);
+}
 async function save(root,outgoing,incoming,active=()=>true){
  const result=checkReply(outgoing,incoming),name=filename(outgoing);
  if(!root||root.kind!=="directory"||!safeTextName(name)||!active())fail("No active authorised folder.");
