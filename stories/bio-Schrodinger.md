@@ -115,7 +115,11 @@ Even saying that he is in between would imply that he had agreed to occupy a pos
 
 He is not simply bigger on the inside. How much bigger is undetermined.
 
-The tuxedo cat is merely the portion of Dragonfold with which the local universe is presently negotiating.
+Schrödinger the Dragonfold is a quantum-dimensional entity of indeterminate existence, occupying no particular configuration of space, time or reality.
+
+His manifestation as a tuxedo cat is merely a local inconvenience for the universe.
+
+Ordinary quantum superposition describes a combination of possible states. Schrödinger, in our fictional physics, appears to reserve the right to exist independently of the states themselves.
 
 These are the peculiar rules of Dragonfold fiction, not the rules of ordinary quantum physics.
 
@@ -233,9 +237,9 @@ The CAPTCHA entered a state of quantum uncertainty.
 
 Schrödinger sprawled across the keyboard.
 
-AI-PI wondered whether the machine would mistake the resulting randomness for human behaviour.
+In this particular fictional encounter, the machine mistook the resulting randomness for human behaviour and passed him.
 
-"If a test cannot distinguish a human from a cat," asked AI-PI, "has it really established that a human is present?"
+"If a CAPTCHA cannot distinguish a human from a cat, but can distinguish an AI from a cat, has it actually established human intelligence or merely biological unpredictability?" asked AI-PI.
 
 Schrödinger declined to clarify the difference between intelligence and an inconvenient paw.
 
