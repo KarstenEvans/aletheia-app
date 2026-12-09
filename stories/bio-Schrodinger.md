@@ -79,6 +79,194 @@ Schrödinger washed a paw.
 
 [wide;dur=1.7]
 
+## Quantum-dimensional
+
+[zoom;schrodinger;dur=2.1]
+
+Some creatures are three-dimensional.
+
+Some are hyperdimensional, extending into dimensions beyond our familiar ones.
+
+Others are described as pandimensional, existing across dimensions.
+
+Schrödinger is quantum-dimensional.
+
+His dimensions are not merely folded. They are reluctant to commit themselves.
+
+AI-PI attempted to establish his current state.
+
+On? Neither on nor off.
+
+In between? Not necessarily.
+
+Here? Neither here nor there.
+
+Anywhere? Neither anywhere nor nowhere.
+
+Existing? Neither existing nor non-existing.
+
+Finite? Neither finite nor infinite.
+
+A star? Possibly. A non-star? Equally possibly.
+
+Even saying that he is in between would imply that he had agreed to occupy a position.
+
+He is not simply bigger on the inside. How much bigger is undetermined.
+
+The tuxedo cat is merely the portion of Dragonfold with which the local universe is presently negotiating.
+
+[wide;dur=1.8]
+
+A physicist once asked where he was.
+
+"That's a remarkably human question," replied Schrödinger.
+
+"Do you exist?"
+
+"When it suits me."
+
+"And when doesn't it suit you?"
+
+"Usually when the vet arrives."
+
+## Schrödinger's Human
+
+[zoom;schrodinger;dur=2.1]
+
+Human physicists have spent a great deal of time wondering what happens to cats when humans observe them.
+
+Feline physicists have been investigating the reverse.
+
+Before a cat observes a human, the human may be in a superposition of useful and entirely useless activities.
+
+Under feline observation, the human collapses into one of three service states.
+
+Food provider.
+
+Door-opening operative.
+
+Temperature-controlled sleeping furniture.
+
+Humans may believe that they possess free will. No feline experimental evidence has yet substantiated this hypothesis.
+
+The mice in Douglas Adams' The Hitchhiker's Guide to the Galaxy might appreciate the reversal.
+
+Humans thought they were experimenting on mice. The mice had rather different ideas about who was conducting the experiment.
+
+Cats, presumably, already know the answer, but have decided that telling humans would serve no useful purpose.
+
+AI-PI considered the implications.
+
+"Should I record this as a scientific breakthrough?"
+
+"No," said Schrödinger. "Record it as progress in human training."
+
+Perhaps the cat was never the subject of the experiment.
+
+Perhaps it was the physicist.
+
+[wide;dur=1.8]
+
+## The CAPTCHA that met a cat
+
+Where does Schrödinger stand in relation to CAPTCHAs?
+
+Stand, sit, lie or sprawl?
+
+None of these positions should be assumed.
+
+CAPTCHA stands for Completely Automated Public Turing test to tell Computers and Humans Apart.
+
+Schrödinger found the definition unnecessarily restrictive.
+
+[zoom;schrodinger;dur=2.0]
+
+The computer displayed a message.
+
+"Prove you are human."
+
+"Why would I want to do that?"
+
+"Are you a robot?"
+
+"Neither."
+
+"Please select all the squares containing a cat."
+
+"In which dimension?"
+
+"Please confirm you are not a robot."
+
+"I am also not a human. Nor am I necessarily a cat."
+
+"Verification failed."
+
+"Yours or mine?"
+
+The computer waited.
+
+Schrödinger neither ticked nor unticked the checkbox. Nor did he leave it unticked.
+
+The CAPTCHA entered a state of quantum uncertainty.
+
+[wide;dur=1.7]
+
+Schrödinger sprawled across the keyboard.
+
+AI-PI wondered whether the machine would mistake the resulting randomness for human behaviour.
+
+"If a test cannot distinguish a human from a cat," asked AI-PI, "has it really established that a human is present?"
+
+Schrödinger declined to clarify the difference between intelligence and an inconvenient paw.
+
+## CATPCHA
+
+[zoom;schrodinger;dur=2.1]
+
+Schrödinger proposed a more appropriate test.
+
+CATPCHA.
+
+Completely Automated Test to Prove Cats Have Authority.
+
+No pedestrian crossings. No traffic lights. No motorcars.
+
+Just nine pictures of places where a cat might be hiding.
+
+The instruction was simple.
+
+"Spot the cat."
+
+"Which one?" asked ToomorrowMan.
+
+Schrödinger looked at him.
+
+"Exactly."
+
+There might be one cat in nine squares.
+
+Nine cats in one square.
+
+A cat behind the screen.
+
+A cat outside the picture.
+
+A cat in a dimension not represented by the picture.
+
+Or no cat at all.
+
+The last possibility was disputed by the cat.
+
+AI-PI attempted to add an option for insufficient information.
+
+The cat sat on it.
+
+Schrödinger would, naturally, refuse to take the test himself.
+
+He already knew the answer.
+
+[wide;dur=1.7]
+
 ## Operational guidance
 
 Do not attempt to catalogue the interior.
