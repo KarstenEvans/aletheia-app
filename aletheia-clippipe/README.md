@@ -1,5 +1,10 @@
 # Aletheia Clipboard Walkie-Talkie (ClipPipe)
 
+## v0.2 — one product, five capabilities (9 December 2026)
+
+[Simple ClipPipe](clippipe.htm) · [Sandbox](../aletheia-sandbox/aletheia-sandbox.htm) · [ClipBridge](aletheia-clipbridge.htm) · [Capability and test guide](clippipe-capabilities.md) · [Regression tests](clippipe-tests.cjs). Connect, Relay, T, Recovery and ClipBridge share the same core. Existing v0.3.1 extension recovered at [extension-v0.3.1](extension-v0.3.1/README.md); correct controller [v0.3.html](v0.3.html). Source committed and read back, logic/mock tests passed; Pages and actual device/AI tests pending. Original Operator preserved. No paid dependency or desktop control.
+
+
 ## Simple ClipPipe v0.1 — development prototype (9 December 2026)
 
 - [Open simple ClipPipe](clippipe.htm) (Pages candidate: https://karstenevans.github.io/aletheia-app/aletheia-clippipe/clippipe.htm; live deployment not yet verified).
