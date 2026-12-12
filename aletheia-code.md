@@ -142,3 +142,33 @@ function speechText(text) {
 Apply this only to the string passed to speech synthesis, not the original displayed data. The five filter cases were checked in Translator v0.1.12 (multiline, multiple blocks, unclosed, unmarked and notes-only). This is not a native ChatGPT/Copilot markup feature or a verified LibriVox encoding. Actual speech and matching voices remain device-dependent.
 
 **Implementation:** [Translator HTML](aletheia-translator/aletheia-translator.htm) (`speechText`, `sayField`, `matchingVoices`); reuse existing ACCESSIBILITY-LAYER-GATE for ordinary page read-aloud. Do not duplicate the browser player or change shared accessibility code without approval.
+
+## SUPPORT-ALETHEIA-MENU (optional pattern, proposal 0.1 — 2026-12-12)
+
+**Purpose:** Offer voluntary support for keeping Aletheia free without interrupting its useful work. Owner requested a small coffee-cup support panel at the bottom of the existing burger menu. This is a shared code/design pattern, not an instruction to retrofit or deploy every app.
+
+1. Place the panel after the normal navigation entries, separated by a quiet divider, inside the existing collapsed burger menu only. Opening the menu must not push the main page down: preserve the existing dropdown/overlay, touch, keyboard, focus, close and scroll behaviour. Do not add an always-visible donation banner, modal, floating button, sound or automatic prompt.
+2. Suggested copy: **Support Aletheia** — “Help keep Aletheia's tools and knowledge freely available.” Use a small coffee-cup icon (decorative with accessible text). Suggested optional amounts are £3, £5 and £10; these are examples, not required payments, subscriptions or promises of benefits.
+3. KISS: prefer one ordinary link to a centrally maintained, owner-approved Support Aletheia destination. That destination may offer one-off support through an approved provider and other approved support methods. Keep payment destinations and amount options central, rather than duplicating provider-specific links across apps. Do not invent a URL, account, payment preset or local checkout. Until a real destination is approved and verified, omit the live panel (a labelled design preview may be shown for review).
+4. If a later implementation displays amount links in the menu, each must lead to a verified provider-supported amount or clearly open the support page for the visitor to choose an amount. Never imply that a payment has been made. Use the standard SECONDARY-WINDOW-GATE where needed to preserve current app state; one click, one destination. Explicitly exclude donation/payment links from Awin conversion (documented `data-awinignore` exception).
+5. No payment fields, tracking scripts, new mandatory service, forced sign-in, automatic opening, or effect on free functionality. A missing or failed optional support link must not break navigation or the app. Keep payment handling with the approved external provider; do not describe contributions as charitable or tax deductible without verified legal status.
+6. Reuse existing menu styles, no new icon library. A compact responsive panel may show a single link (“Support Aletheia”) or, where genuinely useful and verified, the three suggested amounts. All interactive targets must be keyboard accessible, with visible focus and comfortable touch sizes; check narrow screens and 200% zoom. No animation or promotional emphasis.
+7. Before adoption, verify the chosen provider/recipient and live destination; test menu closed/open, no page displacement, keyboard/Escape, mobile scrolling, amount/currency accuracy if applicable, link isolation and the absence of any automatic transaction. Record source, deployment and browser verification separately.
+
+### Minimal HTML pattern (illustrative build template; not a working payment link)
+
+Insert within the existing dropdown, after ordinary menu items. Resolve the placeholder at build time only with an approved HTTPS destination; omit this section otherwise.
+
+```html
+<section class="menu-support" aria-label="Support Aletheia">
+  <hr>
+  <a href="{{verified_support_url}}" data-awinignore>
+    <span aria-hidden="true">☕</span> Support Aletheia
+  </a>
+  <p>Help keep Aletheia's tools and knowledge freely available.</p>
+</section>
+```
+
+Optional £3 / £5 / £10 choices belong on the central support page by default. Reuse the app's existing small-text and menu styling rather than introducing another global CSS or JavaScript dependency.
+
+**Status:** Proposed reusable design; payment destination, provider, exact amounts and rollout remain subject to owner approval. No app implementation or payment integration authorised by this entry.
