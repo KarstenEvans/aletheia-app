@@ -1,3 +1,14 @@
+## Aletheia Small Business Marketing Playbook | 12 December 2026
+
+Owner authorised initial original playbook and publication on Aletheia. Extend existing Business Development / Business Brain; free-first, UK/Thai language support (jurisdiction separately selected), no mandatory ad spend, no copied commercial training material.
+
+- [x] Retrieve and review core Accelerated eCom training documents, tracker example tabs and two written case studies; record marketing claims as vendor claims, not independent proof.
+- [ ] Publish initial version 0.1 original practical marketing playbook in Business Development; offer human-readable bilingual learning resource and exercises.
+- [ ] Obtain/review inaccessible listicle and product-page blueprints, linked videos where useful; independently validate claims and expand practical examples.
+- [ ] Extend Business Brain with optional sole-trader profile and English/Thai language choices, without publishing private profiles.
+- [ ] Reconcile existing Sole Trader Accountant 0.3 specification/prototype against current HMRC MTD rules and Sage Free import/filing capabilities; test actual digital bridge before claiming integration. Keep UK tax rules separate from Thai jurisdiction.
+- [ ] Review initial published guide and consider PDF/article index link; user testing with a sole trader; no unapproved app/runtime changes.
+
 ## ALETHEIA-SANDBOX / CLIPPIPE-0.2 | DEVELOPMENT PROTOTYPE / DEVICE TESTS PENDING | 9 December 2026
 
 - [x] Owner live test confirmed Pages v0.2 loads and lowercase local folder selection/enumeration works; reported menu pushing content down and filenames with spaces missing. Fixed both across shared interfaces, 62 regression assertions and local Chromium layout harness passed. [Correction and test record](aletheia-sandbox/aletheia-sandbox-page.md).
