@@ -1,13 +1,13 @@
 ## Aletheia Small Business Marketing Playbook | 12 December 2026
 
-Owner authorised initial original playbook and publication on Aletheia. Extend existing Business Development / Business Brain; free-first, UK/Thai language support (jurisdiction separately selected), no mandatory ad spend, no copied commercial training material.
+Owner authorised initial original playbook and publication on Aletheia. Extend existing Business Development / Business Brain; free-first, canonical English with optional user-selected output language (jurisdiction separately selected), no mandatory ad spend, no copied commercial training material.
 
 - [x] Retrieve and review core Accelerated eCom training documents, tracker example tabs and two written case studies; record marketing claims as vendor claims, not independent proof.
-- [ ] Publish initial version 0.1 original practical marketing playbook in Business Development; offer human-readable bilingual learning resource and exercises.
+- [x] Publish initial version 0.1 original practical [marketing playbook](aletheia-business-development/aletheia-small-business-marketing-playbook.md) in Business Development, with exercises and optional output language. Source commit fd25bc657103b1fff942f162fbdcdcf8d9601685; exact content readback verified.
 - [ ] Obtain/review inaccessible listicle and product-page blueprints, linked videos where useful; independently validate claims and expand practical examples.
-- [ ] Extend Business Brain with optional sole-trader profile and English/Thai language choices, without publishing private profiles.
-- [ ] Reconcile existing Sole Trader Accountant 0.3 specification/prototype against current HMRC MTD rules and Sage Free import/filing capabilities; test actual digital bridge before claiming integration. Keep UK tax rules separate from Thai jurisdiction.
-- [ ] Review initial published guide and consider PDF/article index link; user testing with a sole trader; no unapproved app/runtime changes.
+- [ ] Extend Business Brain with optional sole-trader profile and language-on-request (English canonical; no bilingual duplication), without publishing private profiles.
+- [ ] Reconcile existing Sole Trader Accountant 0.3 specification/prototype against current HMRC MTD rules and Sage Free import/filing capabilities; test actual digital bridge before claiming integration. Keep tax jurisdiction independent of language; use official terminology.
+- [ ] Review initial published guide, prepare PDF/article index link if appropriate; user testing with a sole trader; no unapproved app/runtime changes.
 
 ## ALETHEIA-SANDBOX / CLIPPIPE-0.2 | DEVELOPMENT PROTOTYPE / DEVICE TESTS PENDING | 9 December 2026
 
