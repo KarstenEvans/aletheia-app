@@ -1,0 +1,60 @@
+{
+  "targets": [
+    {
+      "url": "https://swindon.org.uk/",
+      "kind": "html"
+    },
+    {
+      "url": "https://swindon.org.uk/a2z/",
+      "kind": "html"
+    },
+    {
+      "url": "https://swindon.org.uk/whats-on/",
+      "kind": "html"
+    },
+    {
+      "url": "https://swindon.org.uk/food/",
+      "kind": "html"
+    },
+    {
+      "url": "https://swindon.org.uk/jobs/",
+      "kind": "html"
+    },
+    {
+      "url": "https://swindon.org.uk/health/",
+      "kind": "html"
+    },
+    {
+      "url": "https://swindon.org.uk/news/",
+      "kind": "html"
+    },
+    {
+      "url": "https://swindon.org.uk/meet/",
+      "kind": "html"
+    },
+    {
+      "url": "https://swindon.org.uk/ai4u/",
+      "kind": "html"
+    },
+    {
+      "url": "https://swindon.org.uk/resources/",
+      "kind": "html"
+    },
+    {
+      "url": "https://www.swindon.org.uk/",
+      "kind": "html"
+    },
+    {
+      "url": "https://swindon.org.uk/robots.txt",
+      "kind": "robots"
+    },
+    {
+      "url": "https://swindon.org.uk/sitemap.xml",
+      "kind": "sitemap"
+    },
+    {
+      "url": "https://swindon.org.uk/llms.txt",
+      "kind": "text"
+    }
+  ]
+}

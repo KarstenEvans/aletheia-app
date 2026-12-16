@@ -1537,3 +1537,8 @@ The owner explicitly retained the ChatGPT-hosted copy as a test site. It remains
 
 - [x] Owner requested new [Aletheia Check](aletheia-check/aletheia-check.md); dependency-free, offline, read-only JavaScript validator with explicit Apps and Swindon mirror profiles. Seven Node 22 fixture tests and syntax checks passed locally. Existing Storyteller preflight and app runtime preserved.
 - [ ] Run profiles on full checked-out repositories; review findings, add targeted page profiles and regression fixtures. Windows, browser, production site and GitHub Pages tests remain separate. Optional CI/HTML interface and shared Improve integration require scoped review; no automatic edits or deployments.
+
+## ALETHEIA-CHECK-0.2 | LIVE SWINDON | 16 December 2026
+
+- [x] Owner corrected source of truth to production Swindon.org.uk; add bounded read-only HTTP checker and explicit production targets. Nine Node 22 fixture tests passed; original offline mode retained.
+- [ ] Run live checker from owner PC or permitted network and inspect actual report. Direct assistant runtime DNS unavailable; web-reader navigation accessible, discovery documents unavailable. Extend coverage only after review. No production writes or blocking bypass.

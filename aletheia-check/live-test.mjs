@@ -1,0 +1,17 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {checkLive} from './live.mjs';
+const home='https://swindon.org.uk/';
+const one={targets:[{url:home,kind:'html'}]};
+const html='<html><title>Swindon</title><meta name="description" content="Info"><link rel="canonical" href="https://swindon.org.uk/"><h1>Home</h1><a href="/jobs/">Jobs</a></html>';
+const mock=(status,body=null,headers={})=>new Response(body,{status,headers});
+const ok=()=>mock(200,html,{'content-type':'text/html'});
+test('metadata and unrequested links',async()=>{const r=await checkLive(one,async()=>ok());assert.equal(r.counts.FAIL,0);assert.equal(r.pages[0].metadata.title,'Swindon');assert.ok(r.discoveredNotRequested.includes(home+'jobs/'));});
+test('404',async()=>assert.equal((await checkLive(one,async()=>mock(404))).counts.FAIL,1));
+test('403 stops',async()=>{let n=0;const r=await checkLive({targets:[...one.targets,{url:home+'jobs/',kind:'html'}]},async()=>{n++;return mock(403)});assert.equal(n,1);assert.equal(r.checks[1].status,'NOT_TESTED');});
+test('DNS',async()=>{const r=await checkLive(one,async()=>{throw Error('DNS unavailable')});assert.equal(r.checks[0].status,'NOT_TESTED');});
+test('redirect',async()=>{let n=0;const r=await checkLive(one,async()=>++n===1?mock(301,null,{location:'https://www.swindon.org.uk/'}):ok());assert.equal(r.pages[0].chain.length,2);});
+test('external redirect',async()=>{let n=0;const r=await checkLive(one,async()=>{n++;return mock(302,null,{location:'https://example.org/'});});assert.equal(n,1);assert.equal(r.checks[0].status,'NOT_TESTED');});
+test('sitemap HTML fallback',async()=>assert.equal((await checkLive({targets:[{url:home+'sitemap.xml',kind:'sitemap'}]},async()=>ok())).counts.FAIL,1));
+test('reject external scope',async()=>assert.rejects(()=>checkLive({targets:[{url:'https://example.org/',kind:'html'}]})));
+test('noindex',async()=>{const r=await checkLive(one,async()=>mock(200,html,{'content-type':'text/html','x-robots-tag':'noindex'}));assert.equal(r.counts.FAIL,1);});

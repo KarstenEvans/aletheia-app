@@ -223,3 +223,5 @@ Source installed at the owner's requested location; real-device/model/voice chec
 ## Aletheia Check
 
 [Portable specification and run instructions](aletheia-check/aletheia-check.md) — v0.1 offline developer validator for required files, JSON syntax, selected static local HTML links and literal regression assertions. No AI or npm dependencies; Node.js 18+. PASS / FAIL / NOT_TESTED receipts, no automatic edits. Companion to Aletheia Improve; Storyteller preflight remains unchanged. [Source](aletheia-check/check.mjs) · [Tests](aletheia-check/test.mjs).
+
+**Aletheia Check 0.2 — live Swindon:** [instructions](aletheia-check/aletheia-check.md#live-swindonorguk--02) · [live checker](aletheia-check/live.mjs) · [production profile](aletheia-check/swindon-live.json). Production site is current; mirror is historical. Actual network run pending; nine local Node fixture tests passed.
