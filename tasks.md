@@ -1532,3 +1532,8 @@ The owner explicitly retained the ChatGPT-hosted copy as a test site. It remains
 - [x] Thalia HumourVibe: committed to `KarstenEvans/thalia-protocol` (`9e0b849389743359aad6ae53ef77f07ba18db335`); source, JSON and sixth browser fallback card read back successfully. Hits and Writers commit `0504f48750f3328b19ffa94b5354004b9db1ecf3`; source and JSON read back. Live Pages/browser/device checks remain outstanding.
 - [ ] The Earworm Pandemic PDF: binary transfer to `KarstenEvans/aletheia/articles/the-earworm-pandemic.pdf` pending; update article index and sitemap only once file is present. Verify public links and report back.
 - [ ] Independent listening, lyric and credits review; check radio edit and affiliate eligibility. No social posting authorised.
+
+## ALETHEIA-CHECK-0.1 | SOURCE PUBLICATION / LOCAL FIXTURE TESTS | 16 December 2026
+
+- [x] Owner requested new [Aletheia Check](aletheia-check/aletheia-check.md); dependency-free, offline, read-only JavaScript validator with explicit Apps and Swindon mirror profiles. Seven Node 22 fixture tests and syntax checks passed locally. Existing Storyteller preflight and app runtime preserved.
+- [ ] Run profiles on full checked-out repositories; review findings, add targeted page profiles and regression fixtures. Windows, browser, production site and GitHub Pages tests remain separate. Optional CI/HTML interface and shared Improve integration require scoped review; no automatic edits or deployments.

@@ -1,0 +1,7 @@
+{
+  "basePath": "/aletheia-app/",
+  "required": ["AGENTS.md", "README.md", "ALETHEIA-SAFE-BOOTSTRAP.md", "aletheia-GUI.md", "aletheia-dev.md", "aletheia-code.md", "ideas.md", "tasks.md", "index.html", "aletheia-improve/preflight.mjs", "aletheia-check/aletheia-check.md", "aletheia-check/check.mjs", "aletheia-check/test.mjs"],
+  "json": ["stories/stories.json", "shared/link-sprites.json", "aletheia-check/aletheia-app.json", "aletheia-check/swindon-mirror.json"],
+  "html": ["index.html"],
+  "contains": [{"file":"README.md","text":"aletheia-check/aletheia-check.md"},{"file":"index.html","text":"aletheia-improve/aletheia-improve.htm"}]
+}

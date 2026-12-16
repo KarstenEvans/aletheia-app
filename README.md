@@ -219,3 +219,7 @@ Source installed at the owner's requested location; real-device/model/voice chec
 - [AI for Seniors](aletheia-learn/aletheia-ai-for-seniors.md) — eight original, teacher-first everyday AI lessons; portable Markdown pilot, free-first, no assumed ability based on age.
 - [Course Vibe](aletheia-writing-vibe/aletheia-course-vibe.md) — general-purpose instructional design skill; includes the Open Possibility Principle independently of Go Walkabout.
 - Pilot and cross-provider testing pending; no dedicated HTML route claimed.
+
+## Aletheia Check
+
+[Portable specification and run instructions](aletheia-check/aletheia-check.md) — v0.1 offline developer validator for required files, JSON syntax, selected static local HTML links and literal regression assertions. No AI or npm dependencies; Node.js 18+. PASS / FAIL / NOT_TESTED receipts, no automatic edits. Companion to Aletheia Improve; Storyteller preflight remains unchanged. [Source](aletheia-check/check.mjs) · [Tests](aletheia-check/test.mjs).
