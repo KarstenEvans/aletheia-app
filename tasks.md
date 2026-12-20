@@ -1,3 +1,12 @@
+## Writer Vibe publication and discoverability audit | 20 December 2026
+
+- [x] Compared Library source profiles with the current `Writers/` registry and repository tree; Shakespeare matches the saved source; Terry Pratchett, Sith Daddy and Schrödinger already exist. No duplicate or version-suffixed profiles created.
+- [x] Publish the owner-authorised recovered [David Walliams](Writers/aletheia-david-walliams.md) version 0.1 three-file research package, retaining October evidence dates; [resources](Writers/aletheia-david-walliams-rsc.md), [45-title catalogue](Writers/david-walliams.csv).
+- [x] Publish [Gary Mason](Writers/aletheia-gary-mason.md) version 0.1 reconstructed from four accessible public bylined articles; the private-source draft remains private. [Resources](Writers/aletheia-gary-mason-rsc.md), [article catalogue](Writers/gary-mason.csv).
+- [x] Index all six profiles in [Writers catalogue](Writers/writers.json), [README](Writers/README.md) and [landing page](Writers/index.html); preserve the original four profiles and existing app runtime.
+- [ ] Review whether Robin Williams and Dave Allen need distinct Writer Vibes: the checked saved work is Mini-AI-Me/Voice Vibe and Humour Method, not a recovered standalone Writer Vibe. Do not duplicate or relabel either without subject-specific public writing evidence.
+- [ ] Later: check live Pages links, revisit uncertain edition records and strengthen public-source writing evidence. Do not treat publication of a research draft as independent validation.
+
 ## Aletheia Small Business Marketing Playbook | 12 December 2026
 
 Owner authorised initial original playbook and publication on Aletheia. Extend existing Business Development / Business Brain; free-first, canonical English with optional user-selected output language (jurisdiction separately selected), no mandatory ad spend, no copied commercial training material.

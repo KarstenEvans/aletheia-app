@@ -43,6 +43,28 @@
       "profile_status": "original fictional character design profile; owner-approved",
       "catalogue_scope": "Two original project works; no real-author bibliography or commercial editions",
       "checked": "2026-12-09"
+    },
+    {
+      "name": "David Walliams",
+      "slug": "david-walliams",
+      "profile": "aletheia-david-walliams.md",
+      "resources": "aletheia-david-walliams-rsc.md",
+      "catalogue": "david-walliams.csv",
+      "profile_status": "published research draft v0.1; five fiction samples and two adult-register comparisons; historical evidence",
+      "catalogue_scope": "45 selected children's titles; 42 edition records and 3 metadata pending; 5 October 2026 checks, not live stock",
+      "checked": "2026-10-05",
+      "published": "2026-12-20"
+    },
+    {
+      "name": "Gary Mason",
+      "slug": "gary-mason",
+      "profile": "aletheia-gary-mason.md",
+      "resources": "aletheia-gary-mason-rsc.md",
+      "catalogue": "gary-mason.csv",
+      "profile_status": "published public-source-only research draft v0.1; attributed blog prose; composition method qualified",
+      "catalogue_scope": "4 public bylined articles, no books or ISBNs verified",
+      "checked": "2026-12-20",
+      "published": "2026-12-20"
     }
   ]
 }
