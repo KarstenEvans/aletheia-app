@@ -1,0 +1,172 @@
+{
+  "schema": "aletheia-affiliate-register",
+  "version": "0.1",
+  "scope": "Aletheia web estate; per-property eligibility must be checked",
+  "updated_at": "2026-12-21",
+  "policy": {
+    "all_apps_free": true,
+    "no_client_services": true,
+    "no_course_sales": true,
+    "ranking_independent": true,
+    "default_spend_gbp": 0,
+    "attribution": "unknown until separately verified",
+    "maintenance": "propose changes; never auto-publish or auto-apply"
+  },
+  "programmes": [
+    {
+      "id": "bookshop-uk-direct",
+      "network": "Bookshop.org UK",
+      "market": "GB",
+      "property": "Aletheia Bookshop",
+      "status": "existing-owner-approved-route",
+      "public_tracking_id": "18254",
+      "ordinary_url": "https://uk.bookshop.org/shop/aletheia",
+      "tracked_url": "https://uk.bookshop.org/shop/aletheia?aid=18254",
+      "commission_type": "qualifying sales; actual attribution unverified",
+      "source_url": "https://github.com/KarstenEvans/aletheia-app/blob/main/aletheia-bookshop-page.md",
+      "source_checked_at": "2026-12-21",
+      "public_checked_at": "2026-12-07",
+      "attribution_checked_at": null,
+      "converter_exclusion": "protect direct Bookshop links when another active converter could rewrite them",
+      "review_note": "Preserve existing direct-only Bookshop page; widget attribution and property eligibility pending."
+    },
+    {
+      "id": "awin-mastertag",
+      "network": "Awin",
+      "market": "property-specific",
+      "property": "Aletheia / Swindon.org.uk",
+      "status": "configured-review",
+      "public_tracking_id": "3182162",
+      "ordinary_url": "https://www.awin.com/",
+      "mastertag_url": "https://www.dwin2.com/pub.3182162.min.js",
+      "commission_type": "programme-specific; not established",
+      "source_url": "https://github.com/KarstenEvans/aletheia-app/blob/main/aletheia-dev.md#19-affiliate-tracking-and-awin-mastertag",
+      "source_checked_at": "2026-12-21",
+      "public_checked_at": null,
+      "attribution_checked_at": null,
+      "review_note": "Current GUI/dev specify this ID; Bookshop page notes conflicting publisher IDs. Do not alter, activate, or propagate converters until account/property conflict resolved. Merchant approvals separate."
+    }
+  ],
+  "collections": [
+    {
+      "id": "terry-pratchett-reading-and-listening-guide-41-discworld-titles",
+      "program_id": "bookshop-uk-direct",
+      "slug": "terry-pratchett-reading-and-listening-guide-41-discworld-titles",
+      "tracked_url": "https://uk.bookshop.org/lists/terry-pratchett-reading-and-listening-guide-41-discworld-titles?aid=18254",
+      "widget_script": "https://uk.bookshop.org/widgets.js",
+      "source_url": "https://github.com/KarstenEvans/aletheia-app/blob/main/aletheia-bookshop-page.md",
+      "source_checked_at": "2026-12-21",
+      "widget_live_verified": false
+    },
+    {
+      "id": "stephen-fry-reads",
+      "program_id": "bookshop-uk-direct",
+      "slug": "stephen-fry-reads",
+      "tracked_url": "https://uk.bookshop.org/lists/stephen-fry-reads?aid=18254",
+      "widget_script": "https://uk.bookshop.org/widgets.js",
+      "source_url": "https://github.com/KarstenEvans/aletheia-app/blob/main/aletheia-bookshop-page.md",
+      "source_checked_at": "2026-12-21",
+      "widget_live_verified": false
+    },
+    {
+      "id": "weird-history",
+      "program_id": "bookshop-uk-direct",
+      "slug": "weird-history",
+      "tracked_url": "https://uk.bookshop.org/lists/weird-history?aid=18254",
+      "widget_script": "https://uk.bookshop.org/widgets.js",
+      "source_url": "https://github.com/KarstenEvans/aletheia-app/blob/main/aletheia-bookshop-page.md",
+      "source_checked_at": "2026-12-21",
+      "widget_live_verified": false
+    },
+    {
+      "id": "halloween-xmas-gifts",
+      "program_id": "bookshop-uk-direct",
+      "slug": "halloween-xmas-gifts",
+      "tracked_url": "https://uk.bookshop.org/lists/halloween-xmas-gifts?aid=18254",
+      "widget_script": "https://uk.bookshop.org/widgets.js",
+      "source_url": "https://github.com/KarstenEvans/aletheia-app/blob/main/aletheia-bookshop-page.md",
+      "source_checked_at": "2026-12-21",
+      "widget_live_verified": false
+    },
+    {
+      "id": "best-sellers-swindonorguk",
+      "program_id": "bookshop-uk-direct",
+      "slug": "best-sellers-swindonorguk",
+      "tracked_url": "https://uk.bookshop.org/lists/best-sellers-swindonorguk?aid=18254",
+      "widget_script": "https://uk.bookshop.org/widgets.js",
+      "source_url": "https://github.com/KarstenEvans/aletheia-app/blob/main/aletheia-bookshop-page.md",
+      "source_checked_at": "2026-12-21",
+      "widget_live_verified": false
+    },
+    {
+      "id": "aletheia-007-agent",
+      "program_id": "bookshop-uk-direct",
+      "slug": "aletheia-007-agent",
+      "tracked_url": "https://uk.bookshop.org/lists/aletheia-007-agent?aid=18254",
+      "widget_script": "https://uk.bookshop.org/widgets.js",
+      "source_url": "https://github.com/KarstenEvans/aletheia-app/blob/main/aletheia-bookshop-page.md",
+      "source_checked_at": "2026-12-21",
+      "widget_live_verified": false
+    },
+    {
+      "id": "personal-data-security-aletheia-007-agent",
+      "program_id": "bookshop-uk-direct",
+      "slug": "personal-data-security-aletheia-007-agent",
+      "tracked_url": "https://uk.bookshop.org/lists/personal-data-security-aletheia-007-agent?aid=18254",
+      "widget_script": "https://uk.bookshop.org/widgets.js",
+      "source_url": "https://github.com/KarstenEvans/aletheia-app/blob/main/aletheia-bookshop-page.md",
+      "source_checked_at": "2026-12-21",
+      "widget_live_verified": false
+    },
+    {
+      "id": "personal-data-security-aletheia-007-agent-swindonorguk",
+      "program_id": "bookshop-uk-direct",
+      "slug": "personal-data-security-aletheia-007-agent-swindonorguk",
+      "tracked_url": "https://uk.bookshop.org/lists/personal-data-security-aletheia-007-agent-swindonorguk?aid=18254",
+      "widget_script": "https://uk.bookshop.org/widgets.js",
+      "source_url": "https://github.com/KarstenEvans/aletheia-app/blob/main/aletheia-bookshop-page.md",
+      "source_checked_at": "2026-12-21",
+      "widget_live_verified": false
+    },
+    {
+      "id": "the-colour-of-rice-riceberry-beret-purple-grain-p",
+      "program_id": "bookshop-uk-direct",
+      "slug": "the-colour-of-rice-riceberry-beret-purple-grain-p",
+      "tracked_url": "https://uk.bookshop.org/lists/the-colour-of-rice-riceberry-beret-purple-grain-p?aid=18254",
+      "widget_script": "https://uk.bookshop.org/widgets.js",
+      "source_url": "https://github.com/KarstenEvans/aletheia-app/blob/main/aletheia-bookshop-page.md",
+      "source_checked_at": "2026-12-21",
+      "widget_live_verified": false
+    },
+    {
+      "id": "perl",
+      "program_id": "bookshop-uk-direct",
+      "slug": "perl",
+      "tracked_url": "https://uk.bookshop.org/lists/perl?aid=18254",
+      "widget_script": "https://uk.bookshop.org/widgets.js",
+      "source_url": "https://github.com/KarstenEvans/aletheia-app/blob/main/aletheia-bookshop-page.md",
+      "source_checked_at": "2026-12-21",
+      "widget_live_verified": false
+    },
+    {
+      "id": "fortran-programming",
+      "program_id": "bookshop-uk-direct",
+      "slug": "fortran-programming",
+      "tracked_url": "https://uk.bookshop.org/lists/fortran-programming?aid=18254",
+      "widget_script": "https://uk.bookshop.org/widgets.js",
+      "source_url": "https://github.com/KarstenEvans/aletheia-app/blob/main/aletheia-bookshop-page.md",
+      "source_checked_at": "2026-12-21",
+      "widget_live_verified": false
+    }
+  ],
+  "resources": [
+    {
+      "id": "worldcat",
+      "kind": "library-discovery",
+      "url": "https://search.worldcat.org/",
+      "affiliate": false,
+      "note": "Find library holdings via catalogue; use verified edition-specific URL when available. Holdings and local availability can change."
+    }
+  ],
+  "offers": []
+}
