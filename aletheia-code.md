@@ -64,9 +64,9 @@ If a fragment grows into a multi-stage workflow, move it into a dedicated app an
 
 1. If supplied as an add-on to an existing A2Z, Swindon, Discover or other task, complete that task first; append only the material trust findings, not a second independent search experience.
 2. Resolve the exact business/product/app/website/claim identity, real operating jurisdiction and any explicitly supplied user region. Never infer precise physical location or default every visitor to the UK.
-3. Apply the **single canonical** workflow at [`aletheia-trust-check/aletheia-trust-check.md`](aletheia-trust-check/aletheia-trust-check.md), including relevant regulator, reviews, accessible social/Reddit/Discord, fake-AI/fake-news and technical-source checks. The `mode` chooses QUICK/DEEP/SCAM/TECH/NEWS/HEALTH scope.
+3. Apply the **single canonical** workflow at [`aletheia-trust-check/aletheia-trust-check.md`](aletheia-trust-check/aletheia-trust-check.md), including relevant regulator, reviews, accessible social/Reddit/Discord, fake-AI/fake-news and technical-source checks. The `mode` chooses FACTS/QUICK/DEEP/SCAM/TECH/NEWS/HEALTH scope. FACTS uses claim-by-claim verdict, strongest sources and limitations; preserve a separate qualitative trust indication for business/offer checks.
 4. Use live sources only if tools actually provide access; record opened URLs/date and report `NOT CHECKED` without speculation when sources are unavailable. A `name + scam` match is a clue, never an automatic fraud conclusion.
-5. Return the original useful answer first, then trust indication `reassuring / mixed / caution / insufficient evidence`, confidence, strongest evidence, conflict/gaps and risk-proportionate next steps. For credible scam risk include verified relevant **country-specific** official reporting routes. Never fabricate numerical scores or file a report without approval.
+5. Return the original useful answer first, then trust indication `reassuring / mixed / caution / insufficient evidence`, confidence, strongest evidence, conflict/gaps and risk-proportionate next steps. Report actual search coverage separately: `Live search completed`, `Live search attempted` or `Not live verified`. In standalone reports put the verdict first, evidence in the middle, and finish with a short standalone bold **Bottom line** and one practical next action; nothing follows. When evidence is insufficient, use a short coverage paragraph rather than empty unchecked sections. For credible scam risk include verified relevant **country-specific** official reporting routes. Never fabricate numerical scores or file a report without approval.
 6. A static website invoking this routine may reuse **CTRL-V-AI-HANDOFF** below/above with a self-contained abbreviated contract and a canonical source link. The `.htm` page is merely a user-facing launcher, not a live verifier.
 
 **Canonical app:** `aletheia-trust-check/aletheia-trust-check.md`. **Resources:** `aletheia-trust-check/aletheia-trust-check-rsc.htm`. Reuse it across apps rather than copying and drifting the rules.
@@ -84,6 +84,18 @@ If a fragment grows into a multi-stage workflow, move it into a dedicated app an
 10. Test Chrome/Edge desktop, Android Chrome, and Safari/WebKit paste/popup behaviour independently.
 11. For AI-first conversational `.md` systems: after the pasted full source, instruct the receiving AI to display **compact HELP followed by the first question in the same response**. For generators such as QI, use explicit RUN-FIRST exception. Never require two Start clicks/messages.
 12. Check preloading status before enabling the one-click launch. Keep raw source links and provider URLs ordinary text links, not replacements for the full clipboard payload. No cross-origin auto-paste claim.
+
+
+## DIRECT-REQUEST-HANDOFF
+
+**Purpose:** Reuse the Trust Check 0.5.3 handoff improvement where a receiving AI fails to recognise a document-embedded research request. This is a HANDOFF, not a live connector.
+
+1. Begin the prepared prompt with the actual concise natural-language request suited to the selected mode (for example, “Please search the web and verify the supplied claims against primary sources.”). Do not require a second RUN/START.
+2. Follow with JSON-quoted target, mode, jurisdiction, context and source URL fields as applicable. Refer to long or multiline user text as the supplied target rather than duplicating it inside the request. Append the complete, unchanged canonical Markdown; no unresolved placeholders or competing task block.
+3. Reuse CTRL-V-AI-HANDOFF: validated/preloaded source, synchronous copy before one fixed, allowlisted provider destination, ordinary mobile fallback, manual copy/open/save. Preview and save do not open AI. Invalidate the prepared preview when inputs change. Never auto-paste, submit or promise the receiving AI will use live search.
+4. Use the receiving tool's actual evidence receipt and distinguish search attempted, completed or not live verified. User-reported Gemini success and Trust Check 0.5.3 simulated tests justify reuse as an experiment; independently retest each provider/device. Keep the canonical app workflow rather than creating a second method.
+
+**Source:** [Trust Check page specification](aletheia-trust-check/aletheia-trust-check-page.md) and [method](aletheia-trust-check/aletheia-trust-check.md).
 
 ## OPTIONAL-GRAPHICS-GATE
 1. Check that the graphics library loaded.
@@ -172,3 +184,41 @@ Insert within the existing dropdown, after ordinary menu items. Resolve the plac
 Optional £3 / £5 / £10 choices belong on the central support page by default. Reuse the app's existing small-text and menu styling rather than introducing another global CSS or JavaScript dependency.
 
 **Status:** Proposed reusable design; payment destination, provider, exact amounts and rollout remain subject to owner approval. No app implementation or payment integration authorised by this entry.
+
+## AFFILIATE-REGISTER-UPDATE (0.1)
+
+**Purpose:** Maintain reusable, low-maintenance affiliate routes for free Aletheia resources without making affiliate relationships a condition of access, factual advice, rankings or trust scores. Apps and courses remain free, with no client-service or course-sales model. Relevant affiliate referrals may support the project. Do not promise income.
+
+**Canonical estate-specific register:** [shared/affiliate-register.json](shared/affiliate-register.json). This is a single editable data asset, not a new app, account, or runtime dependency. The network-neutral [Resource Builder skill](https://github.com/KarstenEvans/11-aletheia-enabled-workflow-skills/blob/main/skills/aletheia-resource-builder/SKILL.md) owns resource construction; its generic defaults remain unchanged.
+
+1. Read the current site/property settings, existing resource page and register. Use stable IDs for programmes, merchant offers, book collections and free/non-commercial discovery resources. Keep market/property, programme status, canonical ordinary URL, approved tracked URL or converter rule, source URL/date, public link checked date, attribution checked date and notes separate. Resource identity is not seller offer or tracking route.
+2. Discover only relevant offers and qualifying affiliate programmes; distinguish existing/approved routes, candidates, pending and unknown. Check official commission terms (one-off versus recurring; eligibility, duration, exclusions), source dates and actual account attribution separately. Never invent account approval, commission rate or earnings, expose tokens/private account data, or make applications without permission.
+3. Audit stale or missing checks and propose only changed/new rows. Preserve absent records and existing independently tracked links; use ordinary direct links where attribution is unresolved. Mark unverified links and expired offers for review. A programme's existence or a MasterTag is not proof of acceptance or conversion.
+4. Keep current owner-confirmed Bookshop UK direct route and existing widgets separate from Awin. The published GUI/Dev specify the current Awin MasterTag but Bookshop page notes conflicting publisher IDs: hold converter changes until property/account confirmation. Follow current GUI/Dev exactly-once placement and scoped exclusions; do not apply blanket ignore attributes to unrelated links. No silent converter conflicts, redirect chains or affiliate ranking.
+5. Render approved routes at **build time** with Resource Builder; the public page must keep useful ordinary HTML if the registry, widget or network is unavailable. Add visible disclosure before commercial engagement. Do not mass-edit existing resource pages or replace direct library/publisher/source links. A central register change does not update generated static HTML until the selected pages are rebuilt, reviewed and deployed.
+6. Default maintenance: a bounded periodic review (monthly proposed, or existing task review). Check changed programme terms, links and authorised aggregate referral results; produce a short exception list and propose corrections. No unattended publication, account action, spend or mandatory subscription. Only authorised sites/files are regenerated; existing file updates require owner approval.
+
+**Optional offline build-time helper:** [affiliate-register.mjs](shared/resource-builder/affiliate-register.mjs) (Node 18+, no dependencies/network, no automatic file writes). From repository root:
+
+```sh
+node shared/resource-builder/affiliate-register.mjs self-test
+node shared/resource-builder/affiliate-register.mjs audit shared/affiliate-register.json 2026-12-21
+node shared/resource-builder/affiliate-register.mjs plan shared/affiliate-register.json proposed-upserts.json
+```
+
+A proposal is JSON with an explicit `as_of` date and `upserts` object containing arrays for `programmes`, `collections`, `resources` or `offers`. Existing records are merged by stable ID; absent records are retained; unknown groups and duplicate IDs are rejected. The command prints a draft change receipt and candidate register, never updates the original. Review all changes and obtain approval before replacing the canonical file. Audit is local metadata/freshness review only, not a network checker.
+
+## BOOK-RESOURCE-LINKS (0.1)
+
+1. Research a specific edition/format with a valid ISBN-13, original description, primary publisher/catalogue evidence, checked date, and independent edition verification. Keep retailer availability, library holdings and affiliate attribution distinct. Do not export invented ISBNs or present a search link as a confirmed edition holding.
+2. Maintain the canonical subject book list, then prepare the import/export from those same records. Reuse existing lists across relevant apps rather than cloning them. Store independent library discovery (WorldCat or local public/academic library, preferably verified title/edition locator) and publisher/free resource separately from a purchase route. Public resources may show **Buy at Bookshop.org** if the exact approved destination is known, **Find in a library**, and **Publisher / source** as independent choices; ordinary free links must not be swallowed by advertising.
+3. For UK Bookshop curated lists, preserve the confirmed storefront and direct affiliate links, original description, region and correct collection slug. Only use the existing owner-confirmed widget pattern (`https://uk.bookshop.org/widgets.js`, `data-type=list`, `data-list-slug` from the verified collection). Keep the ordinary collection anchor as a no-JavaScript fallback. The affiliate register records currently documented collections, not stock, rendering, sales or attribution. New widgets/lists require actual owner-owned destination confirmation.
+4. The optional helper accepts an array or `{"books":[...]}` of JSON book records with `isbn13`, `description`, `edition_verified: true`, `source_url`, and `checked_at`. It validates ISBN-13 checksums, source/date fields, deduplicates matching editions, rejects conflicts/formula-like descriptions, and properly escapes commas/quotes. Retain full research provenance in the canonical list, not the importer.
+5. Export the owner's two-column review CSV (`ISBN-13,description`) and, when the Bookshop interface requests only ISBNs, a headerless one-ISBN-per-line import file. Confirm current account importer format before upload; no account upload or widget creation is performed by the helper.
+
+```sh
+node shared/resource-builder/affiliate-register.mjs bookshop-csv books.json > books-review.csv
+node shared/resource-builder/affiliate-register.mjs isbn-list books.json > books-import.csv
+```
+
+**Evidence:** [Bookshop page specification](aletheia-bookshop-page.md), [Bookshop task](tasks.md#bookshop-001--aletheia-bookshop--original-curation-and-discovery--7-december-2026), [Resource Builder card contract](https://github.com/KarstenEvans/11-aletheia-enabled-workflow-skills/blob/main/skills/aletheia-resource-builder/references/resource-card-contract.md), [WorldCat](https://search.worldcat.org/). Initial register source-read 21 December 2026; local helper syntax, 14 fixture assertions and actual seed-register audit passed. No live widget, purchase, retailer importer, account, attribution or device test performed.
