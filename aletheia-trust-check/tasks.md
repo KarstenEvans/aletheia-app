@@ -58,3 +58,13 @@ Original and pre-security v0.3 backups preserved; draft PR #2 in `aletheia-app` 
 - [ ] Owner publication and live URL verification; no automatic social post or fraud report.
 
 See Aletheia-04-Trust-Check-Publication-Improve.md for scope, receipts and remaining tests.
+
+## 21 December 2026 — approved 0.5.3 publication
+
+- [x] Owner tested the direct request before YAML in Gemini; supplied a report marked Live search completed with source register and readable Bottom line, and explicitly approved the existing 0.5.3 revision for publication to main without another backup.
+- [x] Re-read current root AGENTS, Safe Bootstrap, README, GUI, Dev, Code, Ideas, Tasks, target Markdown/HTML/page/README/tasks/resources/tests, shared Constellation and Aletheia/Swindon GUI plus Aletheia and Thalia Protocols. App/tests nested AGENTS paths returned 404. Checked current main base `7ae5715eacaf21d47960496786de8b91e3da6cf7`.
+- [x] Keep version 0.5.3, canonical name, provider-independent direct search request, compact result, evidence register and Bottom line. Change publication labels only in the approved method/HTML; update app documentation and existing tests. Existing archive/resources remain untouched.
+- [x] Node source/syntax regression and all 18 simulated-DOM handoff cases pass on the approved release candidate. User-supplied Gemini report is a reported live-search observation, not verification of its claims or all providers.
+- [ ] Confirm GitHub Pages served revision/deployment and desktop/mobile interactions; test remaining providers and manual security cases.
+- [ ] Separately review the pinned Skill/plugin fairing and shared scholarly source register synchronisation; no unapproved changes to other apps/repositories.
+- Rollback, if separately needed: retrieve the previous main commit from normal Git history; no new backup directory or duplicate app.

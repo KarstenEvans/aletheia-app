@@ -22,7 +22,7 @@ const gitSha = (buffer) => createHash("sha1")
 assert.equal(gitSha(original), "8f6212a56fb5c6fd5f9823f7116e56c2e645acf0", "Original source changed");
 assert.equal(gitSha(archivedMd), "ec44dcbd8084569f94c7f41faee867e15758c2ba", "v0.3 Markdown backup changed");
 assert.equal(gitSha(archivedHtml), "1f2719a3f1ea5b517d505f055d64a88816d0ce5e", "v0.3 HTML backup changed");
-assert.match(markdown, /version: "0\.5\.0"/);
+assert.match(markdown, /version: "0\.5\.3"/);
 for (const link of [
   "github.com/KarstenEvans/aletheia-protocol",
   "github.com/KarstenEvans/thalia-protocol"
@@ -64,3 +64,16 @@ const inlineScripts = [...html.matchAll(/<script(?![^>]*\bsrc=)[^>]*>([\s\S]*?)<
 assert.ok(inlineScripts.length > 0, "No inline JavaScript found");
 for (const [, code] of inlineScripts) new Script(code); // Parse only, do NOT execute.
 console.log("Trust Check static regression: PASS (source/syntax only; NOT a browser/AI/device test)");
+
+assert.match(markdown, /## Bottom line/);
+assert.match(markdown, /What to do now/);
+
+assert.match(markdown, /## RUN THE CHECK — LIVE SEARCH REQUIRED/);
+assert.ok(markdown.indexOf("## RUN THE CHECK") < markdown.indexOf("## STARTUP"));
+assert.match(markdown, /Live search completed/);
+assert.match(markdown, /Live search attempted/);
+assert.match(markdown, /Not live verified/);
+assert.match(markdown, /Payment, refund and cancellation checks/);
+assert.doesNotMatch(markdown, /The static page itself does not determine a verdict|The companion worldwide Aletheia HTML/);
+assert.match(page, /static HTML does not browse/);
+console.log("PASS execution-first prompt and coverage boundaries");

@@ -7,12 +7,12 @@ For scientific claims and HEALTH/DEEP/TECH/FACTS checks where scholarly evidence
 - [Aletheia Protocol](https://github.com/KarstenEvans/aletheia-protocol) — evidence, provenance and uncertainty.
 - [Thalia Protocol](https://github.com/KarstenEvans/thalia-protocol/blob/main/THALIA_PROTOCOL.md) — optional presentation only.
 
-**Status:** worldwide application v0.5 publication candidate (16 October 2026). Source and simulated handoff checks pass; browser/device/live verification pending.
+**Status:** worldwide application v0.5.3, owner approved for publication (21 December 2026). Static tests and 18 simulated handoff cases pass; broader browser/device and live verification remain separate.
 **Owner:** [`KarstenEvans/aletheia-app`](https://github.com/KarstenEvans/aletheia-app), not SwindonOrgUK.
 
 ## Use it now
 
-Open `aletheia-trust-check.htm`, paste a post/claim/name/link, choose your AI and click Trust Check. Paste and send in the opened AI. Use Download .md to keep the full portable app, or Save this check in the prepared-text panel to retain a specific request. The HTML embeds the complete current method and does not require a raw-file fetch. FACTS mode adds claim-by-claim evidence without replacing business/offer checks.
+Open `aletheia-trust-check.htm`, paste a post/claim/name/link, choose your AI and click Trust Check. Paste and send in the opened AI. Use Download .md to keep the full portable app, or Save this check in the prepared-text panel to retain a specific request. The HTML embeds the complete current method and does not require a raw-file fetch. Each generated request opens with a mode-specific plain-English request to search the web, followed by the actual target and context before the unchanged method. FACTS mode adds claim-by-claim evidence without replacing business/offer checks.
 
 Full comparison and actual tests: [Aletheia-04 receipt](Aletheia-04-Trust-Check-Publication-Improve.md).
 
@@ -55,7 +55,7 @@ The v0.3 Markdown/HTML were copied byte-for-byte into `archive/` before this pas
 - Resources: `https://karstenevans.github.io/aletheia-app/aletheia-trust-check/aletheia-trust-check-rsc.htm`
 - GitHub raw source: `https://raw.githubusercontent.com/KarstenEvans/aletheia-app/main/aletheia-trust-check/aletheia-trust-check.md`
 
-These are **target** addresses, not claims that files are live. A review branch does not automatically publish to GitHub Pages.
+These are the designated public addresses; verify the served revision independently. Committed source does not by itself establish deployment.
 
 ## Worldwide Aletheia vs Swindon
 
@@ -70,4 +70,4 @@ No automatic device geolocation. User may enter country/region, or the AI select
 
 ## Review
 
-Pending browser/device compatibility, end-to-end AI source checks, GitHub Pages live verification and user approval to merge and publish. Follow `tasks.md`.
+Owner approved publication of version 0.5.3 on 21 December 2026. Broader browser/device compatibility, end-to-end AI source checks and GitHub Pages live verification remain separate. Follow `tasks.md`.
