@@ -68,3 +68,11 @@ See Aletheia-04-Trust-Check-Publication-Improve.md for scope, receipts and remai
 - [ ] Confirm GitHub Pages served revision/deployment and desktop/mobile interactions; test remaining providers and manual security cases.
 - [ ] Separately review the pinned Skill/plugin fairing and shared scholarly source register synchronisation; no unapproved changes to other apps/repositories.
 - Rollback, if separately needed: retrieve the previous main commit from normal Git history; no new backup directory or duplicate app.
+
+## 23 December 2026 — approved in-place 0.5.3 update
+
+- Owner explicitly approved publication of the HTML, Markdown and `-rsc.htm` resources page.
+- Keep the original app path and version. Replace the three files together, update the local app page specification and README, and adjust the existing download regression test for the menu link.
+- Floating burger menu, secondary windows, one optional editable reporting email, cookie/consent filtering, visible relevant CC recipients, cleaned reference details and Bookshop list. Simplify the opening title and instruction. Keep sending under user control.
+- Verification: static regression; 18 simulated-DOM handoff cases and 35 local draft/menu/integration cases. The two HTML files embed byte-identical canonical Markdown. Real-browser/device/provider verification remains separate; GitHub Pages deployment must be verified independently.
+- Sources read for this publication: current `main` root AGENTS, Safe Bootstrap, README, GUI, Dev, Code, Ideas, Tasks; app Markdown/HTML/resources/page/README/tasks/tests; shared Constellation; Aletheia/Swindon GUI and both protocols. App/tests nested AGENTS paths absent. Prior main commit `ec3a78a467cdb1e9210d7823ad8fdc0c7fd956aa` is the rollback reference. No archive, shared code, integration or other repository changes.

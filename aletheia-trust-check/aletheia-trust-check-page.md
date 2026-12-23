@@ -3,7 +3,7 @@
 [Aletheia Protocol](https://github.com/KarstenEvans/aletheia-protocol) — evidence, provenance and uncertainty.
 [Thalia Protocol](https://github.com/KarstenEvans/thalia-protocol/blob/main/THALIA_PROTOCOL.md) — optional appropriate humour and positive tone.
 
-Version: 0.5.3. Owner approved publication 21 December 2026; verify public deployment separately.
+Version: 0.5.3. The owner approved the revised launcher, method and resources for publication on 23 December 2026. Real-browser/device and cross-provider verification remain separate.
 Canonical method: aletheia-trust-check.md. Interface: aletheia-trust-check.htm. Resources: aletheia-trust-check-rsc.htm.
 Owner: KarstenEvans/aletheia-app/aletheia-trust-check/. One worldwide app; Swindon is an adapter/link, not a competing engine.
 
@@ -11,8 +11,11 @@ Owner: KarstenEvans/aletheia-app/aletheia-trust-check/. One worldwide app; Swind
 Read current root AGENTS, Safe Bootstrap, README, GUI, Dev, Code, Ideas, Tasks, Improve and routing memory; target Markdown, current HTML, resources and tests; shared Constellation catalogue/README. Swindon uploads inform the comparison only. Preserve the exact original, v0.3 and v0.4 archives. Never rebuild from the short original alone.
 
 ## Page and behaviour
-1. Brand, Download .md and keyboard-operable menu.
-2. Title, concise purpose and one primary textarea accepting text/name/link up to 40,000 characters.
+1. Brand and keyboard-operable menu. Keep the Markdown download inside the menu, without a duplicate top-bar download link. On the launcher and resources page keep the button in the header. Its panel floats over the content, anchored below the button on the right. Use a single column out of the normal flow with a bounded height and its own overflow scrolling. Toggling the panel must leave the header height, page position, typed inputs, focus order and draft intact. Close on selection, outside click or focus, and Escape. Escape restores button focus.
+   - Apply SECONDARY-WINDOW-GATE to menu and inline resources, books, related sites and secondary links. Give each click a fresh desktop window requesting 900 × 760, scrollable and resizable, clamped to available screen bounds. Use ordinary new-tab behaviour on mobile or if a popup fails. Leave downloads, local fragments, email links, phone links and modified clicks alone. One handler per action.
+   - The Resources link opens aletheia-trust-check-rsc.htm. Books opens its #books section. Retain the Trust Check Bookshop.org list and independent direct links. Downloads on both pages save the exact canonical method as aletheia-trust-check.md.
+2. Show Aletheia Trust Check as the first heading, followed by “Paste an advert, claim or link. Choose your AI.” Do not display a motto above the heading. Keep one primary textarea accepting text/name/link up to 40,000 characters.
+   - Provide one initially unticked reporting checkbox immediately below the main paste. Show one editable To, Cc, Subject and plain-text email using section H. Ignore cookie settings, navigation and other boilerplate. Keep original URL details local, include relevant public role addresses, and keep edits safe when the source changes. The AI enriches the same case using public sources in its own reply. The user alone may open, copy, save and send their email. No forms or automatic contact.
 3. One AI selector and Trust Check button. Gemini default; restore a valid saved provider only.
 4. Options disclosure: Auto is default (standalone site URL or bare domain → DEEP reputation; quoted name → DEEP named subject; recognisable article/post links and pasted claims → FACTS). Explicit FACTS, DEEP, QUICK, SCAM, NEWS, TECH or HEALTH always wins. Keep optional country, source URL and context; no geolocation.
 5. Full canonical Markdown embedded in hidden textarea, HTML-escaped, decoded by DOM value. Must exactly equal the sibling Markdown including final newline. The download uses those bytes through a local Blob, without a network fetch. Ordinary .md anchor remains the no-JS fallback.
@@ -47,11 +50,11 @@ Include one ordinary, visible non-blocking link from the existing main Trust Che
 ## Verification
 Run both repository Node tests: static regression (including archived-byte checks and inline syntax) and handoff logic tests (form events, copied full method, long posts, fixed providers, no automatic launch, fallbacks and invalidation). These are source and simulated-DOM checks, not browser/device/model behaviour.
 Browser/device QA remains separate: Chromium/Firefox/Safari, Android/iOS, clipboard permissions, downloads, popup handling, keyboard, zoom, narrow screens, screen reader and reduced motion. Run the 14 manual security cases in a retrieval-capable AI and record actual observations. Check external destination freshness separately.
-Owner approved publication of the existing 0.5.3 launcher and method on 21 December 2026. A source commit, file download or ZIP is not proof of live deployment. The release does not modify Swindon production, the worldwide hub, or optional separately packaged integrations.
+Owner originally approved publication of the 0.5.3 launcher and method on 21 December 2026 and approved the revised launcher, method and resources on 23 December 2026. A source commit, file download or ZIP is not proof of live deployment. The release does not modify Swindon production, the worldwide hub, or optional separately packaged integrations.
 
 ## 0.5.3 revision note (21 December 2026)
 
-Unpublished 0.5.3 review draft revised in place. Earlier research activation improvements and security rules remain unchanged. After Gemini's reported continued fallback and explanation about explicit user requests, the launcher now starts with a plain-English mode-aware search request and populated fields above the original YAML. Owner supplied a 21 December Gemini result reporting live search completed, with a source register and concise Bottom line, and approved publication. That report is a user-supplied observation, not an independent verification of its claims. Broader provider/device retesting remains required; the reported cause is not independently verified.
+The 21 December 0.5.3 review draft was revised in place. Earlier research activation improvements and security rules remain unchanged. After Gemini's reported continued fallback and explanation about explicit user requests, the launcher now starts with a plain-English mode-aware search request and populated fields above the original YAML. Owner supplied a 21 December Gemini result reporting live search completed, with a source register and concise Bottom line, and approved publication. That report is a user-supplied observation, not an independent verification of its claims. Broader provider/device retesting remains required; the reported cause is not independently verified.
 
 ## Prior integration and history (retained from 0.5.2)
 

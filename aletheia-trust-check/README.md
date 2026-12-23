@@ -7,12 +7,12 @@ For scientific claims and HEALTH/DEEP/TECH/FACTS checks where scholarly evidence
 - [Aletheia Protocol](https://github.com/KarstenEvans/aletheia-protocol) — evidence, provenance and uncertainty.
 - [Thalia Protocol](https://github.com/KarstenEvans/thalia-protocol/blob/main/THALIA_PROTOCOL.md) — optional presentation only.
 
-**Status:** worldwide application v0.5.3, owner approved for publication (21 December 2026). Static tests and 18 simulated handoff cases pass; broader browser/device and live verification remain separate.
+**Status:** worldwide application v0.5.3, owner approved for publication (23 December 2026). Static tests, 18 simulated handoff cases and 35 local draft/menu/integration cases pass; broader browser/device and live verification remain separate.
 **Owner:** [`KarstenEvans/aletheia-app`](https://github.com/KarstenEvans/aletheia-app), not SwindonOrgUK.
 
 ## Use it now
 
-Open `aletheia-trust-check.htm`, paste a post/claim/name/link, choose your AI and click Trust Check. Paste and send in the opened AI. Use Download .md to keep the full portable app, or Save this check in the prepared-text panel to retain a specific request. The HTML embeds the complete current method and does not require a raw-file fetch. Each generated request opens with a mode-specific plain-English request to search the web, followed by the actual target and context before the unchanged method. FACTS mode adds claim-by-claim evidence without replacing business/offer checks.
+Open `aletheia-trust-check.htm`, paste a post/claim/name/link, choose your AI and click Trust Check. Paste and send in the opened AI. Use Download Trust Check (.md) in the burger menu to keep the full portable app, or Save this check in the prepared-text panel to retain a specific request. The HTML embeds the complete current method and does not require a raw-file fetch. Each generated request opens with a mode-specific plain-English request to search the web, followed by the actual target and context before the unchanged method. FACTS mode adds claim-by-claim evidence without replacing business/offer checks.
 
 Full comparison and actual tests: [Aletheia-04 receipt](Aletheia-04-Trust-Check-Publication-Improve.md).
 
@@ -70,4 +70,4 @@ No automatic device geolocation. User may enter country/region, or the AI select
 
 ## Review
 
-Owner approved publication of version 0.5.3 on 21 December 2026. Broader browser/device compatibility, end-to-end AI source checks and GitHub Pages live verification remain separate. Follow `tasks.md`.
+Owner approved publication of the revised version 0.5.3 on 23 December 2026. Broader browser/device compatibility, end-to-end AI source checks and GitHub Pages live verification remain separate. Follow `tasks.md`.
