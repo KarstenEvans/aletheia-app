@@ -102,7 +102,7 @@ const img=$('storyImage'), caption=$('caption'), status=$('status'), titleCard=$
 let introTimer=null, introGeneration=0; let stories=[], selected=null, firstCuePrepared=false, embeddedBiography=false, nodes=[], speechCues=[], cueCommands=[], currentCue=-1, playing=false, paused=false, currentImageFile='', hotspots={}, currentZoom=1, currentFocus=null, currentImageDims=null, folderFiles=null, vttCues=[], activeVttIndex=-1;
 const state={rate:1,pitch:1,captionCount:1,voice:null};
 const backgroundMusic=$('backgroundMusic');
-let musicConfig=null,musicFadeTimer=null,musicObjectUrl=null;
+let musicConfig=null,musicFadeTimer=null,musicObjectUrl=null,musicReadAlong=false;
 function musicMessage(text){$('musicMessage').textContent=text}
 function chosenMusicVolume(){return Math.max(0,Math.min(1,Number($('musicVolume').value)/100||0))}
 function cancelMusicFade(){
@@ -126,7 +126,7 @@ function finishMusic(){
   },60);
 }
 function clearMusic(){
-  pauseMusic(true);musicConfig=null;backgroundMusic.removeAttribute('src');backgroundMusic.load();
+  pauseMusic(true);musicReadAlong=false;musicConfig=null;backgroundMusic.removeAttribute('src');backgroundMusic.load();
   if(musicObjectUrl){URL.revokeObjectURL(musicObjectUrl);musicObjectUrl=null;}
   $('soundtrackCredit').hidden=true;$('soundtrackOptions').hidden=true;status.classList.remove('soundtrack-status');
   musicMessage('');
@@ -385,14 +385,19 @@ function speakCurrent(){
         if(generation!==speechGeneration||!playing||paused)return;
         if(!retried&&c.speaker&&settings.voice!==state.voice&&state.voice)
           say({voice:state.voice,rate:state.rate,pitch:state.pitch},true);
-        else {playing=false;paused=true;pauseMusic(false);$('playBtn').textContent='>';}
+        else if(musicConfig&&$('musicEnabled').checked){
+          musicReadAlong=true;
+          setStatus('Voice unavailable — use Next / Previous to read with music.');
+          musicMessage('Choose an available voice in MENU to try narration again.');
+          // Music continues; manual navigation remains available.
+        }else {playing=false;paused=true;pauseMusic(false);$('playBtn').textContent='>'; }
       };
       speechSynthesis.speak(u);
     }
     say(setting);
   });
 }
-function playTts(){if(introTimer){clearTimeout(introTimer);introTimer=null;} titleCard.classList.add('hide');if(!speechCues.length)return;if(currentCue<0||currentCue>=speechCues.length){currentCue=0;pauseMusic(true);}clearHeadingPause();speechGeneration++;playing=true;paused=false;$('playBtn').textContent='||';if(musicConfig)setStatus('');playMusic();speechSynthesis.cancel();speakCurrent()}
+function playTts(){if(introTimer){clearTimeout(introTimer);introTimer=null;} titleCard.classList.add('hide');if(!speechCues.length)return;if(currentCue<0||currentCue>=speechCues.length){currentCue=0;pauseMusic(true);}clearHeadingPause();speechGeneration++;playing=true;paused=false;$('playBtn').textContent='||';if(musicConfig)setStatus('');playMusic();speechSynthesis.cancel();if(musicReadAlong&&musicConfig){setStatus('Voice unavailable — use Next / Previous to read with music.');return;}speakCurrent()}
 function togglePlay(){
   if($('narrationMode').value==='audio'&&audio.src){ if(audio.paused){if(audio.ended){audio.currentTime=0;pauseMusic(true);}const active=selected;playing=true;$('playBtn').textContent='||';if(musicConfig)setStatus('');audio.play().catch(()=>{if(selected===active){playing=false;pauseMusic(false);$('playBtn').textContent='>';}});playMusic();}else{audio.pause();pauseMusic(false);playing=false;$('playBtn').textContent='>'} return }
   if(playing){clearHeadingPause();speechGeneration++;speechSynthesis.cancel();pauseMusic(false);playing=false;paused=true;$('playBtn').textContent='>'} else playTts();
@@ -402,9 +407,16 @@ function step(delta){
   clearHeadingPause();speechGeneration++;
   firstCuePrepared=false;
   if($('narrationMode').value==='audio'&&vttCues.length){let i=Math.max(0,(activeVttIndex<0?0:activeVttIndex)+delta);audio.currentTime=vttCues[i].start+.01;updateFromAudio();return}
+  if(musicReadAlong&&musicConfig){
+    speechSynthesis.cancel();
+    currentCue=Math.min(speechCues.length-1,Math.max(0,(currentCue<0?0:currentCue)+delta));
+    showCaption(currentCue);executeCommands(speechCues[currentCue]?.commands||[]);
+    if(currentCue===speechCues.length-1&&playing){finishMusic();playing=false;paused=true;$('playBtn').textContent='>';}
+    return;
+  }
   speechSynthesis.cancel();pauseMusic(false);playing=false;paused=true;currentCue=Math.min(speechCues.length-1,Math.max(0,(currentCue<0?0:currentCue)+delta));showCaption(currentCue);executeCommands(speechCues[currentCue]?.commands||[]);$('playBtn').textContent='>';
 }
-function stopAll(reset=true,fade=false){if(fade)finishMusic();else pauseMusic(true);introGeneration++;if(introTimer){clearTimeout(introTimer);introTimer=null;}clearHeadingPause();speechGeneration++;speechSynthesis.cancel();audio.pause();playing=false;paused=false;firstCuePrepared=false;$('playBtn').textContent='>';if(reset){audio.currentTime=0;currentCue=0;activeVttIndex=-1;if(speechCues.length){showCaption(0);executeCommands(speechCues[0].commands||[]);firstCuePrepared=true;}}}
+function stopAll(reset=true,fade=false){musicReadAlong=false;if(fade)finishMusic();else pauseMusic(true);introGeneration++;if(introTimer){clearTimeout(introTimer);introTimer=null;}clearHeadingPause();speechGeneration++;speechSynthesis.cancel();audio.pause();playing=false;paused=false;firstCuePrepared=false;$('playBtn').textContent='>';if(reset){audio.currentTime=0;currentCue=0;activeVttIndex=-1;if(speechCues.length){showCaption(0);executeCommands(speechCues[0].commands||[]);firstCuePrepared=true;}}}
 async function loadStory(entry){
   stopAll(false);clearMusic();selected=entry;const myIntro=++introGeneration;currentCue=-1;activeVttIndex=-1;firstCuePrepared=false;speechCues=[];
   $('storyLibrary').classList.add('hide');titleCard.classList.add('hide');
@@ -485,7 +497,7 @@ async function folderPicked(files){
   folderFiles=new Map(); [...files].forEach(f=>folderFiles.set(f.name.toLowerCase(),f)); stories=[...files].filter(f=>/\.md$/i.test(f.name)&&f.name.toLowerCase()!=='aletheia-storyteller.md'&&!f.name.startsWith('_')).map(f=>({file:f.name,title:f.name.replace(/\.md$/i,''),type:/^bio-/i.test(f.name)?'bio':'story'}));fillStories();
 }
 function populateVoices(){chooseVoice()} speechSynthesis.onvoiceschanged=populateVoices;populateVoices();
-$('voiceSelect').addEventListener('change',chooseVoice);$('rate').oninput=e=>{state.rate=+e.target.value;$('rateVal').textContent=state.rate.toFixed(2)};$('pitch').oninput=e=>{state.pitch=+e.target.value;$('pitchVal').textContent=state.pitch.toFixed(2)};$('captionCount').onchange=e=>{state.captionCount=+e.target.value;if(currentCue>=0)showCaption(currentCue)};
+$('voiceSelect').addEventListener('change',()=>{chooseVoice();if(musicReadAlong){musicReadAlong=false;stopAll(false);setStatus('Press Play to try the selected voice.');}});$('rate').oninput=e=>{state.rate=+e.target.value;$('rateVal').textContent=state.rate.toFixed(2)};$('pitch').oninput=e=>{state.pitch=+e.target.value;$('pitchVal').textContent=state.pitch.toFixed(2)};$('captionCount').onchange=e=>{state.captionCount=+e.target.value;if(currentCue>=0)showCaption(currentCue)};
 $('librarySearch').addEventListener('input',renderLibrary);$('showLibraryLink').onclick=()=>{$('menu').classList.remove('open');$('menuButton').setAttribute('aria-expanded','false');stopAll(false);$('storyLibrary').classList.remove('hide');};
 $('storySelect').onchange=e=>loadStory(stories[+e.target.value]);$('playBtn').onclick=togglePlay;$('backBtn').onclick=()=>step(-1);$('nextBtn').onclick=()=>step(1);$('stopBtn').onclick=()=>stopAll(true);
 $('menuButton').onclick=()=>{const m=$('menu');m.classList.toggle('open');$('menuButton').setAttribute('aria-expanded',m.classList.contains('open'))};$('openFolderLink').onclick=()=>$('folderInput').click();$('folderInput').onchange=e=>folderPicked(e.target.files);$('reloadLink').onclick=()=>selected&&loadStory(selected);
