@@ -34,6 +34,13 @@
 .storyChoice strong{display:block;font-size:1rem}.storyChoice small{display:block;color:#b9cee5;margin-top:5px}.storyChoice:hover,.storyChoice:focus-visible{background:#2b4662;outline:2px solid #9dd7ff}
 .libraryMeta{font-size:.86rem;color:#b8cade}
 @media(max-width:650px){#storyLibrary{padding:55px 10px 12px;align-items:flex-start}#storyLibrary .libraryBox{padding:16px}#storyLibraryList{grid-template-columns:1fr}}
+#soundtrackCredit{position:fixed;z-index:17;left:50%;bottom:9px;transform:translateX(-50%);max-width:95vw;width:max-content;padding:4px 9px;border-radius:8px;background:rgba(5,8,14,.84);color:#dce7f1;font:12px/1.25 system-ui,sans-serif;text-align:center}
+#soundtrackCredit a{color:#b9dfff;text-decoration:underline}
+#soundtrackCredit[hidden],#soundtrackOptions[hidden]{display:none}
+#soundtrackOptions{border-top:1px solid #526070;margin-top:12px;padding-top:5px}
+#soundtrackOptions label.musicToggle{display:flex;align-items:center;gap:8px}
+#musicMessage{min-height:0;margin:5px 0}
+@media(max-width:650px){#soundtrackCredit{bottom:7px;max-width:94vw;font-size:11px}#status.soundtrack-status{top:48px;max-width:90vw;text-align:center}}
 </style>
 </head>
 <body>
@@ -44,6 +51,7 @@
   <div id="caption">Aletheia Storyteller</div>
 </div>
 <div id="status" role="status" aria-live="polite">Loading stories…</div>\n<a id="storyLink" href="#" target="_blank" rel="noopener noreferrer" hidden>Open case file ↗</a>
+<div id="soundtrackCredit" hidden aria-label="Music attribution">Music: <a id="musicSource" target="_blank" rel="noopener"></a> · <a id="musicLicense" target="_blank" rel="noopener"></a></div>
 <section id="storyLibrary" aria-label="Story library">
   <div class="libraryBox">
     <h2>📚 Choose a story</h2>
@@ -68,6 +76,12 @@
   <label for="narrationMode">Narration</label>
   <select id="narrationMode"><option value="tts">Browser voice</option><option value="audio">MP3 + VTT (if present)</option></select>
 
+  <div id="soundtrackOptions" hidden>
+    <label class="musicToggle" for="musicEnabled"><input id="musicEnabled" type="checkbox" checked> Background music</label>
+    <label for="musicVolume">Music volume <span id="musicVolumeValue">15%</span></label>
+    <input id="musicVolume" type="range" min="0" max="100" step="1" value="15">
+    <p id="musicMessage" class="small" role="status" aria-live="polite"></p>
+  </div>
   <label for="voiceSelect">Voice</label>
   <select id="voiceSelect"></select>
   <div class="row"><div><label for="rate">Rate <span id="rateVal">1.0</span></label><input id="rate" type="range" min="0.7" max="1.35" value="1" step="0.05"></div><div><label for="pitch">Pitch <span id="pitchVal">1.0</span></label><input id="pitch" type="range" min="0.7" max="1.3" value="1" step="0.05"></div></div>
@@ -79,6 +93,7 @@
   <p class="small" id="buildInfo">Build 2026-09-27 unobstructed opening · one-sentence captions · headings read without added words.</p>
 </div>
 <audio id="audio" preload="metadata"></audio>
+<audio id="backgroundMusic" preload="none"></audio>
 <script>
 (()=>{
 'use strict';
@@ -86,6 +101,70 @@ const $=id=>document.getElementById(id);
 const img=$('storyImage'), caption=$('caption'), status=$('status'), titleCard=$('titleCard'), audio=$('audio');
 let introTimer=null, introGeneration=0; let stories=[], selected=null, firstCuePrepared=false, embeddedBiography=false, nodes=[], speechCues=[], cueCommands=[], currentCue=-1, playing=false, paused=false, currentImageFile='', hotspots={}, currentZoom=1, currentFocus=null, currentImageDims=null, folderFiles=null, vttCues=[], activeVttIndex=-1;
 const state={rate:1,pitch:1,captionCount:1,voice:null};
+const backgroundMusic=$('backgroundMusic');
+let musicConfig=null,musicFadeTimer=null,musicObjectUrl=null;
+function musicMessage(text){$('musicMessage').textContent=text}
+function chosenMusicVolume(){return Math.max(0,Math.min(1,Number($('musicVolume').value)/100||0))}
+function cancelMusicFade(){
+  if(musicFadeTimer!==null){clearInterval(musicFadeTimer);musicFadeTimer=null;}
+  backgroundMusic.volume=chosenMusicVolume();
+}
+function pauseMusic(reset=false){
+  if(!musicConfig)return;
+  cancelMusicFade();backgroundMusic.pause();
+  if(reset){try{backgroundMusic.currentTime=0}catch(e){}}
+}
+function finishMusic(){
+  if(!musicConfig)return;
+  cancelMusicFade();
+  if(backgroundMusic.paused||backgroundMusic.ended){pauseMusic(true);return;}
+  const original=chosenMusicVolume(),start=Date.now();
+  musicFadeTimer=setInterval(()=>{
+    const gain=Math.max(0,1-(Date.now()-start)/1200);
+    backgroundMusic.volume=original*gain;
+    if(gain===0)pauseMusic(true);
+  },60);
+}
+function clearMusic(){
+  pauseMusic(true);musicConfig=null;backgroundMusic.removeAttribute('src');backgroundMusic.load();
+  if(musicObjectUrl){URL.revokeObjectURL(musicObjectUrl);musicObjectUrl=null;}
+  $('soundtrackCredit').hidden=true;$('soundtrackOptions').hidden=true;status.classList.remove('soundtrack-status');
+  musicMessage('');
+}
+function httpsLink(value){
+  try{const u=new URL(value);return u.protocol==='https:'?u.href:null}catch(e){return null}
+}
+// Optional manifest soundtrack: distinct from the existing MP3 + VTT narration.
+function configureMusic(entry){
+  const cfg=entry.soundtrack;
+  if(!cfg||typeof cfg.file!=='string'||!/^[A-Za-z0-9_-]+\.mp3$/i.test(cfg.file))return false;
+  const source=httpsLink(cfg.source),licenseUrl=httpsLink(cfg.license_url);
+  if(!source||!licenseUrl||typeof cfg.title!=='string'||typeof cfg.artist!=='string'||typeof cfg.license!=='string')return false;
+  let uri;
+  if(folderFiles){const file=folderFiles.get(cfg.file.toLowerCase());if(!file)return false;musicObjectUrl=URL.createObjectURL(file);uri=musicObjectUrl;}
+  else uri=encodeURI(storyAsset(cfg.file));
+  musicConfig=cfg;
+  const v=Number.isFinite(cfg.volume)?Math.round(Math.max(0,Math.min(1,cfg.volume))*100):15;
+  $('musicVolume').value=String(v);$('musicVolumeValue').textContent=v+'%';
+  $('musicEnabled').checked=true;backgroundMusic.volume=chosenMusicVolume();backgroundMusic.loop=false;
+  $('musicSource').textContent=cfg.title+' — '+cfg.artist;$('musicSource').href=source;
+  $('musicLicense').textContent=cfg.license;$('musicLicense').href=licenseUrl;
+  $('soundtrackCredit').hidden=false;$('soundtrackOptions').hidden=false;status.classList.add('soundtrack-status');
+  backgroundMusic.src=uri;musicMessage('');return true;
+}
+function playMusic(){
+  if(!musicConfig||!$('musicEnabled').checked||!playing||backgroundMusic.ended)return;
+  cancelMusicFade();
+  const active=musicConfig;
+  musicMessage('');
+  backgroundMusic.play().catch(()=>{
+    if(musicConfig!==active||!playing||!$('musicEnabled').checked)return;
+    musicMessage('Music could not start. Switch background music off and on to retry.');
+  });
+}
+backgroundMusic.addEventListener('error',()=>{if(musicConfig)musicMessage('Soundtrack unavailable. Narration and captions still work.');});
+$('musicVolume').oninput=e=>{const v=chosenMusicVolume();$('musicVolumeValue').textContent=Math.round(v*100)+'%';if(musicFadeTimer===null)backgroundMusic.volume=v;};
+$('musicEnabled').onchange=()=>{if($('musicEnabled').checked&&playing)playMusic();else pauseMusic(false);};
 let voiceProfiles={};
 const HEADING_PAUSE_MS=400;
 let headingPauseTimer=null,speechGeneration=0;
@@ -276,7 +355,7 @@ function speechText(text,heading=false){
   return s;
 }
 function speakCurrent(){
-  if(currentCue<0||currentCue>=speechCues.length){stopAll(false);return}
+  if(currentCue<0||currentCue>=speechCues.length){stopAll(false,true);return}
   const generation=speechGeneration;
   showCaption(currentCue);
   const c=speechCues[currentCue];
@@ -306,44 +385,49 @@ function speakCurrent(){
         if(generation!==speechGeneration||!playing||paused)return;
         if(!retried&&c.speaker&&settings.voice!==state.voice&&state.voice)
           say({voice:state.voice,rate:state.rate,pitch:state.pitch},true);
-        else {playing=false;paused=true;$('playBtn').textContent='>';}
+        else {playing=false;paused=true;pauseMusic(false);$('playBtn').textContent='>';}
       };
       speechSynthesis.speak(u);
     }
     say(setting);
   });
 }
-function playTts(){if(introTimer){clearTimeout(introTimer);introTimer=null;} titleCard.classList.add('hide');if(!speechCues.length)return;if(currentCue<0||currentCue>=speechCues.length)currentCue=0;clearHeadingPause();speechGeneration++;playing=true;paused=false;$('playBtn').textContent='||';speechSynthesis.cancel();speakCurrent()}
+function playTts(){if(introTimer){clearTimeout(introTimer);introTimer=null;} titleCard.classList.add('hide');if(!speechCues.length)return;if(currentCue<0||currentCue>=speechCues.length){currentCue=0;pauseMusic(true);}clearHeadingPause();speechGeneration++;playing=true;paused=false;$('playBtn').textContent='||';if(musicConfig)setStatus('');playMusic();speechSynthesis.cancel();speakCurrent()}
 function togglePlay(){
-  if($('narrationMode').value==='audio'&&audio.src){ if(audio.paused){audio.play();playing=true;$('playBtn').textContent='||'}else{audio.pause();playing=false;$('playBtn').textContent='>'} return }
-  if(playing){clearHeadingPause();speechGeneration++;speechSynthesis.cancel();playing=false;paused=true;$('playBtn').textContent='>'} else playTts();
+  if($('narrationMode').value==='audio'&&audio.src){ if(audio.paused){if(audio.ended){audio.currentTime=0;pauseMusic(true);}const active=selected;playing=true;$('playBtn').textContent='||';if(musicConfig)setStatus('');audio.play().catch(()=>{if(selected===active){playing=false;pauseMusic(false);$('playBtn').textContent='>';}});playMusic();}else{audio.pause();pauseMusic(false);playing=false;$('playBtn').textContent='>'} return }
+  if(playing){clearHeadingPause();speechGeneration++;speechSynthesis.cancel();pauseMusic(false);playing=false;paused=true;$('playBtn').textContent='>'} else playTts();
 }
 function step(delta){
   if(!speechCues.length)return;
   clearHeadingPause();speechGeneration++;
   firstCuePrepared=false;
   if($('narrationMode').value==='audio'&&vttCues.length){let i=Math.max(0,(activeVttIndex<0?0:activeVttIndex)+delta);audio.currentTime=vttCues[i].start+.01;updateFromAudio();return}
-  speechSynthesis.cancel();playing=false;paused=true;currentCue=Math.min(speechCues.length-1,Math.max(0,(currentCue<0?0:currentCue)+delta));showCaption(currentCue);executeCommands(speechCues[currentCue]?.commands||[]);$('playBtn').textContent='>';
+  speechSynthesis.cancel();pauseMusic(false);playing=false;paused=true;currentCue=Math.min(speechCues.length-1,Math.max(0,(currentCue<0?0:currentCue)+delta));showCaption(currentCue);executeCommands(speechCues[currentCue]?.commands||[]);$('playBtn').textContent='>';
 }
-function stopAll(reset=true){introGeneration++;if(introTimer){clearTimeout(introTimer);introTimer=null;}clearHeadingPause();speechGeneration++;speechSynthesis.cancel();audio.pause();playing=false;paused=false;firstCuePrepared=false;$('playBtn').textContent='>';if(reset){audio.currentTime=0;currentCue=0;activeVttIndex=-1;if(speechCues.length){showCaption(0);executeCommands(speechCues[0].commands||[]);firstCuePrepared=true;}}}
+function stopAll(reset=true,fade=false){if(fade)finishMusic();else pauseMusic(true);introGeneration++;if(introTimer){clearTimeout(introTimer);introTimer=null;}clearHeadingPause();speechGeneration++;speechSynthesis.cancel();audio.pause();playing=false;paused=false;firstCuePrepared=false;$('playBtn').textContent='>';if(reset){audio.currentTime=0;currentCue=0;activeVttIndex=-1;if(speechCues.length){showCaption(0);executeCommands(speechCues[0].commands||[]);firstCuePrepared=true;}}}
 async function loadStory(entry){
-  stopAll(false);selected=entry;const myIntro=++introGeneration;currentCue=-1;activeVttIndex=-1;firstCuePrepared=false;
+  stopAll(false);clearMusic();selected=entry;const myIntro=++introGeneration;currentCue=-1;activeVttIndex=-1;firstCuePrepared=false;speechCues=[];
   $('storyLibrary').classList.add('hide');titleCard.classList.add('hide');
   $('storySelect').value=String(stories.indexOf(entry));
   setStatus('Loading '+(entry.title||entry.file)+'…');
   try{
     voiceProfiles={};
     const md=await readText(entry.file);
+    if(selected!==entry||myIntro!==introGeneration)return;
     if(md==null)throw Error('Could not load '+entry.file);
     embeddedBiography=/^\[bio-(?:[a-z0-9_-]+)\.md\]\s*$/mi.test(md);
     const expanded=await expandBioIncludes(md);
+    if(selected!==entry||myIntro!==introGeneration)return;
     speechCues=parseStory(expanded);
     voiceProfiles=speechCues.profiles||{};
     if(!speechCues.length)throw Error('No spoken content in '+entry.file);
     currentCue=0;showCaption(0);
     await executeCommands(speechCues[0].commands||[]);
+    if(selected!==entry||myIntro!==introGeneration)return;
     firstCuePrepared=true;
     await prepareAudio(entry,embeddedBiography,/^\[voice:[^\]]*\]\s*$/mi.test(md));
+    if(selected!==entry||myIntro!==introGeneration)return;
+    if(configureMusic(entry)){setStatus('Press Play to begin');return;}
     setStatus('');
     if($('narrationMode').value==='tts')introTimer=setTimeout(()=>{introTimer=null;if(!playing&&selected===entry&&myIntro===introGeneration)playTts()},2200);
      else introTimer=setTimeout(()=>{introTimer=null;if(selected===entry&&myIntro===introGeneration){titleCard.classList.add('hide');audio.play().then(()=>{playing=true;$('playBtn').textContent='||'}).catch(()=>{playing=false;$('playBtn').textContent='>';})}},2200);
@@ -355,7 +439,7 @@ async function loadStory(entry){
 }
 async function prepareAudio(entry,hasInlineBio=false,hasCharacterVoices=false){audio.removeAttribute('src');vttCues=[];$('narrationMode').value='tts';if(hasInlineBio)return;const base=entry.file.replace(/\.md$/i,'');const af=entry.audio||base+'.mp3',vf=entry.vtt||base+'.vtt';const au=await resolveFileUrl(af,true),vt=await readText(vf,true);if(au&&vt!=null){audio.src=au;vttCues=parseVtt(vt);if(!hasCharacterVoices)$('narrationMode').value='audio';if(Math.abs(vttCues.length-speechCues.length)>2)setStatus(`Audio found, but VTT has ${vttCues.length} cues vs ${speechCues.length} story sentences.`)} }
 function updateFromAudio(){if(!vttCues.length)return;const t=audio.currentTime;let i=vttCues.findIndex(c=>t>=c.start&&t<c.end);if(i<0){for(let j=vttCues.length-1;j>=0;j--)if(t>=vttCues[j].start){i=j;break}}if(i>=0&&i!==activeVttIndex){activeVttIndex=i;currentCue=Math.min(i,speechCues.length-1);showCaption(currentCue);executeCommands(speechCues[currentCue]?.commands||[])}}
-audio.addEventListener('timeupdate',updateFromAudio);audio.addEventListener('ended',()=>{playing=false;$('playBtn').textContent='>'});
+audio.addEventListener('timeupdate',updateFromAudio);audio.addEventListener('ended',()=>{finishMusic();playing=false;$('playBtn').textContent='>'});
 
 function selectedBase(){
   if(folderFiles||!selected||!selected.file||!selected.file.includes('/'))return '';
@@ -397,6 +481,7 @@ async function loadManifest(){
   try{const r=await fetch(MANIFEST_PATH,{cache:'no-store'});const j=await r.json();stories=Array.isArray(j.stories)?j.stories.filter(s=>typeof s.file==='string'&&/^(stories\/)?[A-Za-z0-9_-]+\.md$/.test(s.file)):[];fillStories();const chosen=new URLSearchParams(location.search).get('story');if(chosen){const entry=stories.find(s=>s.file.toLowerCase().endsWith('/'+chosen.toLowerCase()+'.md')||s.file.toLowerCase().endsWith('/'+chosen.toLowerCase()));if(entry)loadStory(entry)}}catch(e){setStatus('stories/stories.json not found. Use OPEN FOLDER.')}
 }
 async function folderPicked(files){
+  if(musicConfig){stopAll(false);clearMusic();}
   folderFiles=new Map(); [...files].forEach(f=>folderFiles.set(f.name.toLowerCase(),f)); stories=[...files].filter(f=>/\.md$/i.test(f.name)&&f.name.toLowerCase()!=='aletheia-storyteller.md'&&!f.name.startsWith('_')).map(f=>({file:f.name,title:f.name.replace(/\.md$/i,''),type:/^bio-/i.test(f.name)?'bio':'story'}));fillStories();
 }
 function populateVoices(){chooseVoice()} speechSynthesis.onvoiceschanged=populateVoices;populateVoices();

@@ -69,7 +69,16 @@
     {
       "file": "stories/Spider-Dragon-The-Island-Beyond-the-Mist.md",
       "title": "Spider Dragon — The Island Beyond the Mist",
-      "type": "story"
+      "type": "story",
+      "soundtrack": {
+        "file": "TheGreatSea.mp3",
+        "title": "The Great Sea",
+        "artist": "Scott Buckley",
+        "source": "https://www.scottbuckley.com.au/library/the-great-sea/",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "volume": 0.15
+      }
     }
   ]
 }
