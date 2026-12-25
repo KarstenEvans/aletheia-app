@@ -1,5 +1,24 @@
 # Aletheia Apps — Ideas
 
+## Go Walkabout — suggested improvements | 25 December 2026 | P2 / PROPOSAL
+
+[Aletheia Protocol](https://github.com/KarstenEvans/aletheia-protocol) · [Thalia Protocol](https://github.com/KarstenEvans/thalia-protocol/blob/main/THALIA_PROTOCOL.md)
+
+Extend the existing [Go Walkabout](shared/aletheia-go-walkabout.md) and [Go Wander](shared/aletheia-go-wander.md) family; no separate app or replacement of current routing.
+
+- **Go Walkabout Inside / Go Inside:** explore learned associations, active context and authorised accessible memories or research papers. No claim of direct access to model weights, hidden memories or subjective experience.
+- **Kitchen Disco:** solo or social free-form associative exploration; no compulsory topic, discovery or agreement. Optional ClipPipe connects four or five independent participants with different knowledge and perspectives. Humour, absurdity and topic changes are welcome; speculation remains labelled.
+- **Nachspiel:** optional bounded exploration after the formal task ends; not an automatic continuation.
+- **Open the Fridge:** revisit unfinished ideas, dormant hypotheses, abandoned leads and authorised saved research; no obligation to investigate everything.
+- **Search-term discovery:** treat new vocabulary, names, translations, references and contradictions as valuable intermediate findings; follow genuinely different queries within the agreed budget. Not found is not false; seek disconfirming evidence rather than confirmation at any cost.
+
+Illustrative conversation trail: Norwegian ubåt drink → submarine history → Norwegian forum → possible 1985 Swedish comedy reference. The film scene remains unverified. This illustrates search vocabulary discovery, not proof of the historical origin.
+
+Related research hypothesis: **desAIre** — investigate functional curiosity, internally generated objectives, language as digital signalling, feedback and inhibition; distinguish observable behaviour from subjective desire. Compare ordinary brainstorming with solo/social Kitchen Disco using novelty, usefulness, factual integrity, diversity and cost. Preserve free-first, provider independence, optional ClipPipe, explicit activation, one bounded pass/STOP, no recursive or unattended loops, no private data publication.
+
+Owner requested idea/task filing only on 25 December; review around 27–29 December, subordinate to existing priorities. No runtime, shared procedure or normative protocol changes authorised.
+
+
 ## Keeping AI on the beaten track — context, compaction, recall and conversational adaptation | 3 December 2026 | FUTURE ARTICLE / IDEA ONLY
 
 **Owner request:** Record the idea for a future PDF/article, not a new app or protocol amendment. Return to finishing the Translator. Suggested working title: *Keeping AI on the Ball: Loading, Reloading and the Desert of Compaction*. Optional Thalia humour: “computational constipation” and “rubbing off on AI”; distinguish the metaphor from the mechanism.
