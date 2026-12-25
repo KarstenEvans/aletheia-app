@@ -1,3 +1,9 @@
+## P2 — Go Walkabout suggested improvements | 25 December 2026 | DEFERRED / REVIEW 27–29 December
+
+- [ ] Review [Go Walkabout suggested improvements](ideas.md#go-walkabout--suggested-improvements--25-december-2026--p2--proposal): Go Walkabout Inside, solo/social Kitchen Disco (optional ClipPipe), Nachspiel, Open the Fridge and iterative search-term discovery.
+- [ ] Compare against current shared Walkabout, Wander and original engine; propose minimal additive command routing and finite budgets, preserving existing behaviour and STOP. Test solo first, optional multi-agent comparison later; record novelty, usefulness, factual accuracy and cost. Consider desAIre as a related research discussion, not an established capability.
+- [ ] Seek scoped approval before shared specification/runtime changes or publication of an article. Existing P0/P1 work takes precedence; no new app, paid dependency, automation or implementation now.
+
 ## Writer Vibe publication and discoverability audit | 20 December 2026
 
 - [x] Compared Library source profiles with the current `Writers/` registry and repository tree; Shakespeare matches the saved source; Terry Pratchett, Sith Daddy and Schrödinger already exist. No duplicate or version-suffixed profiles created.
