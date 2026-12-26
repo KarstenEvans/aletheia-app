@@ -25,7 +25,9 @@ The folder contains **public, reviewable, evidence-led writer profiles**, compan
 - [David Walliams](aletheia-david-walliams.md) · [Resources](aletheia-david-walliams-rsc.md) · [45-title catalogue](david-walliams.csv). Version 0.1 research draft recovered from the Library; original October evidence dates retained.
 - [Gary Mason](aletheia-gary-mason.md) · [Public resources](aletheia-gary-mason-rsc.md) · [Selected public articles CSV](gary-mason.csv). Version 0.1 public-source-only reconstruction of the earlier private-source draft; no private source material published.
 
-**Browse all six:** [Writers landing page](index.html) · [Machine-readable catalogue](writers.json).
+- [Mindstream](aletheia-mindstream.md) · [Research resources](aletheia-mindstream-rsc.md) · [12-post catalogue CSV](mindstream.csv). Version 0.1 independent editorial research draft: eleven short news briefs and one interview; source trail and original transferable writing guidance.
+
+**Browse all seven:** [Writers landing page](index.html) · [Machine-readable catalogue](writers.json).
 
 ## Publication/permissions
 The static Writing Vibe page can download three generated files, but cannot directly save to GitHub without a separately authorised write-capable agent/connector. An explicit public catalogue edit must be reviewed; never embed a token in client code. In a connected Aletheia session with GitHub write permissions, verify the present tree/sha, check namesakes and source receipts, then save to this folder and update the manifest. Avoid copyrighted full-text copies.
@@ -33,3 +35,5 @@ The static Writing Vibe page can download three generated files, but cannot dire
 - [Terry Pratchett complete link and affiliate status inventory](aletheia-terry-pratchett-link-audit.md) (source-level link audit, not a browser or tracking claim).
 
 **Release note, 20 December 2026:** Owner-authorised recovery of the David Walliams three-file research package and publication of the public-source-only Gary Mason article profile. Existing four profiles preserved. GitHub source publication does not imply live Pages deployment, current edition stock, or completed independent stylistic validation.
+
+**Release note, 26 December 2026:** Owner-approved registration of Mindstream's three-file editorial research package (version 0.1). Six existing entries preserved. Live Pages deployment and independent style validation not established by this source commit.
