@@ -20,6 +20,10 @@ A `github.com/.../blob/...` link is for **source code**, not an **Open app** lin
 
 The app's first screen stays human-facing: title, concise description, primary action/results. Keep source instructions, protocol banners and unrelated slogans out of the opening interface; put optional protocol links in Resources, a menu or the footer.
 
+### Hamburger navigation — overlay, not page reflow
+
+A burger in a responsive app header must open a single-column overlay anchored to the top-right button, not an expanding in-flow row or sideways content. Reuse the working [Trust Check implementation](aletheia-trust-check/aletheia-trust-check.htm): relative non-shrinking button wrapper, absolute dropdown aligned right beneath it, bounded viewport width and scrollable height, z-index above the page, touch targets at least 44px, accessible expanded state, Escape/focus return, outside click/focus and link close. Preserve each app's own navigation destinations. Before releasing a changed or rebuilt app, measure header height, main-content position and document scroll width open versus closed in a real browser at desktop and 320/360px mobile (or equivalent narrow viewport/zoom); the menu must not move content, cause horizontal overflow or extend beyond the viewport. A simulated toggle or a desktop-only source review is not sufficient evidence. Record unavailable device/viewport checks as NOT TESTED and retain the test in the page spec.
+
 ## 0. Read the real app before changing it
 
 Before a substantial rebuild:
