@@ -276,6 +276,10 @@ ToomorrowMan's YouTube channel is supplied as https://www.youtube.com/@TooMorrow
 7. If MP3 narration is supplied, provide matching sentence-aligned `.vtt` and retest cue timing. Use browser narration for dynamically expanded includes.
 8. Update `aletheia-storyteller-page.md`, this file and the relevant task/handover register when behaviour changes.
 
+## Optional YouTube production handoff — descriptions and discoverability (28 December 2026)
+
+When a human asks for a video version of a finished story, reuse the existing [Aletheia YouTube development contract](aletheia-youtube-dev.md) and its `stories/<slug>-youtube-video.md` production pack. Derive the search-friendly title, unique answer-first description, key topics, accurate credits and source/article/app links from the **actual approved story or final narration transcript**. Preserve the creative story title and distinguish fictional scenes from factual background. Include draft description text as a separate copy-ready block (maximum 5,000 characters), not as spoken narration or camera directives. Add chapters only after verifying the final video timings; no reshoot or transcription subscription is required if the script suffices. The YouTube contract owns the detailed checklist, evidence and free-first retest. This is an optional editorial handoff, not a new player feature, render or upload authority; keep the static Storyteller and manifest unchanged.
+
 ## External case-file links inside stories
 
 Added 30 September 2026 for **Case File 42**. A story may deliberately expose one evidence/resource link without replacing the Storyteller page:
